@@ -1,4 +1,358 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>打工人日志</title><link>https://www.jobcher.com/</link><description>打工人日志（Jobcher）——面向开发者与运维的技术博客，覆盖 Kubernetes、Docker、Linux、监控、AI 与开发者工具的实战教程与干货。</description><generator>Hugo</generator><language>zh-cn</language><copyright>Copyright © 2022-2026 All Rights Reserved.</copyright><managingEditor>nb@nbtyfood.com (jobcher)</managingEditor><webMaster>nb@nbtyfood.com (jobcher)</webMaster><lastBuildDate>Wed, 02 Dec 2026 00:00:00 +0800</lastBuildDate><atom:link href="https://www.jobcher.com/index.xml" rel="self" type="application/rss+xml"/><item><title>2026-12-02 打工人日报</title><link>https://www.jobcher.com/new/daily/github_trending_2026-12-02/</link><pubDate>Wed, 02 Dec 2026 00:00:00 +0800</pubDate><author>nb@nbtyfood.com (jobcher)</author><guid isPermaLink="true">https://www.jobcher.com/new/daily/github_trending_2026-12-02/</guid><description><![CDATA[<h2 id="github-热门榜单">GitHub 热门榜单</h2>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>打工人日志</title><link>https://www.jobcher.com/</link><description>打工人日志（Jobcher）——面向开发者与运维的技术博客，覆盖 Kubernetes、Docker、Linux、监控、AI 与开发者工具的实战教程与干货。</description><generator>Hugo</generator><language>zh-cn</language><copyright>Copyright © 2022-2026 All Rights Reserved.</copyright><managingEditor>nb@nbtyfood.com (jobcher)</managingEditor><webMaster>nb@nbtyfood.com (jobcher)</webMaster><lastBuildDate>Fri, 04 Dec 2026 00:00:00 +0800</lastBuildDate><atom:link href="https://www.jobcher.com/index.xml" rel="self" type="application/rss+xml"/><item><title>2026-12-04 打工人日报</title><link>https://www.jobcher.com/new/daily/github_trending_2026-12-04/</link><pubDate>Fri, 04 Dec 2026 00:00:00 +0800</pubDate><author>nb@nbtyfood.com (jobcher)</author><guid isPermaLink="true">https://www.jobcher.com/new/daily/github_trending_2026-12-04/</guid><description><![CDATA[<h2 id="github-热门榜单">GitHub 热门榜单</h2>
+<h4 id="排名-1elementalsoulsclaude-bughunter">排名 1:/elementalsouls/Claude-BugHunter</h4>
+<ul>
+<li>简介: 用于bug搜寻和外部红队工作的Claude Code技能包-85项技能、16条斜线命令、681项披露的报告模式，涵盖24个核心漏洞类别，以及企业身份+基础设施攻击矩阵。</li>
+<li>URL: <a href="https://github.com/elementalsouls/Claude-BugHunter">https://github.com/elementalsouls/Claude-BugHunter</a></li>
+<li>作者: elementalsouls</li>
+</ul>
+<h4 id="排名-2obrasuperpowers">排名 2:/obra/superpowers</h4>
+<ul>
+<li>简介: 一个有效的代理技能框架和软件开发方法。</li>
+<li>URL: <a href="https://github.com/obra/superpowers">https://github.com/obra/superpowers</a></li>
+<li>作者: obra</li>
+</ul>
+<h4 id="排名-3hkudscli-anything">排名 3:/HKUDS/CLI-Anything</h4>
+<ul>
+<li>简介: “CLI Anything：使所有软件代理都成为本机”&ndash;CLI Hub：https://clianything.cc/</li>
+<li>URL: <a href="https://github.com/HKUDS/CLI-Anything">https://github.com/HKUDS/CLI-Anything</a></li>
+<li>作者: HKUDS</li>
+</ul>
+<h4 id="排名-4jingyaogongminimind">排名 4:/jingyaogong/minimind</h4>
+<ul>
+<li>简介: 🧠 两小时从 0 训出你的 64M 大模型。在2小时内从头开始训练自己的64M法学硕士。</li>
+<li>URL: <a href="https://github.com/jingyaogong/minimind">https://github.com/jingyaogong/minimind</a></li>
+<li>作者: jingyaogong</li>
+</ul>
+<h4 id="排名-5cursorplugins">排名 5:/cursor/plugins</h4>
+<ul>
+<li>简介: 游标插件规范和官方插件</li>
+<li>URL: <a href="https://github.com/cursor/plugins">https://github.com/cursor/plugins</a></li>
+<li>作者: cursor</li>
+</ul>
+<h4 id="排名-6firecrawlfirecrawl">排名 6:/firecrawl/firecrawl</h4>
+<ul>
+<li>简介: Firecrawl是使您的代理更智能的知识基础设施。它将您的代理连接到网络，并连接到亚历山大，我们的其他一切库。</li>
+<li>URL: <a href="https://github.com/firecrawl/firecrawl">https://github.com/firecrawl/firecrawl</a></li>
+<li>作者: firecrawl</li>
+</ul>
+<h4 id="排名-7nginxnginx">排名 7:/nginx/nginx</h4>
+<ul>
+<li>简介: NGINX官方开源仓库。</li>
+<li>URL: <a href="https://github.com/nginx/nginx">https://github.com/nginx/nginx</a></li>
+<li>作者: nginx</li>
+</ul>
+<h4 id="排名-8openvinotoolkitopenvino">排名 8:/openvinotoolkit/openvino</h4>
+<ul>
+<li>简介: OpenVINO™是一个用于优化和部署AI推理的开源工具包</li>
+<li>URL: <a href="https://github.com/openvinotoolkit/openvino">https://github.com/openvinotoolkit/openvino</a></li>
+<li>作者: openvinotoolkit</li>
+</ul>
+<h4 id="排名-9cathrynlaverydiagram-design">排名 9:/cathrynlavery/diagram-design</h4>
+<ul>
+<li>简介: Claude Code、Codex、GitHub Copilot、Cursor、Factory Droid、Qoder和Pi的编辑图设计。54种图表类型。独立的HTML+SVG。没有阴影。没有美人鱼的粪便。</li>
+<li>URL: <a href="https://github.com/cathrynlavery/diagram-design">https://github.com/cathrynlavery/diagram-design</a></li>
+<li>作者: cathrynlavery</li>
+</ul>
+<h4 id="排名-10mvanhornlast30days-skill">排名 10:/mvanhorn/last30days-skill</h4>
+<ul>
+<li>简介: 排名第一的代理社交搜索引擎。AI代理技能，研究Reddit、X、YouTube、TikTok、HN、Polymarket和15个以上来源的任何主题。</li>
+<li>URL: <a href="https://github.com/mvanhorn/last30days-skill">https://github.com/mvanhorn/last30days-skill</a></li>
+<li>作者: mvanhorn</li>
+</ul>
+<h4 id="排名-11google-labs-codestitch-skills">排名 11:/google-labs-code/stitch-skills</h4>
+<ul>
+<li>简介: 一个旨在与Stitch MCP服务器配合使用的代理技能库。每种技能都遵循Agent Skills开放标准，与Antigravity、Gemini CLI、Claude Code、Cursor等编码代理兼容。</li>
+<li>URL: <a href="https://github.com/google-labs-code/stitch-skills">https://github.com/google-labs-code/stitch-skills</a></li>
+<li>作者: google-labs-code</li>
+</ul>
+<h4 id="排名-12mjmirzaapp-store-compliance">排名 12:/mjmirza/app-store-compliance</h4>
+<ul>
+<li>简介: 避免常见的App Store和Google Play拒绝。开放式剧本和预提交保护，有128个记录在案的拒绝模式和修复程序、隐私清单和数据安全检查、117个跟踪截止日期（欧盟人工智能法案、DSA、COPPA、年龄法），以及人工智能编码代理的技能。</li>
+<li>URL: <a href="https://github.com/mjmirza/app-store-compliance">https://github.com/mjmirza/app-store-compliance</a></li>
+<li>作者: mjmirza</li>
+</ul>
+<h4 id="排名-13tracer-cloudopensre">排名 13:/Tracer-Cloud/opensre</h4>
+<ul>
+<li>简介: CI/CD可靠性的开源代理。</li>
+<li>URL: <a href="https://github.com/Tracer-Cloud/opensre">https://github.com/Tracer-Cloud/opensre</a></li>
+<li>作者: Tracer-Cloud</li>
+</ul>
+<h4 id="排名-14toeverythingaffine">排名 14:/toeverything/AFFiNE</h4>
+<ul>
+<li>简介: 可能不止Notion和Miro。AFFiNE（发音为[ə&rsquo;fain]）是一个下一代知识库，将规划、分类和创建结合在一起。隐私第一、开源、可定制且随时可用。</li>
+<li>URL: <a href="https://github.com/toeverything/AFFiNE">https://github.com/toeverything/AFFiNE</a></li>
+<li>作者: toeverything</li>
+</ul>
+<h4 id="排名-15xiaoyouchrghost-downloader-3">排名 15:/XiaoYouChR/Ghost-Downloader-3</h4>
+<ul>
+<li>简介: 你唯一需要的下载器。 下载器的集大成者。</li>
+<li>URL: <a href="https://github.com/XiaoYouChR/Ghost-Downloader-3">https://github.com/XiaoYouChR/Ghost-Downloader-3</a></li>
+<li>作者: XiaoYouChR</li>
+</ul>
+<h4 id="排名-16zhouxiaokaautoclip">排名 16:/zhouxiaoka/autoclip</h4>
+<ul>
+<li>简介: AutoClip｜开源OpusClip替代品——本地首个AI剪辑和MCP服务器，零订阅。 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels与 YouTube短片</li>
+<li>URL: <a href="https://github.com/zhouxiaoka/autoclip">https://github.com/zhouxiaoka/autoclip</a></li>
+<li>作者: zhouxiaoka</li>
+</ul>
+<h2 id="v2ex-热门帖子">v2ex 热门帖子</h2>
+<ul>
+<li>1.<a href="https://www.v2ex.com/t/1261774#reply485">是否要离婚</a></li>
+<li>2.<a href="https://www.v2ex.com/t/1261839#reply107">还有未来吗？</a></li>
+<li>3.<a href="https://www.v2ex.com/t/1261765#reply107">公务员原来不能编程接私活啊</a></li>
+<li>4.<a href="https://www.v2ex.com/t/1261828#reply92">现在失业人数这么多，有没有想法大家失业的组建个团队，去碰瓷点中大型项目吗？</a></li>
+<li>5.<a href="https://www.v2ex.com/t/1261793#reply88">给孩子买的衣服，可能是狗穿过的&hellip;</a></li>
+<li>6.<a href="https://www.v2ex.com/t/1261769#reply80">uu远程平替有了吗，会自动打洞的那种？</a></li>
+<li>7.<a href="https://www.v2ex.com/t/1261776#reply80">菊花一紧！千万别随便退登你的谷歌老号！</a></li>
+<li>8.<a href="https://www.v2ex.com/t/1261796#reply75">去年末借给表哥1万，说的是周转一个月后还，结果隔一段时间还1，2千，还了一年，结果到年末最后一次还，我一算还少还500，这种情况要怎么办，还要吗？</a></li>
+<li>9.<a href="https://www.v2ex.com/t/1261777#reply69">🎉新站正式上线｜[阿姆斯特AI]今日注册可领体验金</a></li>
+<li>10.<a href="https://www.v2ex.com/t/1261821#reply52">做人不能没有原则！iOS锁屏小组件&amp;Mac动态壁纸（送50枚永久码）</a></li>
+<li>11.<a href="https://www.v2ex.com/t/1261772#reply46">兄弟们，请助我一币之力🌟</a></li>
+<li>12.<a href="https://www.v2ex.com/t/1261795#reply46">到了30多岁，是否都对这些爱情故事免疫了</a></li>
+<li>13.<a href="https://www.v2ex.com/t/1261855#reply45">大家会焦虑磁盘写入量吗</a></li>
+<li>14.<a href="https://www.v2ex.com/t/1261947#reply45">多年经验开发的面后感：现在开发在外行人眼里真的那么不值钱了吗？</a></li>
+<li>15.<a href="https://www.v2ex.com/t/1261754#reply45">整理了一些B站/Youtube频道爱看的下饭视频清单</a></li>
+<li>16.<a href="https://www.v2ex.com/t/1261757#reply43">apple土区订阅的GeminiUltrax5被强制取消订阅了</a></li>
+<li>17.<a href="https://www.v2ex.com/t/1261891#reply39">个税app更新了，闲鱼上卖个东西也要交税了？</a></li>
+<li>18.<a href="https://www.v2ex.com/t/1261888#reply37">真是对GPT额度太失望了，用了6.2AstraUltra，一分钟左右五小时的额度立马耗尽</a></li>
+<li>19.<a href="https://www.v2ex.com/t/1261813#reply37">创业后续来了，现在这个市场环境&hellip;.</a></li>
+<li>20.<a href="https://www.v2ex.com/t/1261838#reply35">大家用ai写代码、平时会哪些skill呢</a></li>
+<li>21.<a href="https://www.v2ex.com/t/1261786#reply35">不懂就问，为什么维基百科的UI这么丑？</a></li>
+<li>22.<a href="https://www.v2ex.com/t/1261967#reply33">便宜机场就是用的烧心</a></li>
+<li>23.<a href="https://www.v2ex.com/t/1261781#reply32">十年后的新阶级&mdash;无用阶级</a></li>
+<li>24.<a href="https://www.v2ex.com/t/1261894#reply30">昨天去转了套餐,成都联通,97元2000M和120G</a></li>
+<li>25.<a href="https://www.v2ex.com/t/1261913#reply30">非对称加密可能已经不安全，感觉BTC归零已经进入倒计时了</a></li>
+<li>26.<a href="https://www.v2ex.com/t/1261761#reply30">大多时候半夜睡醒发现自己都是斜着睡的，斜对角，大家有这种情况吗，会不会有什么坏处啊</a></li>
+<li>27.<a href="https://www.v2ex.com/t/1261797#reply30">受够了记账、饮食、待办、收纳来回切4个App，自己做了个一句话全记完的iOSApp「一记」，招100位朋友内测（提反馈送正式版终身Pro）</a></li>
+<li>28.<a href="https://www.v2ex.com/t/1261762#reply29">快2027了，地图服务商业授权有没有什么无风险的新方案</a></li>
+<li>29.<a href="https://www.v2ex.com/t/1261864#reply28">长沙捞一个全栈,12-15K</a></li>
+<li>30.<a href="https://www.v2ex.com/t/1261886#reply27">[不懂就问]纯好奇，假如一个人突然走了，身上的资产怎么办</a></li>
+<li>31.<a href="https://www.v2ex.com/t/1261808#reply27">giffgaff转esim</a></li>
+<li>32.<a href="https://www.v2ex.com/t/1261929#reply24">四川方言里面，工作叫做“活路”</a></li>
+<li>33.<a href="https://www.v2ex.com/t/1261880#reply22">不想用表格记咖啡豆，自己写了个纯离线的iOS豆架App「豆架·Beans」，开放TestFlight公测（送永久Pro码）</a></li>
+<li>34.<a href="https://www.v2ex.com/t/1261790#reply22">用极空间的检查一下系统盘EMMC有没有被写爆</a></li>
+<li>35.<a href="https://www.v2ex.com/t/1261815#reply22">程序员最不擅长的就是推广，其他都能干</a></li>
+</ul>
+<h3 id="热点新闻">热点新闻</h3>
+<h4 id="阶跃星辰预告旗舰模型-step-5-pro">阶跃星辰预告旗舰模型 Step 5 Pro</h4>
+<p>阶跃星辰预告旗舰模型 Step 5 Pro</p>
+<h4 id="minimax-正式发布新一代旗舰模型-m4">MiniMax 正式发布新一代旗舰模型 M4</h4>
+<p>MiniMax 正式发布新一代旗舰模型 M4<br><br>12 月 3 日，MiniMax 正式发布 M4。该模型采用原生多模态架构，总参数量达 2.74T（2.74 万亿），支持 100 万 Token 上下文窗口，重点提升长程编程和复杂工程任务的处理能力。<br><br>API 定价为每百万 Token 输入 0.80 美元、输出 3.10 美元、缓存读取 0.05 美元。<br><br>目前，M4 已上线 MiniMax Code 和 MiniMax API。官方将其定位为开放权重模型，但暂未确认模型权重的具体开放时间。</p>
+<h4 id="-三星已暂停国内1614nm及以下代工订单审查结果在1-2周公布">↩️ 三星已暂停国内16/14nm及以下代工订单，审查结果在1-2周公布。</h4>
+<div class="rsshub-quote"><blockquote>                                    <p><a href="https://t.me/DNSPODT/15242"><b>LoopDNS资讯播报</b>:</a></p>                                                                        <p>台积电和三星暂停向中国客户运送部分芯片  ▎Source</p>                                </blockquote></div><p>三星已暂停国内16/14nm及以下代工订单，审查结果在1-2周公布。<br> <br>三星申请豁免优先级分别是消费电子、车载和AI算力芯片。三星折中诉求为放宽限制至7/5nm，并可接受特定客户月代工量限制。<br> <br>我们看到手机SOC影响较小，尤其以往主采高通/联发科SoC产品的客户。IoT类客户，车载客户（比亚迪、蔚小理等）及AI算力芯片受冲击较大。</p>
+<h4 id="比特币价格一度下跌116跌破52300美元创2024年8月以来盘中最低水平">比特币价格一度下跌11.6%，跌破52300美元，创2024年8月以来盘中最低水平。</h4>
+<p>比特币价格一度下跌11.6%，跌破52300美元，创2024年8月以来盘中最低水平。</p>
+<h4 id="今日已有13个分别内含50枚btc的沉寂约17年的地址被激活">今日已有13个分别内含50枚BTC的沉寂约17年的地址被激活</h4>
+<p><b>今日已有13个分别内含50枚BTC的沉寂约17年的地址被激活</b><br><br>财联社12月3日电，据Whale Alert监测，1个沉寂约17年的地址刚刚被激活，内含50枚BTC。过去15分钟，共有7个沉寂约17年的地址被激活，均内含50枚BTC。加上此前的链上异动，今日已共有13个分别内含50枚BTC的沉寂约17年的地址被激活，且一个内含799枚BTC的沉寂10.7年的地址被激活。<br><br>据悉美国国家安全局敦促立即升级加密技术；OpenAI、Anthropic、微软紧急呼吁升级至高级加密方案。</p>
+<h4 id="德银测算deepseek-在华为昇腾芯片上的推理毛利率或达-80">德银测算：DeepSeek 在华为昇腾芯片上的推理毛利率或达 80%</h4>
+<p><b>德银测算：DeepSeek 在华为昇腾芯片上的推理毛利率或达 80%</b><br><br>据华尔街见闻（追风交易台）援引德意志银行最新发布的研报《China AI Models: DeepSeek Paves the Way for Faster Adoption of Domestic Chips》，德银分析师 Tenny Song 首次对国产芯片的推理经济性给出了量化测算，推估 DeepSeek V4.1 Flash 在华为昇腾 950DT 芯片上运行的推理 API 毛利率最高可达约 80%。报告指出，DeepSeek 开源经过生产验证的昇腾代码，为中国 AI 生态提供了可复用的工程模板，将加速推理端算力向国产芯片迁移，智谱、MiniMax 等当前推理毛利率约 30% 的厂商有望成为潜在受益方。不过德银也提示，由于 DeepSeek 采购芯片的成本可能低于同行，该 80% 的毛利率应视为行业上行基准，且现阶段国产算力的突破仍主要集中在推理侧，大规模前沿预训练依旧依赖海外领先算力。<br><br>来源：Deutsche Bank</p>
+<h4 id="中国高层可能已经开始担心可能爆发的金融风险">中国高层可能已经开始担心可能爆发的金融风险</h4>
+<p><b>中国高层可能已经开始担心可能爆发的金融风险</b><br></p><blockquote expandable="">今年李强的“1+10”对话会，最值得关注的是这句话：<br>“三是资本过度集中积聚系统性风险。必须坚定推进资本多元均衡配置，加强国际金融风险防控与监管合作，把抵御系统性风险的“防火墙”筑得更牢。”<br><br>大概中译中一下：<br>1、中国高层开始担心外部可能爆发金融风险。<br>尤其是对AI可能造成的金融风险开始高度警惕，<br>这也是为什么上次国常会，以及今年下半年以来证监会等部门，多次提及要防范“输入性风险”。<br>这已经上升到了高层关注的级别，而不仅仅是部委所关注的。<br><br>2、劝导“推进资本多元均衡配置”。<br>对外，是在向欧洲和中东主权基金等全球长钱推销人民币资产，别把鸡蛋全放在华尔街的AI泡沫和美债里，不妨也来配一点人民币资产分散风险。<br><br>对内，不排除也有对国内资金抱团的担忧，比如今年年中监管警告纠正科技股的极端泡沫。下半年监管也乐见科技股回调，只是后来回调有过头了，才决定出手救市...</blockquote><br>来源：<a href="https://x.com/MacroMargin/status/2128112268336627885" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">宏观边际</a><p></p>
+<h4 id="-空芯光纤突破性光纤技术---asianometry---英语原声中配-p02-原声">🎬 空芯光纤：突破性光纤技术 - Asianometry - 英语原声/中配 p02 原声</h4>
+<p></p><blockquote expandable=""><b>空芯光纤：突破性光纤技术 - Asianometry - 英语原声/中配 p02 原声</b><br><br>P1中文配音 / P2英语原声<br><br>空芯光纤去掉实芯纤芯，让光在空芯中传播，以提升速度、降低衰减，AI数据中心开始用它连接GPU集群。视频回顾金属波导、布拉格光纤到光子晶体的路线，介绍拉塞尔方案、空芯反谐振设计与制造精度难题。LightTerra、Luminicity推动商业化，高频交易公司因低延迟率先购买；微软收购Luminicity后完善供应链，使衰减接近甚至优于实芯光纤。成本、多模兼容和熔接可靠性仍是挑战，也带动功率半导体与光子学。<br><br>00:00:00 空芯光纤与AI数据中心<br>00:08:40 空芯光纤商用之路<br>00:15:51 空芯光纤AI数据中心<br><br>原标题：Hollow Core: Breakthrough Optical Fiber<br>原作者：Asianometry<br>发布日期：2026-11-29<br>视频链接：<a href="https://www.youtube.com/watch?v=g6mOO3D9Mkc" target="_blank" rel="noopener">https://www.youtube.com/watch?v=g6mOO3D9Mkc</a></blockquote><br><br><b>▎</b><a href="https://www.bilibili.com/video/BV1Yp1XzTErx?p=2" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);"><b>Source</b></a><p></p> <blockquote><b>Video is too big</b></blockquote> 
+<h4 id="谷歌发布gemini-4-live及实时翻译模型响应速度大幅提升">谷歌发布Gemini 4 Live及实时翻译模型，响应速度大幅提升</h4>
+<p><b>谷歌发布Gemini 4 Live及实时翻译模型，响应速度大幅提升</b><br><br>谷歌近日正式推出全新音频模型Gemini 4 Live与Gemini 4 Live Translate，全面取代此前的Gemini 3.8 Live及3.5 Live Translate版本，并同步接入谷歌人工智能生态及将于12月10日发售的智能眼镜产品中。此次升级重点优化了语音交互延迟与准确度。其中，Gemini 4 Live的响应速度较前代提升三倍以上，首次回复延迟降至0.39秒，同时增强了视觉处理能力，可在画面场景变化时主动发起语音反馈，并支持开发者动态调整推理深度。<br><br>支持超过70种语言的Gemini 4 Live Translate在速度与质量上同样实现突破，初始翻译等待时间由3.2秒缩短至1.83秒，更贴近人类自然对话节奏，其S2S AutoMQM翻译基准测试得分也从0.54提升至0.64。此外，谷歌在AI Studio及API中新增了逾2000种预设语音并开放定制声音复制功能，同时为多国应用用户增加了本地口音选项。目前，两款新模型已陆续上线Gemini应用、谷歌翻译、Google Meet、搜索及开发者平台。<br><br>来源：<a href="https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">arstechnica</a></p>
+<h4 id="黄仁勋称特朗普政府曾寻求英伟达对华h200芯片销售额五成份额">黄仁勋称特朗普政府曾寻求英伟达对华H200芯片销售额五成份额</h4>
+<p><b>黄仁勋称特朗普政府曾寻求英伟达对华H200芯片销售额五成份额</b><br><br>据美国众议员米克斯在英伟达首席执行官黄仁勋12月1日听证会后披露的消息，黄仁勋表示，特朗普政府最初就英伟达向中国出口H200芯片寻求50%的销售分成，经协商后拟议比例降至25%。   <br><br>此外，黄仁勋在听证会上承认自己此前有定期删除信息的习惯，其中包括与特朗普的通信记录，并承诺今后将留存相关记录。<br><br>来源：<a href="https://www.aa.com.tr/en/americas/nvidia-ceo-faces-11-hours-of-closed-door-questioning-by-lawmakers/4144800" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">Anadolu Ajansı</a> / <a href="https://www.tokenpost.com/news/regulation/66716" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">Token Post</a></p>
+<h4 id="消息人士称腾讯可能将与英伟达相关的预算最多一半转投中国芯片制造商阿里巴巴和字节跳动也将部分英伟达芯片预算转向本土替代产品">消息人士称，腾讯可能将与英伟达相关的预算最多一半转投中国芯片制造商。阿里巴巴和字节跳动也将部分英伟达芯片预算转向本土替代产品。</h4>
+<p>消息人士称，腾讯可能将与英伟达相关的预算最多一半转投中国芯片制造商。阿里巴巴和字节跳动也将部分英伟达芯片预算转向本土替代产品。</p>
+<h4 id="十五五时期我国将有序开放竞技体育办队办赛限制">“十五五”时期我国将有序开放竞技体育办队办赛限制</h4>
+<p><b>“十五五”时期我国将有序开放竞技体育办队办赛限制</b><br><br>国家体育总局近日在国新办发布会上表示，“十五五”时期我国将充分发挥市场机制作用，有序放开办队、办赛及参赛限制，支持企业、高校、俱乐部及家庭等多元主体参与竞技体育。为此，相关部门将保障各类主体平等使用公共资源并获取合理收益，推动人才、资金与科技要素向训练竞赛汇聚；同时以基础较弱项目、市场化个人项目及奥运新增项目为重点，推行国家队多元化共建模式并下放自主权，鼓励社会力量通过联办共建、赞助或设立专项基金等方式支持运动队与后备人才培养。<br><br>来源：<a href="https://www.jfdaily.com/staticsg/res/html/web/newsDetail.html?id=1170593" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">上观新闻</a></p>
+<h4 id="中国官员窗口指导机构减少抛售多措并举稳定股市">中国官员窗口指导机构减少抛售，多措并举稳定股市</h4>
+<p><b>中国官员窗口指导机构减少抛售，多措并举稳定股市</b><br><br>据知情人士透露，面对股市深度调整，中国官员近期向量化机构、保险公司及资产管理机构发出警告，要求控制股票抛售力度以支撑市场。交易所官员通过电话提醒基金经理缩减卖盘，否则交易账户可能面临限制；部分交易所和券商也对量化净卖出发出提示，但未明确界定过度抛售的具体标准。自6月高点以来，受国内经济与人工智能前景疑虑影响，沪深300指数累计跌幅约20%并陷入熊市。<br><br>在幕后窗口指导之外，官方近期也加大公开稳市力度，包括国务院上周发布声明承诺推进市场改革并扩大国家队资金作用，深圳证券交易所本周亦停止发布四项ETF实时申赎指标。受系列政策提振，沪深300指数上周五单日上涨4.2%，创2024年10月以来最大涨幅，本周初总体延续回升态势，但周二出现一定回吐。分析人士认为，相关干预措施对股价的提振作用可能较为短暂。<br><br>来源：<a href="https://www.bloomberg.com/news/articles/2026-12-01/china-warned-funds-against-heavy-selling-after-stock-market-rout" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">彭博社</a></p>
+<h4 id="全球投资界传奇人物沃伦巴菲特去世享年96岁他用60年时间将一家濒临衰退的纺织企业打造成万亿美元商业帝国并以长期价值投资理念影响了几代投资者">全球投资界传奇人物沃伦·巴菲特去世，享年96岁。他用60年时间，将一家濒临衰退的纺织企业打造成万亿美元商业帝国，并以长期价值投资理念影响了几代投资者。</h4>
+<p>全球投资界传奇人物沃伦·巴菲特去世，享年96岁。他用60年时间，将一家濒临衰退的纺织企业打造成万亿美元商业帝国，并以长期价值投资理念影响了几代投资者。<br><br>来源：<a href="https://www.xinhuanet.com/20261202/f8206390430a49f3beaa64d486a2c12f/c.html" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">新华网</a></p>
+<h2 id="热点新闻-1">热点新闻</h2>
+<h3 id="热点新闻-2">热点新闻</h3>
+<h4 id="-俄罗斯12月2日袭击乌克兰多地造成至少21人死亡位于基辅的德国大使馆和国家歌剧院遭无人机袭击受损在哈尔科夫一个公交车站遭到俄罗斯空袭造成6人">↩️ 俄罗斯12月2日袭击乌克兰多地，造成至少21人死亡。位于基辅的德国大使馆和国家歌剧院遭无人机袭击受损。在哈尔科夫，一个公交车站遭到俄罗斯空袭，造成6人&hellip;</h4>
+<div class="rsshub-quote"><blockquote>                                    <p><a href="https://t.me/tnews365/35829"><b>竹新社</b>:</a></p>                                                                        <p>俄罗斯12月1日对基辅、扎波罗热等地发动无人机和导弹袭击，造成至少6人死亡、数十人受伤。 英国驻乌克兰大使官邸被无人机碎片击中，建筑受损但无人受伤。英国召见俄罗斯驻英使馆临时代办。 （美联社）</p>                                </blockquote></div><p>俄罗斯12月2日袭击乌克兰多地，造成至少21人死亡。位于基辅的德国大使馆和国家歌剧院遭无人机袭击受损。在哈尔科夫，一个公交车站遭到俄罗斯空袭，造成6人死亡。<br>（<a href="https://www.reuters.com/world/russian-attack-ukraines-kharkiv-bus-station-kills-six-wounds-least-12-mayor-says-2026-12-02/" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">路透社</a>）</p>
+<h4 id="-原湖南省委书记沈晓明涉嫌严重违纪违法现正接受中纪委审查调查-沈晓明1963年生历任上海交大医学院长上海副市长市委常委浦东区委书记2016年任">↩️ 原湖南省委书记沈晓明涉嫌严重违纪违法，现正接受中纪委审查调查。 沈晓明1963年生，历任上海交大医学院长、上海副市长，市委常委、浦东区委书记，2016年任&hellip;</h4>
+<div class="rsshub-quote"><blockquote>                                    <p><a href="https://t.me/tnews365/35685"><b>竹新社</b>:</a></p>                                                                        <p>黄奇帆涉嫌严重违纪违法，目前正接受中纪委审查调查。 黄奇帆1952年生，曾任上海市委副秘书长、市经委主任。2001年10月起任重庆副市长。2009年12月至2016年12月任重庆市长。 （中央纪委国家监委）</p>                                </blockquote></div><p>原湖南省委书记沈晓明涉嫌严重违纪违法，现正接受中纪委审查调查。<br>沈晓明1963年生，历任上海交大医学院长、上海副市长，市委常委、浦东区委书记，2016年任教育部副部长。2017年4月任海南省长，2020年12月任海南省委书记，2023年3月任湖南省委书记，2026年10月退任。<br>（<a href="http://www.ccdi.gov.cn/toutiaon/202612/t20261202_525672.html" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">中央纪委国家监委</a>）</p>
+<h4 id="-英国演员迈克尔凯恩12月1日去世享年93岁-bbc">🖼 英国演员迈克尔·凯恩12月1日去世，享年93岁。 （BBC）</h4>
+<p>英国演员迈克尔·凯恩12月1日去世，享年93岁。<br>（<a href="https://www.bbc.com/news/live/cq99erdvv2v4t" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">BBC</a>）</p><img src="https://cdn5.telesco.pe/file/I9yN4ujoLG-fJYam_xJ8qB1MpDcffzVPBYX5f1LkYhcNtSRaWT30ecbV4nRmUBGFzA-A82bt8KGYRIZTwhUl4KB2gfyyva2HDkO8MtqPcS9GNoZY1Pe9uftIET4vrbPm2Qtr8jn1Imr38LEkgW6DyarYIQqmAohZIoB5AHRC4v_VxbLKfvREVtSRi6Aj5gV3WNx2K8RIqeT7xoBwXH4ih85TJAVtXiQVxfDZvRjS1xYS4d5MwajqIQDrmFtJSUYYXpOmcf4KiWIM0hfXhqS8YR2uO_Z4JZSLlKpljnNzXNkibOXByAZKy30S_aIOwYnwWOSVkDV1BVlWVMxL31HGYQ.jpg" referrerpolicy="no-referrer">
+<h4 id="-美国著名投资者股神沃伦巴菲特12月1日去世享年96岁-cnbc">🖼 美国著名投资者“股神”沃伦·巴菲特12月1日去世，享年96岁。 （CNBC）</h4>
+<p>美国著名投资者“股神”沃伦·巴菲特12月1日去世，享年96岁。<br>（<a href="https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">CNBC</a>）</p><img src="https://cdn5.telesco.pe/file/hff-OWX7G_PSNUj5Pp_xzfHW_SCMb0NmN07CgcTG0DWmir6UrdnA-zhL1_YMMHzJ-v1OROmYBc6uQcdvszdE2frwInzdPcGuVaElw_4rg_KHchUe5AYGqvuLsItW1Wn2Lou5LWU4Xt25GyOeDjcNyFfVQOXb8fnEyhEI78LNRessYo8ET7TSb73ZxcTYWcmqfpVqz30viDuLkGO6hB2mZSoNLY1zLhm9oP3GnQ6sMPaZYhti7sGR-A1suXhx1V1V4pO1bionEyA9d3X5pCPeD594ASlZaA1pS43l1E8FVV70YmYl0STdRT8hThHKl3f3QB5Sa2MzO85GVQQMSQ459A.jpg" referrerpolicy="no-referrer">
+<h2 id="福利分享">福利分享</h2>
+<h4 id="-learn-buffett一个用-claude-code-构建的巴菲特股东信中文知识库-收录了-19562026-年的-102-篇文献49-个投资概念61-家公司档案和-7-位关键人物">🖼 Learn Buffett：一个用 Claude Code 构建的巴菲特股东信中文知识库。 收录了 1956—2026 年的 102 篇文献、49 个投资概念、61 家公司档案和 7 位关键人物，&hellip;</h4>
+<p>Learn Buffett：一个用 Claude Code 构建的巴菲特股东信中文知识库。<br><br>收录了 1956—2026 年的 102 篇文献、49 个投资概念、61 家公司档案和 7 位关键人物，支持内容搜索、双向链接、交互式知识图谱和 AI 问答。<br><br>类似 Obsidian 的知识管理方式，点击护城河、内在价值、可口可乐等概念或公司，就能查阅巴菲特在不同年份股东信中的相关论述。<br><br>由开发者使用 Claude Code 调动 5 个 Agent 并行处理，花了两天时间完成 81 封信件的翻译、整理及网站上线。<br><br>网页版免费阅读。<br><br>ZH<span class="emoji">👉</span> <a href="https://www.ahhhhfs.com/80103/" target="_blank" rel="noopener">https://www.ahhhhfs.com/80103/</a><br><br>EN<span class="emoji">👉</span> <a href="https://www.ahhhhfs.com/en/98985/" target="_blank" rel="noopener">https://www.ahhhhfs.com/en/98985/</a></p><img src="https://cdn5.telesco.pe/file/uy-Ohev0H-4SzauMcr6162BpYKSbaooQnIwAYjjNBC98-8Tj70xtQvPFl64UFi1L8O4qiMSCxf_eO-zTKhoiBRjc7LOOisipmZKbxXAIiPzJDb0oPe24vkxfIbjoeO3kwpzEYbbm4AhZ4vo8KvsUGDCk3-AJ64XVOcJf8oHf4ha0W3wt8HGSM3REszvtCfH1sOORko5AWNTy3lrMurzkQBMbSvSoTxwJ4bIgdb_Kc4smYK3fWhGBm6mTzYr_j_Lfkb4P0IJjVXEYT7z0SDYrS1ZuGYIF2MumHJnYrhGce8Duoy3iNyMZGbf8FVMCl1FiurviCM3OjboG7SJRXHFKww.jpg" referrerpolicy="no-referrer">
+]]></description><content:encoded><![CDATA[<h2 id="github-热门榜单">GitHub 热门榜单</h2>
+<h4 id="排名-1elementalsoulsclaude-bughunter">排名 1:/elementalsouls/Claude-BugHunter</h4>
+<ul>
+<li>简介: 用于bug搜寻和外部红队工作的Claude Code技能包-85项技能、16条斜线命令、681项披露的报告模式，涵盖24个核心漏洞类别，以及企业身份+基础设施攻击矩阵。</li>
+<li>URL: <a href="https://github.com/elementalsouls/Claude-BugHunter">https://github.com/elementalsouls/Claude-BugHunter</a></li>
+<li>作者: elementalsouls</li>
+</ul>
+<h4 id="排名-2obrasuperpowers">排名 2:/obra/superpowers</h4>
+<ul>
+<li>简介: 一个有效的代理技能框架和软件开发方法。</li>
+<li>URL: <a href="https://github.com/obra/superpowers">https://github.com/obra/superpowers</a></li>
+<li>作者: obra</li>
+</ul>
+<h4 id="排名-3hkudscli-anything">排名 3:/HKUDS/CLI-Anything</h4>
+<ul>
+<li>简介: “CLI Anything：使所有软件代理都成为本机”&ndash;CLI Hub：https://clianything.cc/</li>
+<li>URL: <a href="https://github.com/HKUDS/CLI-Anything">https://github.com/HKUDS/CLI-Anything</a></li>
+<li>作者: HKUDS</li>
+</ul>
+<h4 id="排名-4jingyaogongminimind">排名 4:/jingyaogong/minimind</h4>
+<ul>
+<li>简介: 🧠 两小时从 0 训出你的 64M 大模型。在2小时内从头开始训练自己的64M法学硕士。</li>
+<li>URL: <a href="https://github.com/jingyaogong/minimind">https://github.com/jingyaogong/minimind</a></li>
+<li>作者: jingyaogong</li>
+</ul>
+<h4 id="排名-5cursorplugins">排名 5:/cursor/plugins</h4>
+<ul>
+<li>简介: 游标插件规范和官方插件</li>
+<li>URL: <a href="https://github.com/cursor/plugins">https://github.com/cursor/plugins</a></li>
+<li>作者: cursor</li>
+</ul>
+<h4 id="排名-6firecrawlfirecrawl">排名 6:/firecrawl/firecrawl</h4>
+<ul>
+<li>简介: Firecrawl是使您的代理更智能的知识基础设施。它将您的代理连接到网络，并连接到亚历山大，我们的其他一切库。</li>
+<li>URL: <a href="https://github.com/firecrawl/firecrawl">https://github.com/firecrawl/firecrawl</a></li>
+<li>作者: firecrawl</li>
+</ul>
+<h4 id="排名-7nginxnginx">排名 7:/nginx/nginx</h4>
+<ul>
+<li>简介: NGINX官方开源仓库。</li>
+<li>URL: <a href="https://github.com/nginx/nginx">https://github.com/nginx/nginx</a></li>
+<li>作者: nginx</li>
+</ul>
+<h4 id="排名-8openvinotoolkitopenvino">排名 8:/openvinotoolkit/openvino</h4>
+<ul>
+<li>简介: OpenVINO™是一个用于优化和部署AI推理的开源工具包</li>
+<li>URL: <a href="https://github.com/openvinotoolkit/openvino">https://github.com/openvinotoolkit/openvino</a></li>
+<li>作者: openvinotoolkit</li>
+</ul>
+<h4 id="排名-9cathrynlaverydiagram-design">排名 9:/cathrynlavery/diagram-design</h4>
+<ul>
+<li>简介: Claude Code、Codex、GitHub Copilot、Cursor、Factory Droid、Qoder和Pi的编辑图设计。54种图表类型。独立的HTML+SVG。没有阴影。没有美人鱼的粪便。</li>
+<li>URL: <a href="https://github.com/cathrynlavery/diagram-design">https://github.com/cathrynlavery/diagram-design</a></li>
+<li>作者: cathrynlavery</li>
+</ul>
+<h4 id="排名-10mvanhornlast30days-skill">排名 10:/mvanhorn/last30days-skill</h4>
+<ul>
+<li>简介: 排名第一的代理社交搜索引擎。AI代理技能，研究Reddit、X、YouTube、TikTok、HN、Polymarket和15个以上来源的任何主题。</li>
+<li>URL: <a href="https://github.com/mvanhorn/last30days-skill">https://github.com/mvanhorn/last30days-skill</a></li>
+<li>作者: mvanhorn</li>
+</ul>
+<h4 id="排名-11google-labs-codestitch-skills">排名 11:/google-labs-code/stitch-skills</h4>
+<ul>
+<li>简介: 一个旨在与Stitch MCP服务器配合使用的代理技能库。每种技能都遵循Agent Skills开放标准，与Antigravity、Gemini CLI、Claude Code、Cursor等编码代理兼容。</li>
+<li>URL: <a href="https://github.com/google-labs-code/stitch-skills">https://github.com/google-labs-code/stitch-skills</a></li>
+<li>作者: google-labs-code</li>
+</ul>
+<h4 id="排名-12mjmirzaapp-store-compliance">排名 12:/mjmirza/app-store-compliance</h4>
+<ul>
+<li>简介: 避免常见的App Store和Google Play拒绝。开放式剧本和预提交保护，有128个记录在案的拒绝模式和修复程序、隐私清单和数据安全检查、117个跟踪截止日期（欧盟人工智能法案、DSA、COPPA、年龄法），以及人工智能编码代理的技能。</li>
+<li>URL: <a href="https://github.com/mjmirza/app-store-compliance">https://github.com/mjmirza/app-store-compliance</a></li>
+<li>作者: mjmirza</li>
+</ul>
+<h4 id="排名-13tracer-cloudopensre">排名 13:/Tracer-Cloud/opensre</h4>
+<ul>
+<li>简介: CI/CD可靠性的开源代理。</li>
+<li>URL: <a href="https://github.com/Tracer-Cloud/opensre">https://github.com/Tracer-Cloud/opensre</a></li>
+<li>作者: Tracer-Cloud</li>
+</ul>
+<h4 id="排名-14toeverythingaffine">排名 14:/toeverything/AFFiNE</h4>
+<ul>
+<li>简介: 可能不止Notion和Miro。AFFiNE（发音为[ə&rsquo;fain]）是一个下一代知识库，将规划、分类和创建结合在一起。隐私第一、开源、可定制且随时可用。</li>
+<li>URL: <a href="https://github.com/toeverything/AFFiNE">https://github.com/toeverything/AFFiNE</a></li>
+<li>作者: toeverything</li>
+</ul>
+<h4 id="排名-15xiaoyouchrghost-downloader-3">排名 15:/XiaoYouChR/Ghost-Downloader-3</h4>
+<ul>
+<li>简介: 你唯一需要的下载器。 下载器的集大成者。</li>
+<li>URL: <a href="https://github.com/XiaoYouChR/Ghost-Downloader-3">https://github.com/XiaoYouChR/Ghost-Downloader-3</a></li>
+<li>作者: XiaoYouChR</li>
+</ul>
+<h4 id="排名-16zhouxiaokaautoclip">排名 16:/zhouxiaoka/autoclip</h4>
+<ul>
+<li>简介: AutoClip｜开源OpusClip替代品——本地首个AI剪辑和MCP服务器，零订阅。 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels与 YouTube短片</li>
+<li>URL: <a href="https://github.com/zhouxiaoka/autoclip">https://github.com/zhouxiaoka/autoclip</a></li>
+<li>作者: zhouxiaoka</li>
+</ul>
+<h2 id="v2ex-热门帖子">v2ex 热门帖子</h2>
+<ul>
+<li>1.<a href="https://www.v2ex.com/t/1261774#reply485">是否要离婚</a></li>
+<li>2.<a href="https://www.v2ex.com/t/1261839#reply107">还有未来吗？</a></li>
+<li>3.<a href="https://www.v2ex.com/t/1261765#reply107">公务员原来不能编程接私活啊</a></li>
+<li>4.<a href="https://www.v2ex.com/t/1261828#reply92">现在失业人数这么多，有没有想法大家失业的组建个团队，去碰瓷点中大型项目吗？</a></li>
+<li>5.<a href="https://www.v2ex.com/t/1261793#reply88">给孩子买的衣服，可能是狗穿过的&hellip;</a></li>
+<li>6.<a href="https://www.v2ex.com/t/1261769#reply80">uu远程平替有了吗，会自动打洞的那种？</a></li>
+<li>7.<a href="https://www.v2ex.com/t/1261776#reply80">菊花一紧！千万别随便退登你的谷歌老号！</a></li>
+<li>8.<a href="https://www.v2ex.com/t/1261796#reply75">去年末借给表哥1万，说的是周转一个月后还，结果隔一段时间还1，2千，还了一年，结果到年末最后一次还，我一算还少还500，这种情况要怎么办，还要吗？</a></li>
+<li>9.<a href="https://www.v2ex.com/t/1261777#reply69">🎉新站正式上线｜[阿姆斯特AI]今日注册可领体验金</a></li>
+<li>10.<a href="https://www.v2ex.com/t/1261821#reply52">做人不能没有原则！iOS锁屏小组件&amp;Mac动态壁纸（送50枚永久码）</a></li>
+<li>11.<a href="https://www.v2ex.com/t/1261772#reply46">兄弟们，请助我一币之力🌟</a></li>
+<li>12.<a href="https://www.v2ex.com/t/1261795#reply46">到了30多岁，是否都对这些爱情故事免疫了</a></li>
+<li>13.<a href="https://www.v2ex.com/t/1261855#reply45">大家会焦虑磁盘写入量吗</a></li>
+<li>14.<a href="https://www.v2ex.com/t/1261947#reply45">多年经验开发的面后感：现在开发在外行人眼里真的那么不值钱了吗？</a></li>
+<li>15.<a href="https://www.v2ex.com/t/1261754#reply45">整理了一些B站/Youtube频道爱看的下饭视频清单</a></li>
+<li>16.<a href="https://www.v2ex.com/t/1261757#reply43">apple土区订阅的GeminiUltrax5被强制取消订阅了</a></li>
+<li>17.<a href="https://www.v2ex.com/t/1261891#reply39">个税app更新了，闲鱼上卖个东西也要交税了？</a></li>
+<li>18.<a href="https://www.v2ex.com/t/1261888#reply37">真是对GPT额度太失望了，用了6.2AstraUltra，一分钟左右五小时的额度立马耗尽</a></li>
+<li>19.<a href="https://www.v2ex.com/t/1261813#reply37">创业后续来了，现在这个市场环境&hellip;.</a></li>
+<li>20.<a href="https://www.v2ex.com/t/1261838#reply35">大家用ai写代码、平时会哪些skill呢</a></li>
+<li>21.<a href="https://www.v2ex.com/t/1261786#reply35">不懂就问，为什么维基百科的UI这么丑？</a></li>
+<li>22.<a href="https://www.v2ex.com/t/1261967#reply33">便宜机场就是用的烧心</a></li>
+<li>23.<a href="https://www.v2ex.com/t/1261781#reply32">十年后的新阶级&mdash;无用阶级</a></li>
+<li>24.<a href="https://www.v2ex.com/t/1261894#reply30">昨天去转了套餐,成都联通,97元2000M和120G</a></li>
+<li>25.<a href="https://www.v2ex.com/t/1261913#reply30">非对称加密可能已经不安全，感觉BTC归零已经进入倒计时了</a></li>
+<li>26.<a href="https://www.v2ex.com/t/1261761#reply30">大多时候半夜睡醒发现自己都是斜着睡的，斜对角，大家有这种情况吗，会不会有什么坏处啊</a></li>
+<li>27.<a href="https://www.v2ex.com/t/1261797#reply30">受够了记账、饮食、待办、收纳来回切4个App，自己做了个一句话全记完的iOSApp「一记」，招100位朋友内测（提反馈送正式版终身Pro）</a></li>
+<li>28.<a href="https://www.v2ex.com/t/1261762#reply29">快2027了，地图服务商业授权有没有什么无风险的新方案</a></li>
+<li>29.<a href="https://www.v2ex.com/t/1261864#reply28">长沙捞一个全栈,12-15K</a></li>
+<li>30.<a href="https://www.v2ex.com/t/1261886#reply27">[不懂就问]纯好奇，假如一个人突然走了，身上的资产怎么办</a></li>
+<li>31.<a href="https://www.v2ex.com/t/1261808#reply27">giffgaff转esim</a></li>
+<li>32.<a href="https://www.v2ex.com/t/1261929#reply24">四川方言里面，工作叫做“活路”</a></li>
+<li>33.<a href="https://www.v2ex.com/t/1261880#reply22">不想用表格记咖啡豆，自己写了个纯离线的iOS豆架App「豆架·Beans」，开放TestFlight公测（送永久Pro码）</a></li>
+<li>34.<a href="https://www.v2ex.com/t/1261790#reply22">用极空间的检查一下系统盘EMMC有没有被写爆</a></li>
+<li>35.<a href="https://www.v2ex.com/t/1261815#reply22">程序员最不擅长的就是推广，其他都能干</a></li>
+</ul>
+<h3 id="热点新闻">热点新闻</h3>
+<h4 id="阶跃星辰预告旗舰模型-step-5-pro">阶跃星辰预告旗舰模型 Step 5 Pro</h4>
+<p>阶跃星辰预告旗舰模型 Step 5 Pro</p>
+<h4 id="minimax-正式发布新一代旗舰模型-m4">MiniMax 正式发布新一代旗舰模型 M4</h4>
+<p>MiniMax 正式发布新一代旗舰模型 M4<br><br>12 月 3 日，MiniMax 正式发布 M4。该模型采用原生多模态架构，总参数量达 2.74T（2.74 万亿），支持 100 万 Token 上下文窗口，重点提升长程编程和复杂工程任务的处理能力。<br><br>API 定价为每百万 Token 输入 0.80 美元、输出 3.10 美元、缓存读取 0.05 美元。<br><br>目前，M4 已上线 MiniMax Code 和 MiniMax API。官方将其定位为开放权重模型，但暂未确认模型权重的具体开放时间。</p>
+<h4 id="-三星已暂停国内1614nm及以下代工订单审查结果在1-2周公布">↩️ 三星已暂停国内16/14nm及以下代工订单，审查结果在1-2周公布。</h4>
+<div class="rsshub-quote"><blockquote>                                    <p><a href="https://t.me/DNSPODT/15242"><b>LoopDNS资讯播报</b>:</a></p>                                                                        <p>台积电和三星暂停向中国客户运送部分芯片  ▎Source</p>                                </blockquote></div><p>三星已暂停国内16/14nm及以下代工订单，审查结果在1-2周公布。<br> <br>三星申请豁免优先级分别是消费电子、车载和AI算力芯片。三星折中诉求为放宽限制至7/5nm，并可接受特定客户月代工量限制。<br> <br>我们看到手机SOC影响较小，尤其以往主采高通/联发科SoC产品的客户。IoT类客户，车载客户（比亚迪、蔚小理等）及AI算力芯片受冲击较大。</p>
+<h4 id="比特币价格一度下跌116跌破52300美元创2024年8月以来盘中最低水平">比特币价格一度下跌11.6%，跌破52300美元，创2024年8月以来盘中最低水平。</h4>
+<p>比特币价格一度下跌11.6%，跌破52300美元，创2024年8月以来盘中最低水平。</p>
+<h4 id="今日已有13个分别内含50枚btc的沉寂约17年的地址被激活">今日已有13个分别内含50枚BTC的沉寂约17年的地址被激活</h4>
+<p><b>今日已有13个分别内含50枚BTC的沉寂约17年的地址被激活</b><br><br>财联社12月3日电，据Whale Alert监测，1个沉寂约17年的地址刚刚被激活，内含50枚BTC。过去15分钟，共有7个沉寂约17年的地址被激活，均内含50枚BTC。加上此前的链上异动，今日已共有13个分别内含50枚BTC的沉寂约17年的地址被激活，且一个内含799枚BTC的沉寂10.7年的地址被激活。<br><br>据悉美国国家安全局敦促立即升级加密技术；OpenAI、Anthropic、微软紧急呼吁升级至高级加密方案。</p>
+<h4 id="德银测算deepseek-在华为昇腾芯片上的推理毛利率或达-80">德银测算：DeepSeek 在华为昇腾芯片上的推理毛利率或达 80%</h4>
+<p><b>德银测算：DeepSeek 在华为昇腾芯片上的推理毛利率或达 80%</b><br><br>据华尔街见闻（追风交易台）援引德意志银行最新发布的研报《China AI Models: DeepSeek Paves the Way for Faster Adoption of Domestic Chips》，德银分析师 Tenny Song 首次对国产芯片的推理经济性给出了量化测算，推估 DeepSeek V4.1 Flash 在华为昇腾 950DT 芯片上运行的推理 API 毛利率最高可达约 80%。报告指出，DeepSeek 开源经过生产验证的昇腾代码，为中国 AI 生态提供了可复用的工程模板，将加速推理端算力向国产芯片迁移，智谱、MiniMax 等当前推理毛利率约 30% 的厂商有望成为潜在受益方。不过德银也提示，由于 DeepSeek 采购芯片的成本可能低于同行，该 80% 的毛利率应视为行业上行基准，且现阶段国产算力的突破仍主要集中在推理侧，大规模前沿预训练依旧依赖海外领先算力。<br><br>来源：Deutsche Bank</p>
+<h4 id="中国高层可能已经开始担心可能爆发的金融风险">中国高层可能已经开始担心可能爆发的金融风险</h4>
+<p><b>中国高层可能已经开始担心可能爆发的金融风险</b><br></p><blockquote expandable="">今年李强的“1+10”对话会，最值得关注的是这句话：<br>“三是资本过度集中积聚系统性风险。必须坚定推进资本多元均衡配置，加强国际金融风险防控与监管合作，把抵御系统性风险的“防火墙”筑得更牢。”<br><br>大概中译中一下：<br>1、中国高层开始担心外部可能爆发金融风险。<br>尤其是对AI可能造成的金融风险开始高度警惕，<br>这也是为什么上次国常会，以及今年下半年以来证监会等部门，多次提及要防范“输入性风险”。<br>这已经上升到了高层关注的级别，而不仅仅是部委所关注的。<br><br>2、劝导“推进资本多元均衡配置”。<br>对外，是在向欧洲和中东主权基金等全球长钱推销人民币资产，别把鸡蛋全放在华尔街的AI泡沫和美债里，不妨也来配一点人民币资产分散风险。<br><br>对内，不排除也有对国内资金抱团的担忧，比如今年年中监管警告纠正科技股的极端泡沫。下半年监管也乐见科技股回调，只是后来回调有过头了，才决定出手救市...</blockquote><br>来源：<a href="https://x.com/MacroMargin/status/2128112268336627885" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">宏观边际</a><p></p>
+<h4 id="-空芯光纤突破性光纤技术---asianometry---英语原声中配-p02-原声">🎬 空芯光纤：突破性光纤技术 - Asianometry - 英语原声/中配 p02 原声</h4>
+<p></p><blockquote expandable=""><b>空芯光纤：突破性光纤技术 - Asianometry - 英语原声/中配 p02 原声</b><br><br>P1中文配音 / P2英语原声<br><br>空芯光纤去掉实芯纤芯，让光在空芯中传播，以提升速度、降低衰减，AI数据中心开始用它连接GPU集群。视频回顾金属波导、布拉格光纤到光子晶体的路线，介绍拉塞尔方案、空芯反谐振设计与制造精度难题。LightTerra、Luminicity推动商业化，高频交易公司因低延迟率先购买；微软收购Luminicity后完善供应链，使衰减接近甚至优于实芯光纤。成本、多模兼容和熔接可靠性仍是挑战，也带动功率半导体与光子学。<br><br>00:00:00 空芯光纤与AI数据中心<br>00:08:40 空芯光纤商用之路<br>00:15:51 空芯光纤AI数据中心<br><br>原标题：Hollow Core: Breakthrough Optical Fiber<br>原作者：Asianometry<br>发布日期：2026-11-29<br>视频链接：<a href="https://www.youtube.com/watch?v=g6mOO3D9Mkc" target="_blank" rel="noopener">https://www.youtube.com/watch?v=g6mOO3D9Mkc</a></blockquote><br><br><b>▎</b><a href="https://www.bilibili.com/video/BV1Yp1XzTErx?p=2" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);"><b>Source</b></a><p></p> <blockquote><b>Video is too big</b></blockquote> 
+<h4 id="谷歌发布gemini-4-live及实时翻译模型响应速度大幅提升">谷歌发布Gemini 4 Live及实时翻译模型，响应速度大幅提升</h4>
+<p><b>谷歌发布Gemini 4 Live及实时翻译模型，响应速度大幅提升</b><br><br>谷歌近日正式推出全新音频模型Gemini 4 Live与Gemini 4 Live Translate，全面取代此前的Gemini 3.8 Live及3.5 Live Translate版本，并同步接入谷歌人工智能生态及将于12月10日发售的智能眼镜产品中。此次升级重点优化了语音交互延迟与准确度。其中，Gemini 4 Live的响应速度较前代提升三倍以上，首次回复延迟降至0.39秒，同时增强了视觉处理能力，可在画面场景变化时主动发起语音反馈，并支持开发者动态调整推理深度。<br><br>支持超过70种语言的Gemini 4 Live Translate在速度与质量上同样实现突破，初始翻译等待时间由3.2秒缩短至1.83秒，更贴近人类自然对话节奏，其S2S AutoMQM翻译基准测试得分也从0.54提升至0.64。此外，谷歌在AI Studio及API中新增了逾2000种预设语音并开放定制声音复制功能，同时为多国应用用户增加了本地口音选项。目前，两款新模型已陆续上线Gemini应用、谷歌翻译、Google Meet、搜索及开发者平台。<br><br>来源：<a href="https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">arstechnica</a></p>
+<h4 id="黄仁勋称特朗普政府曾寻求英伟达对华h200芯片销售额五成份额">黄仁勋称特朗普政府曾寻求英伟达对华H200芯片销售额五成份额</h4>
+<p><b>黄仁勋称特朗普政府曾寻求英伟达对华H200芯片销售额五成份额</b><br><br>据美国众议员米克斯在英伟达首席执行官黄仁勋12月1日听证会后披露的消息，黄仁勋表示，特朗普政府最初就英伟达向中国出口H200芯片寻求50%的销售分成，经协商后拟议比例降至25%。   <br><br>此外，黄仁勋在听证会上承认自己此前有定期删除信息的习惯，其中包括与特朗普的通信记录，并承诺今后将留存相关记录。<br><br>来源：<a href="https://www.aa.com.tr/en/americas/nvidia-ceo-faces-11-hours-of-closed-door-questioning-by-lawmakers/4144800" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">Anadolu Ajansı</a> / <a href="https://www.tokenpost.com/news/regulation/66716" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">Token Post</a></p>
+<h4 id="消息人士称腾讯可能将与英伟达相关的预算最多一半转投中国芯片制造商阿里巴巴和字节跳动也将部分英伟达芯片预算转向本土替代产品">消息人士称，腾讯可能将与英伟达相关的预算最多一半转投中国芯片制造商。阿里巴巴和字节跳动也将部分英伟达芯片预算转向本土替代产品。</h4>
+<p>消息人士称，腾讯可能将与英伟达相关的预算最多一半转投中国芯片制造商。阿里巴巴和字节跳动也将部分英伟达芯片预算转向本土替代产品。</p>
+<h4 id="十五五时期我国将有序开放竞技体育办队办赛限制">“十五五”时期我国将有序开放竞技体育办队办赛限制</h4>
+<p><b>“十五五”时期我国将有序开放竞技体育办队办赛限制</b><br><br>国家体育总局近日在国新办发布会上表示，“十五五”时期我国将充分发挥市场机制作用，有序放开办队、办赛及参赛限制，支持企业、高校、俱乐部及家庭等多元主体参与竞技体育。为此，相关部门将保障各类主体平等使用公共资源并获取合理收益，推动人才、资金与科技要素向训练竞赛汇聚；同时以基础较弱项目、市场化个人项目及奥运新增项目为重点，推行国家队多元化共建模式并下放自主权，鼓励社会力量通过联办共建、赞助或设立专项基金等方式支持运动队与后备人才培养。<br><br>来源：<a href="https://www.jfdaily.com/staticsg/res/html/web/newsDetail.html?id=1170593" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">上观新闻</a></p>
+<h4 id="中国官员窗口指导机构减少抛售多措并举稳定股市">中国官员窗口指导机构减少抛售，多措并举稳定股市</h4>
+<p><b>中国官员窗口指导机构减少抛售，多措并举稳定股市</b><br><br>据知情人士透露，面对股市深度调整，中国官员近期向量化机构、保险公司及资产管理机构发出警告，要求控制股票抛售力度以支撑市场。交易所官员通过电话提醒基金经理缩减卖盘，否则交易账户可能面临限制；部分交易所和券商也对量化净卖出发出提示，但未明确界定过度抛售的具体标准。自6月高点以来，受国内经济与人工智能前景疑虑影响，沪深300指数累计跌幅约20%并陷入熊市。<br><br>在幕后窗口指导之外，官方近期也加大公开稳市力度，包括国务院上周发布声明承诺推进市场改革并扩大国家队资金作用，深圳证券交易所本周亦停止发布四项ETF实时申赎指标。受系列政策提振，沪深300指数上周五单日上涨4.2%，创2024年10月以来最大涨幅，本周初总体延续回升态势，但周二出现一定回吐。分析人士认为，相关干预措施对股价的提振作用可能较为短暂。<br><br>来源：<a href="https://www.bloomberg.com/news/articles/2026-12-01/china-warned-funds-against-heavy-selling-after-stock-market-rout" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">彭博社</a></p>
+<h4 id="全球投资界传奇人物沃伦巴菲特去世享年96岁他用60年时间将一家濒临衰退的纺织企业打造成万亿美元商业帝国并以长期价值投资理念影响了几代投资者">全球投资界传奇人物沃伦·巴菲特去世，享年96岁。他用60年时间，将一家濒临衰退的纺织企业打造成万亿美元商业帝国，并以长期价值投资理念影响了几代投资者。</h4>
+<p>全球投资界传奇人物沃伦·巴菲特去世，享年96岁。他用60年时间，将一家濒临衰退的纺织企业打造成万亿美元商业帝国，并以长期价值投资理念影响了几代投资者。<br><br>来源：<a href="https://www.xinhuanet.com/20261202/f8206390430a49f3beaa64d486a2c12f/c.html" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">新华网</a></p>
+<h2 id="热点新闻-1">热点新闻</h2>
+<h3 id="热点新闻-2">热点新闻</h3>
+<h4 id="-俄罗斯12月2日袭击乌克兰多地造成至少21人死亡位于基辅的德国大使馆和国家歌剧院遭无人机袭击受损在哈尔科夫一个公交车站遭到俄罗斯空袭造成6人">↩️ 俄罗斯12月2日袭击乌克兰多地，造成至少21人死亡。位于基辅的德国大使馆和国家歌剧院遭无人机袭击受损。在哈尔科夫，一个公交车站遭到俄罗斯空袭，造成6人&hellip;</h4>
+<div class="rsshub-quote"><blockquote>                                    <p><a href="https://t.me/tnews365/35829"><b>竹新社</b>:</a></p>                                                                        <p>俄罗斯12月1日对基辅、扎波罗热等地发动无人机和导弹袭击，造成至少6人死亡、数十人受伤。 英国驻乌克兰大使官邸被无人机碎片击中，建筑受损但无人受伤。英国召见俄罗斯驻英使馆临时代办。 （美联社）</p>                                </blockquote></div><p>俄罗斯12月2日袭击乌克兰多地，造成至少21人死亡。位于基辅的德国大使馆和国家歌剧院遭无人机袭击受损。在哈尔科夫，一个公交车站遭到俄罗斯空袭，造成6人死亡。<br>（<a href="https://www.reuters.com/world/russian-attack-ukraines-kharkiv-bus-station-kills-six-wounds-least-12-mayor-says-2026-12-02/" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">路透社</a>）</p>
+<h4 id="-原湖南省委书记沈晓明涉嫌严重违纪违法现正接受中纪委审查调查-沈晓明1963年生历任上海交大医学院长上海副市长市委常委浦东区委书记2016年任">↩️ 原湖南省委书记沈晓明涉嫌严重违纪违法，现正接受中纪委审查调查。 沈晓明1963年生，历任上海交大医学院长、上海副市长，市委常委、浦东区委书记，2016年任&hellip;</h4>
+<div class="rsshub-quote"><blockquote>                                    <p><a href="https://t.me/tnews365/35685"><b>竹新社</b>:</a></p>                                                                        <p>黄奇帆涉嫌严重违纪违法，目前正接受中纪委审查调查。 黄奇帆1952年生，曾任上海市委副秘书长、市经委主任。2001年10月起任重庆副市长。2009年12月至2016年12月任重庆市长。 （中央纪委国家监委）</p>                                </blockquote></div><p>原湖南省委书记沈晓明涉嫌严重违纪违法，现正接受中纪委审查调查。<br>沈晓明1963年生，历任上海交大医学院长、上海副市长，市委常委、浦东区委书记，2016年任教育部副部长。2017年4月任海南省长，2020年12月任海南省委书记，2023年3月任湖南省委书记，2026年10月退任。<br>（<a href="http://www.ccdi.gov.cn/toutiaon/202612/t20261202_525672.html" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">中央纪委国家监委</a>）</p>
+<h4 id="-英国演员迈克尔凯恩12月1日去世享年93岁-bbc">🖼 英国演员迈克尔·凯恩12月1日去世，享年93岁。 （BBC）</h4>
+<p>英国演员迈克尔·凯恩12月1日去世，享年93岁。<br>（<a href="https://www.bbc.com/news/live/cq99erdvv2v4t" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">BBC</a>）</p><img src="https://cdn5.telesco.pe/file/I9yN4ujoLG-fJYam_xJ8qB1MpDcffzVPBYX5f1LkYhcNtSRaWT30ecbV4nRmUBGFzA-A82bt8KGYRIZTwhUl4KB2gfyyva2HDkO8MtqPcS9GNoZY1Pe9uftIET4vrbPm2Qtr8jn1Imr38LEkgW6DyarYIQqmAohZIoB5AHRC4v_VxbLKfvREVtSRi6Aj5gV3WNx2K8RIqeT7xoBwXH4ih85TJAVtXiQVxfDZvRjS1xYS4d5MwajqIQDrmFtJSUYYXpOmcf4KiWIM0hfXhqS8YR2uO_Z4JZSLlKpljnNzXNkibOXByAZKy30S_aIOwYnwWOSVkDV1BVlWVMxL31HGYQ.jpg" referrerpolicy="no-referrer">
+<h4 id="-美国著名投资者股神沃伦巴菲特12月1日去世享年96岁-cnbc">🖼 美国著名投资者“股神”沃伦·巴菲特12月1日去世，享年96岁。 （CNBC）</h4>
+<p>美国著名投资者“股神”沃伦·巴菲特12月1日去世，享年96岁。<br>（<a href="https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">CNBC</a>）</p><img src="https://cdn5.telesco.pe/file/hff-OWX7G_PSNUj5Pp_xzfHW_SCMb0NmN07CgcTG0DWmir6UrdnA-zhL1_YMMHzJ-v1OROmYBc6uQcdvszdE2frwInzdPcGuVaElw_4rg_KHchUe5AYGqvuLsItW1Wn2Lou5LWU4Xt25GyOeDjcNyFfVQOXb8fnEyhEI78LNRessYo8ET7TSb73ZxcTYWcmqfpVqz30viDuLkGO6hB2mZSoNLY1zLhm9oP3GnQ6sMPaZYhti7sGR-A1suXhx1V1V4pO1bionEyA9d3X5pCPeD594ASlZaA1pS43l1E8FVV70YmYl0STdRT8hThHKl3f3QB5Sa2MzO85GVQQMSQ459A.jpg" referrerpolicy="no-referrer">
+<h2 id="福利分享">福利分享</h2>
+<h4 id="-learn-buffett一个用-claude-code-构建的巴菲特股东信中文知识库-收录了-19562026-年的-102-篇文献49-个投资概念61-家公司档案和-7-位关键人物">🖼 Learn Buffett：一个用 Claude Code 构建的巴菲特股东信中文知识库。 收录了 1956—2026 年的 102 篇文献、49 个投资概念、61 家公司档案和 7 位关键人物，&hellip;</h4>
+<p>Learn Buffett：一个用 Claude Code 构建的巴菲特股东信中文知识库。<br><br>收录了 1956—2026 年的 102 篇文献、49 个投资概念、61 家公司档案和 7 位关键人物，支持内容搜索、双向链接、交互式知识图谱和 AI 问答。<br><br>类似 Obsidian 的知识管理方式，点击护城河、内在价值、可口可乐等概念或公司，就能查阅巴菲特在不同年份股东信中的相关论述。<br><br>由开发者使用 Claude Code 调动 5 个 Agent 并行处理，花了两天时间完成 81 封信件的翻译、整理及网站上线。<br><br>网页版免费阅读。<br><br>ZH<span class="emoji">👉</span> <a href="https://www.ahhhhfs.com/80103/" target="_blank" rel="noopener">https://www.ahhhhfs.com/80103/</a><br><br>EN<span class="emoji">👉</span> <a href="https://www.ahhhhfs.com/en/98985/" target="_blank" rel="noopener">https://www.ahhhhfs.com/en/98985/</a></p><img src="https://cdn5.telesco.pe/file/uy-Ohev0H-4SzauMcr6162BpYKSbaooQnIwAYjjNBC98-8Tj70xtQvPFl64UFi1L8O4qiMSCxf_eO-zTKhoiBRjc7LOOisipmZKbxXAIiPzJDb0oPe24vkxfIbjoeO3kwpzEYbbm4AhZ4vo8KvsUGDCk3-AJ64XVOcJf8oHf4ha0W3wt8HGSM3REszvtCfH1sOORko5AWNTy3lrMurzkQBMbSvSoTxwJ4bIgdb_Kc4smYK3fWhGBm6mTzYr_j_Lfkb4P0IJjVXEYT7z0SDYrS1ZuGYIF2MumHJnYrhGce8Duoy3iNyMZGbf8FVMCl1FiurviCM3OjboG7SJRXHFKww.jpg" referrerpolicy="no-referrer">
+]]></content:encoded></item><item><title>2026-12-02 打工人日报</title><link>https://www.jobcher.com/new/daily/github_trending_2026-12-02/</link><pubDate>Wed, 02 Dec 2026 00:00:00 +0800</pubDate><author>nb@nbtyfood.com (jobcher)</author><guid isPermaLink="true">https://www.jobcher.com/new/daily/github_trending_2026-12-02/</guid><description><![CDATA[<h2 id="github-热门榜单">GitHub 热门榜单</h2>
 <h4 id="排名-1elementalsoulsclaude-bughunter">排名 1:/elementalsouls/Claude-BugHunter</h4>
 <ul>
 <li>简介: 用于bug搜寻和外部红队工作的Claude Code技能包-85项技能、16条斜线命令、681项披露的报告模式，涵盖24个核心漏洞类别，以及企业身份+基础设施攻击矩阵。</li>
@@ -9646,324 +10000,4 @@
 <h2 id="福利分享">福利分享</h2>
 <h4 id="-git-碰到-pdf图片字体压缩包很多时候只能看到一句-binary-files-differ-omnidiff-是一个开源文件对比工具会根据文件内容选择不同的-diff-方式">🖼 Git 碰到 PDF、图片、字体、压缩包，很多时候只能看到一句 Binary files differ。 OmniDiff 是一个开源文件对比工具，会根据文件内容选择不同的 Diff 方式&hellip;</h4>
 <p>Git 碰到 PDF、图片、字体、压缩包，很多时候只能看到一句 Binary files differ。<br><br>OmniDiff 是一个开源文件对比工具，会根据文件内容选择不同的 Diff 方式：<br><br>代码用 Tree-sitter 做结构化比较，图片看像素变化，PDF 定位页面差异，字体能看到 Glyph，压缩包还可以继续拆开看内部文件。<br><br>目前支持 25 种代码和结构化文本类型，也能接入 Git / Jujutsu，支持 headless 和 JSON 输出。<br><br>ZH<span class="emoji">👉</span> <a href="https://www.ahhhhfs.com/98338/" target="_blank" rel="noopener">https://www.ahhhhfs.com/98338/</a><br><br>EN<span class="emoji">👉</span> <a href="https://www.ahhhhfs.com/en/98352/" target="_blank" rel="noopener">https://www.ahhhhfs.com/en/98352/</a></p><img src="https://cdn5.telesco.pe/file/er0fw4tET0w90vmrHq_7OxTSeu6edIGx6LExeWogZaoqXSPKyyQ4v_hBS91J_nMQybcs8YsCA4bbC_8cVIZzPyHeNTyDYVUib5CMj8XGreQDg4xqYv6pyjv7cXNLiAxkIuuMAi7DCRcJ7RxyCnRiManLeV9EpcSgtKFGvlfQxqszJLj3_vCxXbIOXPo_xHUOOYPsQe2WPnL-2XX7BohOZEaW7NIsFdhS2g_1bzFZvnX_lYtf4y7jkGZChyfJacqJE7K-SDFU_iZ8STEVcZuwbnA0oHUqDrlAh8rRk0tdJb7Mwk68XzvYNDPCNi8GJsXUKn7rVih144RiAhHvTrci4w.jpg" referrerpolicy="no-referrer">
-]]></content:encoded></item><item><title>2026-11-03 打工人日报</title><link>https://www.jobcher.com/new/daily/github_trending_2026-11-03/</link><pubDate>Tue, 03 Nov 2026 00:00:00 +0800</pubDate><author>nb@nbtyfood.com (jobcher)</author><guid isPermaLink="true">https://www.jobcher.com/new/daily/github_trending_2026-11-03/</guid><description><![CDATA[<h2 id="github-热门榜单">GitHub 热门榜单</h2>
-<h4 id="排名-1vercel-labsagent-desktop">排名 1:/vercel-labs/agent-desktop</h4>
-<ul>
-<li>简介: 计算机使用CLI进行AI代理</li>
-<li>URL: <a href="https://github.com/vercel-labs/agent-desktop">https://github.com/vercel-labs/agent-desktop</a></li>
-<li>作者: vercel-labs</li>
-</ul>
-<h4 id="排名-2thedotmackclaude-mem">排名 2:/thedotmack/claude-mem</h4>
-<ul>
-<li>简介: 每个代理的会话间持久上下文——捕获代理在会话期间所做的一切，用AI压缩，并将相关上下文注入到未来的会话中。适用于Claude Code、OpenClaw、Codex、Gemini、Hermes、Copilot、OpenCode+更多</li>
-<li>URL: <a href="https://github.com/thedotmack/claude-mem">https://github.com/thedotmack/claude-mem</a></li>
-<li>作者: thedotmack</li>
-</ul>
-<h4 id="排名-3d4vinciscrapling">排名 3:/D4Vinci/Scrapling</h4>
-<ul>
-<li>简介: 🕷️ 最好的Web抓取框架，可以处理从单个请求到全面抓取的所有内容！不要害羞，加入这里：https://discord.gg/EMgGbDceNQ请点击此处获取每日提示和技巧：https://x.com/Scrapling_dev</li>
-<li>URL: <a href="https://github.com/D4Vinci/Scrapling">https://github.com/D4Vinci/Scrapling</a></li>
-<li>作者: D4Vinci</li>
-</ul>
-<h4 id="排名-4hyprwmhyprland">排名 4:/hyprwm/Hyprland</h4>
-<ul>
-<li>简介: Hyprland是一款独立、高度可定制、动态平铺的Wayland合成器，不会牺牲其外观。</li>
-<li>URL: <a href="https://github.com/hyprwm/Hyprland">https://github.com/hyprwm/Hyprland</a></li>
-<li>作者: hyprwm</li>
-</ul>
-<h4 id="排名-5donchitosclaude-code-game-studios">排名 5:/Donchitos/Claude-Code-Game-Studios</h4>
-<ul>
-<li>简介: 将Claude Code变成一个完整的游戏开发工作室——49个人工智能代理、72个工作流程技能和一个反映真实工作室层次结构的完整协调系统。</li>
-<li>URL: <a href="https://github.com/Donchitos/Claude-Code-Game-Studios">https://github.com/Donchitos/Claude-Code-Game-Studios</a></li>
-<li>作者: Donchitos</li>
-</ul>
-<h4 id="排名-6flashml-orgfreetoken">排名 6:/FlashML-org/FreeToken</h4>
-<ul>
-<li>简介: FreeToken将数据中心规模的模型服务于您的桌面。在本地快速高效地运行大型模型。</li>
-<li>URL: <a href="https://github.com/FlashML-org/FreeToken">https://github.com/FlashML-org/FreeToken</a></li>
-<li>作者: FlashML-org</li>
-</ul>
-<h4 id="排名-8shiyu-coderkronos">排名 8:/shiyu-coder/Kronos</h4>
-<ul>
-<li>简介: Kronos：金融市场语言的基础模型</li>
-<li>URL: <a href="https://github.com/shiyu-coder/Kronos">https://github.com/shiyu-coder/Kronos</a></li>
-<li>作者: shiyu-coder</li>
-</ul>
-<h4 id="排名-9korniakornia">排名 9:/kornia/kornia</h4>
-<ul>
-<li>简介: 🐍 空间人工智能几何计算机视觉库</li>
-<li>URL: <a href="https://github.com/kornia/kornia">https://github.com/kornia/kornia</a></li>
-<li>作者: kornia</li>
-</ul>
-<h4 id="排名-10justvuggcolibri">排名 10:/JustVugg/colibri</h4>
-<ul>
-<li>简介: 在您已经拥有的硬件上运行前沿MoE模型——纯C、零deps、从磁盘流式传输的专家。微小的发动机，巨大的模型。 🐦</li>
-<li>URL: <a href="https://github.com/JustVugg/colibri">https://github.com/JustVugg/colibri</a></li>
-<li>作者: JustVugg</li>
-</ul>
-<h4 id="排名-11mattpocockskills">排名 11:/mattpocock/skills</h4>
-<ul>
-<li>简介: 真正工程师的技能。直接从我的特工目录中。</li>
-<li>URL: <a href="https://github.com/mattpocock/skills">https://github.com/mattpocock/skills</a></li>
-<li>作者: mattpocock</li>
-</ul>
-<h4 id="排名-12max-sixtyworktrunk">排名 12:/max-sixty/worktrunk</h4>
-<ul>
-<li>简介: Worktrunk是一个用于Git工作树管理的CLI，专为并行AI代理工作流而设计</li>
-<li>URL: <a href="https://github.com/max-sixty/worktrunk">https://github.com/max-sixty/worktrunk</a></li>
-<li>作者: max-sixty</li>
-</ul>
-<h4 id="排名-13paperclipaipaperclip">排名 13:/paperclipai/paperclip</h4>
-<ul>
-<li>简介: 每个人都用来管理工作中的代理的开源应用程序</li>
-<li>URL: <a href="https://github.com/paperclipai/paperclip">https://github.com/paperclipai/paperclip</a></li>
-<li>作者: paperclipai</li>
-</ul>
-<h4 id="排名-14karpathynanochat">排名 14:/karpathy/nanochat</h4>
-<ul>
-<li>简介: 100美元能买到的最好的ChatGPT。</li>
-<li>URL: <a href="https://github.com/karpathy/nanochat">https://github.com/karpathy/nanochat</a></li>
-<li>作者: karpathy</li>
-</ul>
-<h4 id="排名-15p-e-wheretic">排名 15:/p-e-w/heretic</h4>
-<ul>
-<li>简介: 训练自由语言模型修改：删除审查、抑制脏话、减少阿谀奉承等</li>
-<li>URL: <a href="https://github.com/p-e-w/heretic">https://github.com/p-e-w/heretic</a></li>
-<li>作者: p-e-w</li>
-</ul>
-<h2 id="v2ex-热门帖子">v2ex 热门帖子</h2>
-<ul>
-<li>1.<a href="https://www.v2ex.com/t/1253999#reply186">[中转站推广]双11活动新用户注册送10元</a></li>
-<li>2.<a href="https://www.v2ex.com/t/1254092#reply108">娶了一个这样的媳妇我该如何自救？</a></li>
-<li>3.<a href="https://www.v2ex.com/t/1254053#reply82">被AI狠狠辱骂了🤡</a></li>
-<li>4.<a href="https://www.v2ex.com/t/1254023#reply80">如何找借口拒绝医生开的中药</a></li>
-<li>5.<a href="https://www.v2ex.com/t/1253995#reply73">熊市持续中就开个银河买纳指或者红利低波ETF吧，“万一免五”股票基金免5大笑脸开户</a></li>
-<li>6.<a href="https://www.v2ex.com/t/1254096#reply56">北京警察上门查无人进屋搜索检查手机</a></li>
-<li>7.<a href="https://www.v2ex.com/t/1253998#reply48">这可能是今年最让JS开发者激动的事情了</a></li>
-<li>8.<a href="https://www.v2ex.com/t/1254054#reply44">「请指教，如何在家复刻川渝火锅」</a></li>
-<li>9.<a href="https://www.v2ex.com/t/1253993#reply39">Linux又一个高危漏洞：CVE-2026-98432</a></li>
-<li>10.<a href="https://www.v2ex.com/t/1254112#reply35">uu远程未来要付费了</a></li>
-<li>11.<a href="https://www.v2ex.com/t/1254040#reply34">Claude确保IP纯净+网络隔离的一个方法</a></li>
-<li>12.<a href="https://www.v2ex.com/t/1254021#reply27">医学生请回答</a></li>
-<li>13.<a href="https://www.v2ex.com/t/1253994#reply26">26年4月DIY的电脑现在赚了4000比大A良心</a></li>
-<li>14.<a href="https://www.v2ex.com/t/1254020#reply26">百度果然还是权威，iOS也想治？</a></li>
-<li>15.<a href="https://www.v2ex.com/t/1254004#reply23">美股、黄金暴跌，发生甚么事了</a></li>
-<li>16.<a href="https://www.v2ex.com/t/1254049#reply23">你说有点存款了，是不是就一定会去炒股？</a></li>
-<li>17.<a href="https://www.v2ex.com/t/1254041#reply22">今天codex异常慢，确信网络没问题</a></li>
-<li>18.<a href="https://www.v2ex.com/t/1254047#reply22">求助！如何注册美区id啊，之前使用giffgaff的电话注册了一个，但后面运营商邮件告知我检测到长期处于大陆地区然后给giffgaff号ban掉了，而由于登录该美区id要使用手机的信息验证码二次认证登录，现在无法使用。</a></li>
-<li>19.<a href="https://www.v2ex.com/t/1254063#reply22">有多少Plus用户想要退订gpt了？有什么替代方案么？</a></li>
-<li>20.<a href="https://www.v2ex.com/t/1254005#reply21">写了个公众号排版工具</a></li>
-<li>21.<a href="https://www.v2ex.com/t/1254028#reply21">罗技又一次稳定发挥</a></li>
-<li>22.<a href="https://www.v2ex.com/t/1254125#reply20">退休后还打算回农村老家养老吗</a></li>
-<li>23.<a href="https://www.v2ex.com/t/1254035#reply19">Codex的过度设计,防御性编程,测试狂魔有解法吗</a></li>
-<li>24.<a href="https://www.v2ex.com/t/1254052#reply18">手脚开裂有没有什么药可以用的？</a></li>
-<li>25.<a href="https://www.v2ex.com/t/1254071#reply18">最近整理了一下，光会员就花了近两百一个月</a></li>
-<li>26.<a href="https://www.v2ex.com/t/1254115#reply18">用AI复刻了Termius，能不能挣点零花钱？</a></li>
-<li>27.<a href="https://www.v2ex.com/t/1254029#reply16">秋游勾起一段旧回忆</a></li>
-<li>28.<a href="https://www.v2ex.com/t/1254003#reply13">[2更]做了个拼豆图纸生成器：现在手机电脑可以扫码互传图纸了</a></li>
-<li>29.<a href="https://www.v2ex.com/t/1254018#reply13">做了一个把旧Android手机变成摄像头的App，找几位有两台手机的朋友试用</a></li>
-<li>30.<a href="https://www.v2ex.com/t/1254057#reply13">广州129元融合套餐3副卡,优惠到期了</a></li>
-<li>31.<a href="https://www.v2ex.com/t/1254073#reply13">苹果CEO特努斯承认iPhoneDuo缺货，我7号发货的Duo512G还有溢价吗？</a></li>
-<li>32.<a href="https://www.v2ex.com/t/1254044#reply12">突然发现ClaudePro取消了5小时限额</a></li>
-<li>33.<a href="https://www.v2ex.com/t/1254079#reply11">国补的快递可以等下班再当面激活吗？</a></li>
-<li>34.<a href="https://www.v2ex.com/t/1254076#reply10">分析大量日志用什么方法ChatGPT好像有限制500m?</a></li>
-<li>35.<a href="https://www.v2ex.com/t/1253992#reply9">QuireKit编辑器的AI-Native是如何设计的？谈谈我对真正AI-Native的理解</a></li>
-<li>36.<a href="https://www.v2ex.com/t/1254027#reply9">claude账号卒了，还有其他方法能让我订阅pro用cc嘛</a></li>
-</ul>
-<h3 id="热点新闻">热点新闻</h3>
-<h4 id="-红果免费短剧用户量超越豆包抖音集团座次生变">🖼 红果免费短剧用户量超越豆包，抖音集团座次生变</h4>
-<p><b>红果免费短剧用户量超越豆包，抖音集团座次生变</b><br><br>11月3日，QuestMobile发布2026中国移动互联网秋季大报告。报告显示，截至2026年9月，抖音集团内部应用座次出现关键变化：红果免费短剧去重总用户量达到4.3亿，超过豆包的4.19亿，成为抖音集团第二大应用。抖音主App以10.29亿去重总用户量继续居首，而去年同期抖音集团前三大应用还是抖音、今日头条和抖音极速版，一年间头部阵容已明显更替。<br><br>来源：<a href="https://x.com/yicaichina/status/2115712908160057642" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">第一财经</a></p><img src="https://cdn5.telesco.pe/file/HSaXL9Ve1s4CNm65d1j0gQOAF6nmJ9XPLeqPnVWXkSCE0qUvA4GWZkNBDn1CsmrWwWq1VP8Vm55I2_6LnfGgk0dMerN2YM0RjMdZD9LQkFHoIcLbbbPTfcS6oIfZ5sAEJPQ4tJWGACdZXmxWsuk9Ea7pc9lEC98M8A15PoknJr4jAyK4XIPImaL4gUH2XWAiDQ23yUv-XBW-5xoljnFFO_S3U4uQddxsFYHzuBpbJnpt4WKScFgRhPfpnnciSNcvL7Ucj5RGa7ASuvjn8982LP6fm7_0t86AaImPEtp_udhwyslqVekDAerGSs_PG8qQLtop-ZtmJl-QyBFcSpYg4A.jpg" width="800" height="477" referrerpolicy="no-referrer">
-<h4 id="-中国经济高层强调市场开放多项政策稳定汇市与股市">↩️ 中国经济高层强调市场开放，多项政策稳定汇市与股市</h4>
-<div class="rsshub-quote"><blockquote>                                    <p><a href="https://t.me/DNSPODT/15139"><b>LoopDNS资讯播报</b>:</a></p>                                                                        <p><span class="emoji">✖️</span> Atom -宏观经济观察员  金融监管部门跨部门协同，是重要的稳市信号  市场期待的是新一轮9.24级别的强政策，而非在原有框架上的小幅优化  924两大工具不缺额度，关键是使用的意愿  预期差之下，行情难免反复，但继续大幅下杀的概率正在收敛  大级别底部不会是尖底，而是在反复震荡中多次确认</p>                                </blockquote></div><p><b>中国经济高层强调市场开放，多项政策稳定汇市与股市</b><br><br>中国经济高层近日在香港重申开放立场，与此同时，内地相关部门采取多项政策措施稳定金融市场。中国人民银行宣布将外汇存款准备金率自11月15日起由百分之四上调至百分之六，此举有效遏制了离岸及在岸人民币此前连涨势头，旨在引导汇率平稳运行。在股市方面，监管部门重启并优化了证券、基金、保险公司互换便利及股票回购增持再贷款等支持工具，力求提振资本市场流动性与投资者信心。业内分析指出，这些调控措施意在平衡吸引全球资本与维持国内市场稳定，但由于基本面承压，市场反应目前相对谨慎。<br><br>来源：<a href="https://www.bloomberg.com/news/articles/2026-11-03/china-talks-up-market-openness-while-steering-stocks-and-yuan" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">彭博社</a></p>
-<h4 id="朝鲜否认参与币安63亿美元加密货币窃案">朝鲜否认参与币安63亿美元加密货币窃案</h4>
-<p><b>朝鲜否认参与币安63亿美元加密货币窃案</b><br><br>针对美国联邦调查局（FBI）指控朝鲜黑客组织参与币安（Binance）价值逾63亿美元加密货币盗窃案一事，朝鲜劳动党中央委员会副部长金与正通过朝中社发表声明，驳斥美方的指控为“荒谬言论”。这是目前已知规模最大的一起加密货币案，FBI此前称该事件由朝鲜黑客团队TraderTraitor所为，并呼吁全球交易所冻结相关资金。金与正表示美方的指责属于严重政治挑衅，并称此举正促使朝方重新审视多项议题。<br><br>分析人士指出，朝方的回应意在防止网络攻击问题成为未来美朝外交接触的谈判前提。此外，在美朝关系持续紧张的背景下，朝鲜军方近期亦加大了导弹试射力度。目前全球加密货币行业对该起重大安全漏洞事件保持高度警惕。<br><br>来源：<a href="https://www.bloomberg.com/news/articles/2026-11-02/north-korea-denies-role-in-6-3-billion-binance-crypto-heist" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">彭博社</a></p>
-<h4 id="人民币持续升值下-中国央行上调金融机构外汇存款准备金率">人民币持续升值下 中国央行上调金融机构外汇存款准备金率</h4>
-<p><b>人民币持续升值下 中国央行上调金融机构外汇存款准备金率 </b><br><br>中国人民银行微信公众号星期二（11月3日）早宣布，为加强金融机构外汇流动性管理，中国人民银行决定，自2026年11月15日起，上调金融机构外汇存款准备金率2个百分点，即外汇存款准备金率由现行的4%提高到6%。<br><br>此举有助于收紧境内美元等外汇流动性，缓解人民币过快升值的压力。<br><br>来源：<a href="https://www.zaobao.com/news/china/story20261103-9936997" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">联合早报</a></p>
-<h4 id="-突发-伊朗最高领袖授权政府谈判">↩️ #突发 伊朗最高领袖授权政府谈判</h4>
-<div class="rsshub-quote"><blockquote>                                    <p><a href="https://t.me/DNSPODT/15106"><b>LoopDNS资讯播报</b>:</a></p>                                                                        <p>伊朗最高领袖敦促各方提出结束战争可接受的条件。  来源：FinancialJuice</p>                                </blockquote></div><p><a href="https://t.me/DNSPODT/15143?q=%23%E7%AA%81%E5%8F%91">#突发</a> <b>伊朗最高领袖授权政府谈判</b><br><br>据伊通社（IRNA）：伊朗最高领袖已授权政府进行谈判。<br><br>来源：<a href="https://x.com/FirstSquawk/status/2117249699837268402" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">First Squawk</a></p>
-<h4 id="当地时间11月2日-迈威尔科技宣布与光通信组件制造商-lumentum-达成最终协议将通过全股票交易收购后者交易隐含企业价值约1150亿美元">当地时间11月2日， 迈威尔科技宣布与光通信组件制造商 Lumentum 达成最终协议，将通过全股票交易收购后者，交易隐含企业价值约1150亿美元。</h4>
-<p>当地时间11月2日， 迈威尔科技宣布与光通信组件制造商 Lumentum 达成最终协议，将通过全股票交易收购后者，交易隐含企业价值约1150亿美元。<br><br>根据协议，Lumentum股东每持有一股，将获得4.5股Marvell股票。按照两家公司10月28日、即交易传闻出现前的收盘价计算，交易溢价约23.9%。<br><br>交易完成后，Marvell现有股东预计持有合并后公司约67%的股份，Lumentum股东持股约33%。Marvell首席执行官Matt Murphy将继续领导合并后的公司。交易预计于2028年上半年完成，仍需获得双方股东及监管机构批准。</p>
-<h4 id="-截至2026年11月2日美元兑人民币汇率已降至664666附近过去12个月人民币对美元累计升值约677">🖼 截至2026年11月2日，美元兑人民币汇率已降至6.64—6.66附近，过去12个月，人民币对美元累计升值约6.77%。</h4>
-<p>截至2026年11月2日，美元兑人民币汇率已降至6.64—6.66附近，过去12个月，人民币对美元累计升值约6.77%。</p><img src="https://cdn5.telesco.pe/file/TX92FMIvDc-3ZYxUqKlsXisRD4iI9fe3LNBbs__mDpG8i2YYrOKgZLjvpAZCq8yBtl9a-LlCyP5oF9ygS66-ifZmW3sha3UmmY4peA5x2VMCtvKeJxkDUKqLRRzozCMvLBChW2fHqCQOdQ166HSKIbvRpTaZWdAN8GWcjSt53mov7C-2Q1x1VjC8JfzEiC9kFGKL1iFcK5kudSTatr4_AY_zULKEec-4Y7W94Uv_wcDzzdBG9McjR3Fv89_6068Egn2ygtwuQz3K5JCHXMwOuQimO8MrP-bhBYdv2aQPcAdbYTUJO0ckyLjXz5JOzAEAo8BX0oQUpmDENdgOB_BPRA.jpg" width="800" height="325" referrerpolicy="no-referrer">
-<h4 id="-linux内核发布74首个候选版本linus称人工智能贡献模式正趋于健康">↩️ Linux内核发布7.4首个候选版本：Linus称人工智能贡献模式正趋于健康</h4>
-<div class="rsshub-quote"><blockquote>                                    <p><a href="https://t.me/DNSPODT/14756"><b>LoopDNS资讯播报</b>:</a></p>                                                                        <p>Debian 社区议案表决：开发者可使用生成式 AI，人类负最终责任  Debian社区近日就大语言模型辅助开发议案完成投票，最终“负责任地使用生成式AI”选项胜出。新政策明确不禁止在软件开发与文档编写中使用AI工具，以协助开发者提升生产力。  该政策同时强调，所有AI辅助生成的代码和文档必须满足质量与法律合规要求，人类开发者须对其承担最终责任。此外，Debian官方鼓励但不强制要求代码贡献者披露AI工具的使用情况。  来源：IT之家</p>                                </blockquote></div><p><b>Linux内核发布7.4首个候选版本：Linus称人工智能贡献模式正趋于健康</b><br><br>近日，Linux内核发布了7.4版本的首个候选版本（RC1）。该版本合并窗口规模庞大，包含近2万次提交，显著高于常规的约1.5万次。Linux创始人林纳斯·托瓦尔兹（Linus Torvalds）表示，代码量激增部分源于人工智能相关工作的涌现，且这些AI触发的修改正更多地融入常规开发阶段，而非在稳定期引发大量额外修复，这标志着项目正在采用更健康的运作模式。不过他也指出，其中部分原因也与7.4版本预计成为下一个长期支持（LTS）版本有关。本次更新的其他主要内容还包括改进对AMD、苹果和谷歌处理器的支持、增强虚拟机安全性以及扩展对多款硬件设备的适配。<br><br>来源：<a href="https://finance.biggo.com/news/3f60411f-a8b2-43a7-9f2b-a1b557a3de9b" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">BigGo</a></p>
-<h4 id="-atom--宏观经济观察员">✖️ Atom -宏观经济观察员</h4>
-<p><span class="emoji">✖️</span> <a href="https://x.com/hongsv11/status/2116888506920526170" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">Atom -宏观经济观察员</a><br><br>金融监管部门跨部门协同，是重要的稳市信号<br><br>市场期待的是新一轮9.24级别的强政策，而非在原有框架上的小幅优化<br><br>924两大工具不缺额度，关键是使用的意愿<br><br>预期差之下，行情难免反复，但继续大幅下杀的概率正在收敛<br><br>大级别底部不会是尖底，而是在反复震荡中多次确认</p>
-<h4 id="-apple疑似正在收紧iphone的applecare补买资格">🖼 Apple疑似正在收紧iPhone的AppleCare补买资格</h4>
-<p><b>Apple疑似正在收紧iPhone的AppleCare补买资格</b><br><br>AppleCare作为一项保障计划对于经常手滑的用户能提供相比保外维修较为便宜的维修价格。<br>*1 通常情况该计划的购买在新购入设备后的7天内可以自行在线上购买60天内可以前往直营店进行检测后补买。不过对于线下直营店有一条不成文的规定，即便超过60天只要设备仍在有限保修内通过诊断和外观检查后依然可以补买计划。<br>不过近期有部分用户发帖称该方法已经在部分直营店失效，完成诊断和外观检查后无法进入付款阶段。截止发稿受影响的直营店确认了该问题表示目前该问题出现在第三方渠道的设备，*2部分店员建议这部分设备在错过7天线上购买机会后如果仍然想补充计划可以尝试等待60天在进行尝试。<br><br>*1: 对于该AppleCare的政策来自中国大陆AppleCare权益介绍，权益称用户可以在60天内前往线下补充计划。<br>*2: 该尝试仅作为单个员工建议不意味着一定能够补充。<br><br>小编（<span class="emoji">🤡</span>）锐评： 依然把AppleCare普通用户当<span class="emoji">🤡</span>耍。<br><br><a href="https://t.me/DNSPODT/15138?q=%23Apple">#Apple</a> <a href="https://t.me/DNSPODT/15138?q=%23Applecare">#Applecare</a></p><img src="https://cdn5.telesco.pe/file/hNBZ7gGYr3opZlEYrdzRMb3lxlJ5QbtsbsUOAccsTCT1mSPwiKPk54abtDekfYriLuGsosfjf3KeLXsWzjtBPYc27Ae1_2Opa44LNH7bEhqvlNO6y2jXWaIFkcZp0ReEIV6ijgjcH9AMmoAPY7SVUA-NaNF1-ECjbXSyG6U1JifIX1x16I8UCcTj1kvkuULZ-y5935q5pEerI_gc8Ms3BRIRBPASE1O89swv-ISTMaRHAf5yg0Vyq9wSyeGadNx9BwzMBJZ_Chbl8tJA3TkiIC7yTQpZ2uqgPowqhNm_j2x5DC4dNGPE1FNhXurbtluQ7asxcOf5_QRYS9aEh_og6g.jpg" width="746" height="800" referrerpolicy="no-referrer">
-<h4 id="--atom--宏观经济观察员">🖼 ✖️ Atom -宏观经济观察员</h4>
-<p><span class="emoji">✖️</span> <a href="https://x.com/hongsv11/status/2116795611471380904" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">Atom -宏观经济观察员</a><br><br>央行、证监会将于明天召开座谈会</p><img src="https://cdn4.telesco.pe/file/CoV6f_dYGT5VhtiISh_r_Gu-YsK6IZGVfa2OE6Rk9PY4R3bjCoy1hQKRNbzbf0UhXocJ7a7fim7Mta8HYFVHN0_ZFMaRHbk8irMVPi4VEGHP0n5npoNAJO7oe6gbCXx6rT6AORKqOpYu8HdEbiPzRZ2Qn4L9tRx1zSrT1GADZNT6vW4SOs0wVytHysVo3SehSWO_XzLmU3GWHM01uN0GEHJz1CdFRAVzVJCj86YKb3ocxna7tyNwcwQKsrBBaNKRz7dXIjNoG2ZyvY-mzunte7pAaN4yaqKc1LGgYVV8QMk71qjiRrC5TYJIu_opn2QpeRF3eS9-SQts553vsiPxnw.jpg" width="708" height="800" referrerpolicy="no-referrer">
-<h2 id="热点新闻-1">热点新闻</h2>
-<h3 id="热点新闻-2">热点新闻</h3>
-<h4 id="韩国总统李在明夫妇国务委员和总统府青瓦台工作人员等168人的个人信息一度在网上遭大规模泄露-kbs-2日报道今年6月一份名为乘客名单韩国-比利时">韩国总统李在明夫妇、国务委员和总统府青瓦台工作人员等168人的个人信息一度在网上遭大规模泄露。 KBS 2日报道，今年6月，一份名为“乘客名单（韩国-比利时）”&hellip;</h4>
-<p>韩国总统李在明夫妇、国务委员和总统府青瓦台工作人员等168人的个人信息一度在网上遭大规模泄露。<br>KBS 2日报道，今年6月，一份名为“乘客名单（韩国-比利时）”的文件被传至某付费网络安全服务相关网站上，政府却在信息‌泄露‌约五个月后才‌知情‌。该文件中包含李在明夫妇、时任青瓦台政策室长金容范、国家安保室长魏圣洛、国务总理韩圣淑，以及多个部门长官等高官名单和个人信息。泄露信息包括韩英文姓名、所属机构和职务、出生日期、护照号码，以及护照签发日期和有效期等。<br>上述网站据悉专门提供付费检测服务，可检查电脑文件或网址是否存在恶意软件感染风险。据此推测，上述包含李在明6月出访欧洲期间搭乘总统专机“空军一号”随行人员信息的文件可能是在接受恶意软件检测时被上传至该网站。<br>韩国“空军一号”由总管首脑外交礼宾工作的外交部负责管理。青瓦台方面表示，在得知信息泄露后已经采取行动，外交部等有关部门还将采取进一步措施。外交部表示，严正看待此次事件，正就具体原委等进行深度调查。<br>（<a href="https://cn.yna.co.kr/view/ACK20261103001400881" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">韩联社</a>）</p>
-<h4 id="-乌克兰和俄罗斯的防空警报应用11月1日晚遭到黑客攻击用户收到包括核攻击化学攻击在内的虚假消息-目前尚不清楚网络攻击的幕后黑手也尚不清楚这两起">↩️ 乌克兰和俄罗斯的防空警报应用11月1日晚遭到黑客攻击，用户收到包括核攻击、化学攻击在内的虚假消息。 目前尚不清楚网络攻击的幕后黑手，也尚不清楚这两起&hellip;</h4>
-<div class="rsshub-quote"><blockquote>                                    <p><a href="https://t.me/tnews365/35744"><b>竹新社</b>:</a></p>                                                                        <p>乌克兰第聂伯市两列客运列车10月29日遭俄无人机袭击，造成至少14人死亡、14人受伤。此外，切尔尼戈夫市和克列缅丘格市分别有2人和3人因袭击死亡，另有56人受伤。 俄国防部表示，防空部队在夜间击落了1214架乌克兰无人机。 在乌克兰赫尔松州奥列什基市，局部停火仍在继续，当地居民能够撤离进入俄罗斯或乌克兰。援助物资也在运送途中。 普京29日称赞马斯克是天才，称俄罗斯一直与SpaceX保持联系，协调“星链”的轨道活动。俄罗斯也在建造自己的“星链”卫星。 （美联社）</p>                                </blockquote></div><p>乌克兰和俄罗斯的防空警报应用11月1日晚遭到黑客攻击，用户收到包括核攻击、化学攻击在内的虚假消息。<br>目前尚不清楚网络攻击的幕后黑手，也尚不清楚这两起事件是否相互关联。<br>乌克兰警报服务已恢复正常，俄罗斯警报服务正在恢复中。<br>此外，乌克兰赫尔松州的局部停火已经结束。俄罗斯无人机已在2日凌晨进行多次袭击。<br>（<a href="https://apnews.com/article/russia-ukraine-cyberattacks-emergency-apps-717372f7bbf4e8a805bc918f06f9730f" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">美联社</a>，<a href="https://www.bbc.com/news/articles/c51kdy1ew7zvo" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">BBC</a>）</p>
-<h4 id="-中纪委审结原广州市委书记郭永航案认定他-对抗组织审查在干部选拔任用工作中违规为他人谋取利益违规干预和插手司法活动-无偿接受私营企业主提供">↩️ 中纪委审结原广州市委书记郭永航案，认定他： 对抗组织审查；在干部选拔任用工作中违规为他人谋取利益；违规干预和插手司法活动； 无偿接受私营企业主提供&hellip;</h4>
-<div class="rsshub-quote"><blockquote>                                    <p><a href="https://t.me/tnews365/35388"><b>竹新社</b>:</a></p>                                                                        <p>中共中央政治局6月30日通过《关于马兴瑞问题审查结果和处理意见的报告》，指他完全背离党性原则，严重违背党中央对高级干部提出的政治要求。 对身边工作人员严重违纪违法和涉嫌犯罪问题纵容失察失管，造成不良影响； 本人及亲友违规为他人安排工作； 帮助亲属低价购房，搞权色、钱色交易，纵容放任亲属利用其职务影响谋取巨额利益，大搞家族腐败； 为他人在企业经营、工程承揽、职务提拔等方面谋取利益，本人或伙同亲属、特定关系人受贿。 决定开除他党籍公职，移送检察起诉。 （新华社）</p>                                </blockquote></div><p>中纪委审结原广州市委书记郭永航案，认定他：<br>对抗组织审查；在干部选拔任用工作中违规为他人谋取利益；违规干预和插手司法活动；<br>无偿接受私营企业主提供的高端医疗服务；纵容默许亲属不实际工作而获取薪酬；<br>为他人工程项目承揽、企业进驻工业园区、土地出让方面谋利受贿。<br>决定开除他党籍公职，移送检察起诉。<br>（<a href="https://www.ccdi.gov.cn/toutiaon/202611/t20261102_520007.html" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">中央纪委国家监委</a>）</p>
-<h4 id="波兰宪法法院近日爆发领导权争议-今年以来总理图斯克领导的执政联盟占多数席位的波兰众议院先后选出8名宪法法院法官但其中5人的法官身份未获与反对党法律">波兰宪法法院近日爆发领导权争议。 今年以来，总理图斯克领导的执政联盟占多数席位的波兰众议院先后选出8名宪法法院法官，但其中5人的法官身份未获与反对党法律&hellip;</h4>
-<p>波兰宪法法院近日爆发领导权争议。<br>今年以来，总理图斯克领导的执政联盟占多数席位的波兰众议院先后选出8名宪法法院法官，但其中5人的法官身份未获与反对党法律与公正党结盟的总统和宪法法院院长承认，无法参与案件审理。<br>政府10月30日宣布暂停院长和副院长职务一个月，由法官安娜·科尔温－皮奥特罗夫斯卡暂时主持法院工作。科尔温－皮奥特罗夫斯卡是上述未获总统和院长承认的5人之一。总统纳夫罗茨基中断出访行程返回华沙，与部分法官发生激烈争执，甚至一度发生推搡。<br>纳夫罗茨基称波兰宪法秩序遭到破坏，宪法机构遭“强行占领”，呼吁与议会各派代表举行紧急磋商，以稳定政治局势、恢复宪法秩序。图斯克指责法律与公正党和总统破坏法治。他表示，即使是总统，也无权向法官下达命令或恐吓法官，政府将保障宪法法院的安全和正常运转。<br>科尔温－皮奥特罗夫斯卡计划于11月3日召开法官大会，讨论宪法法院预算等事宜。波兰媒体分析说，部分法官因不认可会议合法性而拒绝参加，会议可能因出席人数不足而无法通过有效决议。<br>此事引发反对党支持者在该法院外聚集抗议，部分抗议者与警方发生冲突，3名闯入法院院区的抗议者被警方控制，冲突造成多人受伤。<br>欧盟委员会10月31日表示，正密切关注波兰宪法法院局势，强调波兰应确保该法院依法正常运转，同时指出波兰众议院有权选举宪法法院法官。欧洲议会保守派和改革主义者党团则批评图斯克政府干涉司法独立。<br>（<a href="https://www.news.cn/world/20261101/24fb51ac3d714b02bf932d8745235a57/c.html" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">新华社</a>）</p>
-<h4 id="-中共五中全会通过的关于持之以恒推进全面从严治党若干重大问题的决定全文公布-坚决抵制商品交换原则和人身依附关系侵蚀党内生活反对搭天线拜码头">↩️ 中共五中全会通过的《关于持之以恒推进全面从严治党若干重大问题的决定》全文公布。 坚决抵制商品交换原则和人身依附关系侵蚀党内生活，反对搭天线拜码头。&hellip;</h4>
-<div class="rsshub-quote"><blockquote>                                    <p><a href="https://t.me/tnews365/35742"><b>竹新社</b>:</a></p>                                                                        <p>中共二十届五中全会10月29日闭幕，增选张升民为中央政治局委员。 出席这次全会的中央委员162人，候补中央委员117人。比四中全会减少36人，比三中全会减少85人，比二十大产生的中央（候补）委员少97人。 确认开除党籍处分：刘建超（原中联部长）金壮龙（原工信部长）雷凡培（原军民办副主任）黄铭（北部战区原司令员）汪海江（西部战区原司令员）刘青松（东部战区原政委）钟绍军（军委办公厅原主任）等24名中央委员；余剑锋（中核集团原董事长）袁洁（航天科工董事长）张忠阳（火箭院原院长）温刚（中国船舶原董事长）方永祥（军…</p>                                </blockquote></div><p>中共五中全会通过的《关于持之以恒推进全面从严治党若干重大问题的决定》全文公布。<br>坚决抵制商品交换原则和人身依附关系侵蚀党内生活，反对搭天线拜码头。健全对结交或充当政治掮客的举报机制。加大党内法规公开力度。<br>拓展党员表达意见渠道。健全党内情况通报制度、情况反映制度。不得压制排挤打击发表不同意见的同志。书记专题会议不得代替常委会议作出决策。<br>动态调整政绩观偏差主要问题清单，列入“只讲发展不讲安全”。<br>对领导班子成员、拟提拔干部、年轻干部做党性鉴别，评议其境界格局和忠诚度廉洁度。深化“讲忠信、尚气节、知廉耻、存戒惧、重自省”传统政德教育。<br>《决定》认为，改革开放后出生的干部比例越来越大，思想不纯组织不纯作风不纯的问题未根本解决。<br>（<a href="https://www.news.cn/20261101/bd5876c937fa4cc7ab5104bf33d7bc73/c.html" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">新华社</a>）</p>
-<h2 id="福利分享">福利分享</h2>
-]]></description><content:encoded><![CDATA[<h2 id="github-热门榜单">GitHub 热门榜单</h2>
-<h4 id="排名-1vercel-labsagent-desktop">排名 1:/vercel-labs/agent-desktop</h4>
-<ul>
-<li>简介: 计算机使用CLI进行AI代理</li>
-<li>URL: <a href="https://github.com/vercel-labs/agent-desktop">https://github.com/vercel-labs/agent-desktop</a></li>
-<li>作者: vercel-labs</li>
-</ul>
-<h4 id="排名-2thedotmackclaude-mem">排名 2:/thedotmack/claude-mem</h4>
-<ul>
-<li>简介: 每个代理的会话间持久上下文——捕获代理在会话期间所做的一切，用AI压缩，并将相关上下文注入到未来的会话中。适用于Claude Code、OpenClaw、Codex、Gemini、Hermes、Copilot、OpenCode+更多</li>
-<li>URL: <a href="https://github.com/thedotmack/claude-mem">https://github.com/thedotmack/claude-mem</a></li>
-<li>作者: thedotmack</li>
-</ul>
-<h4 id="排名-3d4vinciscrapling">排名 3:/D4Vinci/Scrapling</h4>
-<ul>
-<li>简介: 🕷️ 最好的Web抓取框架，可以处理从单个请求到全面抓取的所有内容！不要害羞，加入这里：https://discord.gg/EMgGbDceNQ请点击此处获取每日提示和技巧：https://x.com/Scrapling_dev</li>
-<li>URL: <a href="https://github.com/D4Vinci/Scrapling">https://github.com/D4Vinci/Scrapling</a></li>
-<li>作者: D4Vinci</li>
-</ul>
-<h4 id="排名-4hyprwmhyprland">排名 4:/hyprwm/Hyprland</h4>
-<ul>
-<li>简介: Hyprland是一款独立、高度可定制、动态平铺的Wayland合成器，不会牺牲其外观。</li>
-<li>URL: <a href="https://github.com/hyprwm/Hyprland">https://github.com/hyprwm/Hyprland</a></li>
-<li>作者: hyprwm</li>
-</ul>
-<h4 id="排名-5donchitosclaude-code-game-studios">排名 5:/Donchitos/Claude-Code-Game-Studios</h4>
-<ul>
-<li>简介: 将Claude Code变成一个完整的游戏开发工作室——49个人工智能代理、72个工作流程技能和一个反映真实工作室层次结构的完整协调系统。</li>
-<li>URL: <a href="https://github.com/Donchitos/Claude-Code-Game-Studios">https://github.com/Donchitos/Claude-Code-Game-Studios</a></li>
-<li>作者: Donchitos</li>
-</ul>
-<h4 id="排名-6flashml-orgfreetoken">排名 6:/FlashML-org/FreeToken</h4>
-<ul>
-<li>简介: FreeToken将数据中心规模的模型服务于您的桌面。在本地快速高效地运行大型模型。</li>
-<li>URL: <a href="https://github.com/FlashML-org/FreeToken">https://github.com/FlashML-org/FreeToken</a></li>
-<li>作者: FlashML-org</li>
-</ul>
-<h4 id="排名-8shiyu-coderkronos">排名 8:/shiyu-coder/Kronos</h4>
-<ul>
-<li>简介: Kronos：金融市场语言的基础模型</li>
-<li>URL: <a href="https://github.com/shiyu-coder/Kronos">https://github.com/shiyu-coder/Kronos</a></li>
-<li>作者: shiyu-coder</li>
-</ul>
-<h4 id="排名-9korniakornia">排名 9:/kornia/kornia</h4>
-<ul>
-<li>简介: 🐍 空间人工智能几何计算机视觉库</li>
-<li>URL: <a href="https://github.com/kornia/kornia">https://github.com/kornia/kornia</a></li>
-<li>作者: kornia</li>
-</ul>
-<h4 id="排名-10justvuggcolibri">排名 10:/JustVugg/colibri</h4>
-<ul>
-<li>简介: 在您已经拥有的硬件上运行前沿MoE模型——纯C、零deps、从磁盘流式传输的专家。微小的发动机，巨大的模型。 🐦</li>
-<li>URL: <a href="https://github.com/JustVugg/colibri">https://github.com/JustVugg/colibri</a></li>
-<li>作者: JustVugg</li>
-</ul>
-<h4 id="排名-11mattpocockskills">排名 11:/mattpocock/skills</h4>
-<ul>
-<li>简介: 真正工程师的技能。直接从我的特工目录中。</li>
-<li>URL: <a href="https://github.com/mattpocock/skills">https://github.com/mattpocock/skills</a></li>
-<li>作者: mattpocock</li>
-</ul>
-<h4 id="排名-12max-sixtyworktrunk">排名 12:/max-sixty/worktrunk</h4>
-<ul>
-<li>简介: Worktrunk是一个用于Git工作树管理的CLI，专为并行AI代理工作流而设计</li>
-<li>URL: <a href="https://github.com/max-sixty/worktrunk">https://github.com/max-sixty/worktrunk</a></li>
-<li>作者: max-sixty</li>
-</ul>
-<h4 id="排名-13paperclipaipaperclip">排名 13:/paperclipai/paperclip</h4>
-<ul>
-<li>简介: 每个人都用来管理工作中的代理的开源应用程序</li>
-<li>URL: <a href="https://github.com/paperclipai/paperclip">https://github.com/paperclipai/paperclip</a></li>
-<li>作者: paperclipai</li>
-</ul>
-<h4 id="排名-14karpathynanochat">排名 14:/karpathy/nanochat</h4>
-<ul>
-<li>简介: 100美元能买到的最好的ChatGPT。</li>
-<li>URL: <a href="https://github.com/karpathy/nanochat">https://github.com/karpathy/nanochat</a></li>
-<li>作者: karpathy</li>
-</ul>
-<h4 id="排名-15p-e-wheretic">排名 15:/p-e-w/heretic</h4>
-<ul>
-<li>简介: 训练自由语言模型修改：删除审查、抑制脏话、减少阿谀奉承等</li>
-<li>URL: <a href="https://github.com/p-e-w/heretic">https://github.com/p-e-w/heretic</a></li>
-<li>作者: p-e-w</li>
-</ul>
-<h2 id="v2ex-热门帖子">v2ex 热门帖子</h2>
-<ul>
-<li>1.<a href="https://www.v2ex.com/t/1253999#reply186">[中转站推广]双11活动新用户注册送10元</a></li>
-<li>2.<a href="https://www.v2ex.com/t/1254092#reply108">娶了一个这样的媳妇我该如何自救？</a></li>
-<li>3.<a href="https://www.v2ex.com/t/1254053#reply82">被AI狠狠辱骂了🤡</a></li>
-<li>4.<a href="https://www.v2ex.com/t/1254023#reply80">如何找借口拒绝医生开的中药</a></li>
-<li>5.<a href="https://www.v2ex.com/t/1253995#reply73">熊市持续中就开个银河买纳指或者红利低波ETF吧，“万一免五”股票基金免5大笑脸开户</a></li>
-<li>6.<a href="https://www.v2ex.com/t/1254096#reply56">北京警察上门查无人进屋搜索检查手机</a></li>
-<li>7.<a href="https://www.v2ex.com/t/1253998#reply48">这可能是今年最让JS开发者激动的事情了</a></li>
-<li>8.<a href="https://www.v2ex.com/t/1254054#reply44">「请指教，如何在家复刻川渝火锅」</a></li>
-<li>9.<a href="https://www.v2ex.com/t/1253993#reply39">Linux又一个高危漏洞：CVE-2026-98432</a></li>
-<li>10.<a href="https://www.v2ex.com/t/1254112#reply35">uu远程未来要付费了</a></li>
-<li>11.<a href="https://www.v2ex.com/t/1254040#reply34">Claude确保IP纯净+网络隔离的一个方法</a></li>
-<li>12.<a href="https://www.v2ex.com/t/1254021#reply27">医学生请回答</a></li>
-<li>13.<a href="https://www.v2ex.com/t/1253994#reply26">26年4月DIY的电脑现在赚了4000比大A良心</a></li>
-<li>14.<a href="https://www.v2ex.com/t/1254020#reply26">百度果然还是权威，iOS也想治？</a></li>
-<li>15.<a href="https://www.v2ex.com/t/1254004#reply23">美股、黄金暴跌，发生甚么事了</a></li>
-<li>16.<a href="https://www.v2ex.com/t/1254049#reply23">你说有点存款了，是不是就一定会去炒股？</a></li>
-<li>17.<a href="https://www.v2ex.com/t/1254041#reply22">今天codex异常慢，确信网络没问题</a></li>
-<li>18.<a href="https://www.v2ex.com/t/1254047#reply22">求助！如何注册美区id啊，之前使用giffgaff的电话注册了一个，但后面运营商邮件告知我检测到长期处于大陆地区然后给giffgaff号ban掉了，而由于登录该美区id要使用手机的信息验证码二次认证登录，现在无法使用。</a></li>
-<li>19.<a href="https://www.v2ex.com/t/1254063#reply22">有多少Plus用户想要退订gpt了？有什么替代方案么？</a></li>
-<li>20.<a href="https://www.v2ex.com/t/1254005#reply21">写了个公众号排版工具</a></li>
-<li>21.<a href="https://www.v2ex.com/t/1254028#reply21">罗技又一次稳定发挥</a></li>
-<li>22.<a href="https://www.v2ex.com/t/1254125#reply20">退休后还打算回农村老家养老吗</a></li>
-<li>23.<a href="https://www.v2ex.com/t/1254035#reply19">Codex的过度设计,防御性编程,测试狂魔有解法吗</a></li>
-<li>24.<a href="https://www.v2ex.com/t/1254052#reply18">手脚开裂有没有什么药可以用的？</a></li>
-<li>25.<a href="https://www.v2ex.com/t/1254071#reply18">最近整理了一下，光会员就花了近两百一个月</a></li>
-<li>26.<a href="https://www.v2ex.com/t/1254115#reply18">用AI复刻了Termius，能不能挣点零花钱？</a></li>
-<li>27.<a href="https://www.v2ex.com/t/1254029#reply16">秋游勾起一段旧回忆</a></li>
-<li>28.<a href="https://www.v2ex.com/t/1254003#reply13">[2更]做了个拼豆图纸生成器：现在手机电脑可以扫码互传图纸了</a></li>
-<li>29.<a href="https://www.v2ex.com/t/1254018#reply13">做了一个把旧Android手机变成摄像头的App，找几位有两台手机的朋友试用</a></li>
-<li>30.<a href="https://www.v2ex.com/t/1254057#reply13">广州129元融合套餐3副卡,优惠到期了</a></li>
-<li>31.<a href="https://www.v2ex.com/t/1254073#reply13">苹果CEO特努斯承认iPhoneDuo缺货，我7号发货的Duo512G还有溢价吗？</a></li>
-<li>32.<a href="https://www.v2ex.com/t/1254044#reply12">突然发现ClaudePro取消了5小时限额</a></li>
-<li>33.<a href="https://www.v2ex.com/t/1254079#reply11">国补的快递可以等下班再当面激活吗？</a></li>
-<li>34.<a href="https://www.v2ex.com/t/1254076#reply10">分析大量日志用什么方法ChatGPT好像有限制500m?</a></li>
-<li>35.<a href="https://www.v2ex.com/t/1253992#reply9">QuireKit编辑器的AI-Native是如何设计的？谈谈我对真正AI-Native的理解</a></li>
-<li>36.<a href="https://www.v2ex.com/t/1254027#reply9">claude账号卒了，还有其他方法能让我订阅pro用cc嘛</a></li>
-</ul>
-<h3 id="热点新闻">热点新闻</h3>
-<h4 id="-红果免费短剧用户量超越豆包抖音集团座次生变">🖼 红果免费短剧用户量超越豆包，抖音集团座次生变</h4>
-<p><b>红果免费短剧用户量超越豆包，抖音集团座次生变</b><br><br>11月3日，QuestMobile发布2026中国移动互联网秋季大报告。报告显示，截至2026年9月，抖音集团内部应用座次出现关键变化：红果免费短剧去重总用户量达到4.3亿，超过豆包的4.19亿，成为抖音集团第二大应用。抖音主App以10.29亿去重总用户量继续居首，而去年同期抖音集团前三大应用还是抖音、今日头条和抖音极速版，一年间头部阵容已明显更替。<br><br>来源：<a href="https://x.com/yicaichina/status/2115712908160057642" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">第一财经</a></p><img src="https://cdn5.telesco.pe/file/HSaXL9Ve1s4CNm65d1j0gQOAF6nmJ9XPLeqPnVWXkSCE0qUvA4GWZkNBDn1CsmrWwWq1VP8Vm55I2_6LnfGgk0dMerN2YM0RjMdZD9LQkFHoIcLbbbPTfcS6oIfZ5sAEJPQ4tJWGACdZXmxWsuk9Ea7pc9lEC98M8A15PoknJr4jAyK4XIPImaL4gUH2XWAiDQ23yUv-XBW-5xoljnFFO_S3U4uQddxsFYHzuBpbJnpt4WKScFgRhPfpnnciSNcvL7Ucj5RGa7ASuvjn8982LP6fm7_0t86AaImPEtp_udhwyslqVekDAerGSs_PG8qQLtop-ZtmJl-QyBFcSpYg4A.jpg" width="800" height="477" referrerpolicy="no-referrer">
-<h4 id="-中国经济高层强调市场开放多项政策稳定汇市与股市">↩️ 中国经济高层强调市场开放，多项政策稳定汇市与股市</h4>
-<div class="rsshub-quote"><blockquote>                                    <p><a href="https://t.me/DNSPODT/15139"><b>LoopDNS资讯播报</b>:</a></p>                                                                        <p><span class="emoji">✖️</span> Atom -宏观经济观察员  金融监管部门跨部门协同，是重要的稳市信号  市场期待的是新一轮9.24级别的强政策，而非在原有框架上的小幅优化  924两大工具不缺额度，关键是使用的意愿  预期差之下，行情难免反复，但继续大幅下杀的概率正在收敛  大级别底部不会是尖底，而是在反复震荡中多次确认</p>                                </blockquote></div><p><b>中国经济高层强调市场开放，多项政策稳定汇市与股市</b><br><br>中国经济高层近日在香港重申开放立场，与此同时，内地相关部门采取多项政策措施稳定金融市场。中国人民银行宣布将外汇存款准备金率自11月15日起由百分之四上调至百分之六，此举有效遏制了离岸及在岸人民币此前连涨势头，旨在引导汇率平稳运行。在股市方面，监管部门重启并优化了证券、基金、保险公司互换便利及股票回购增持再贷款等支持工具，力求提振资本市场流动性与投资者信心。业内分析指出，这些调控措施意在平衡吸引全球资本与维持国内市场稳定，但由于基本面承压，市场反应目前相对谨慎。<br><br>来源：<a href="https://www.bloomberg.com/news/articles/2026-11-03/china-talks-up-market-openness-while-steering-stocks-and-yuan" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">彭博社</a></p>
-<h4 id="朝鲜否认参与币安63亿美元加密货币窃案">朝鲜否认参与币安63亿美元加密货币窃案</h4>
-<p><b>朝鲜否认参与币安63亿美元加密货币窃案</b><br><br>针对美国联邦调查局（FBI）指控朝鲜黑客组织参与币安（Binance）价值逾63亿美元加密货币盗窃案一事，朝鲜劳动党中央委员会副部长金与正通过朝中社发表声明，驳斥美方的指控为“荒谬言论”。这是目前已知规模最大的一起加密货币案，FBI此前称该事件由朝鲜黑客团队TraderTraitor所为，并呼吁全球交易所冻结相关资金。金与正表示美方的指责属于严重政治挑衅，并称此举正促使朝方重新审视多项议题。<br><br>分析人士指出，朝方的回应意在防止网络攻击问题成为未来美朝外交接触的谈判前提。此外，在美朝关系持续紧张的背景下，朝鲜军方近期亦加大了导弹试射力度。目前全球加密货币行业对该起重大安全漏洞事件保持高度警惕。<br><br>来源：<a href="https://www.bloomberg.com/news/articles/2026-11-02/north-korea-denies-role-in-6-3-billion-binance-crypto-heist" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">彭博社</a></p>
-<h4 id="人民币持续升值下-中国央行上调金融机构外汇存款准备金率">人民币持续升值下 中国央行上调金融机构外汇存款准备金率</h4>
-<p><b>人民币持续升值下 中国央行上调金融机构外汇存款准备金率 </b><br><br>中国人民银行微信公众号星期二（11月3日）早宣布，为加强金融机构外汇流动性管理，中国人民银行决定，自2026年11月15日起，上调金融机构外汇存款准备金率2个百分点，即外汇存款准备金率由现行的4%提高到6%。<br><br>此举有助于收紧境内美元等外汇流动性，缓解人民币过快升值的压力。<br><br>来源：<a href="https://www.zaobao.com/news/china/story20261103-9936997" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">联合早报</a></p>
-<h4 id="-突发-伊朗最高领袖授权政府谈判">↩️ #突发 伊朗最高领袖授权政府谈判</h4>
-<div class="rsshub-quote"><blockquote>                                    <p><a href="https://t.me/DNSPODT/15106"><b>LoopDNS资讯播报</b>:</a></p>                                                                        <p>伊朗最高领袖敦促各方提出结束战争可接受的条件。  来源：FinancialJuice</p>                                </blockquote></div><p><a href="https://t.me/DNSPODT/15143?q=%23%E7%AA%81%E5%8F%91">#突发</a> <b>伊朗最高领袖授权政府谈判</b><br><br>据伊通社（IRNA）：伊朗最高领袖已授权政府进行谈判。<br><br>来源：<a href="https://x.com/FirstSquawk/status/2117249699837268402" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">First Squawk</a></p>
-<h4 id="当地时间11月2日-迈威尔科技宣布与光通信组件制造商-lumentum-达成最终协议将通过全股票交易收购后者交易隐含企业价值约1150亿美元">当地时间11月2日， 迈威尔科技宣布与光通信组件制造商 Lumentum 达成最终协议，将通过全股票交易收购后者，交易隐含企业价值约1150亿美元。</h4>
-<p>当地时间11月2日， 迈威尔科技宣布与光通信组件制造商 Lumentum 达成最终协议，将通过全股票交易收购后者，交易隐含企业价值约1150亿美元。<br><br>根据协议，Lumentum股东每持有一股，将获得4.5股Marvell股票。按照两家公司10月28日、即交易传闻出现前的收盘价计算，交易溢价约23.9%。<br><br>交易完成后，Marvell现有股东预计持有合并后公司约67%的股份，Lumentum股东持股约33%。Marvell首席执行官Matt Murphy将继续领导合并后的公司。交易预计于2028年上半年完成，仍需获得双方股东及监管机构批准。</p>
-<h4 id="-截至2026年11月2日美元兑人民币汇率已降至664666附近过去12个月人民币对美元累计升值约677">🖼 截至2026年11月2日，美元兑人民币汇率已降至6.64—6.66附近，过去12个月，人民币对美元累计升值约6.77%。</h4>
-<p>截至2026年11月2日，美元兑人民币汇率已降至6.64—6.66附近，过去12个月，人民币对美元累计升值约6.77%。</p><img src="https://cdn5.telesco.pe/file/TX92FMIvDc-3ZYxUqKlsXisRD4iI9fe3LNBbs__mDpG8i2YYrOKgZLjvpAZCq8yBtl9a-LlCyP5oF9ygS66-ifZmW3sha3UmmY4peA5x2VMCtvKeJxkDUKqLRRzozCMvLBChW2fHqCQOdQ166HSKIbvRpTaZWdAN8GWcjSt53mov7C-2Q1x1VjC8JfzEiC9kFGKL1iFcK5kudSTatr4_AY_zULKEec-4Y7W94Uv_wcDzzdBG9McjR3Fv89_6068Egn2ygtwuQz3K5JCHXMwOuQimO8MrP-bhBYdv2aQPcAdbYTUJO0ckyLjXz5JOzAEAo8BX0oQUpmDENdgOB_BPRA.jpg" width="800" height="325" referrerpolicy="no-referrer">
-<h4 id="-linux内核发布74首个候选版本linus称人工智能贡献模式正趋于健康">↩️ Linux内核发布7.4首个候选版本：Linus称人工智能贡献模式正趋于健康</h4>
-<div class="rsshub-quote"><blockquote>                                    <p><a href="https://t.me/DNSPODT/14756"><b>LoopDNS资讯播报</b>:</a></p>                                                                        <p>Debian 社区议案表决：开发者可使用生成式 AI，人类负最终责任  Debian社区近日就大语言模型辅助开发议案完成投票，最终“负责任地使用生成式AI”选项胜出。新政策明确不禁止在软件开发与文档编写中使用AI工具，以协助开发者提升生产力。  该政策同时强调，所有AI辅助生成的代码和文档必须满足质量与法律合规要求，人类开发者须对其承担最终责任。此外，Debian官方鼓励但不强制要求代码贡献者披露AI工具的使用情况。  来源：IT之家</p>                                </blockquote></div><p><b>Linux内核发布7.4首个候选版本：Linus称人工智能贡献模式正趋于健康</b><br><br>近日，Linux内核发布了7.4版本的首个候选版本（RC1）。该版本合并窗口规模庞大，包含近2万次提交，显著高于常规的约1.5万次。Linux创始人林纳斯·托瓦尔兹（Linus Torvalds）表示，代码量激增部分源于人工智能相关工作的涌现，且这些AI触发的修改正更多地融入常规开发阶段，而非在稳定期引发大量额外修复，这标志着项目正在采用更健康的运作模式。不过他也指出，其中部分原因也与7.4版本预计成为下一个长期支持（LTS）版本有关。本次更新的其他主要内容还包括改进对AMD、苹果和谷歌处理器的支持、增强虚拟机安全性以及扩展对多款硬件设备的适配。<br><br>来源：<a href="https://finance.biggo.com/news/3f60411f-a8b2-43a7-9f2b-a1b557a3de9b" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">BigGo</a></p>
-<h4 id="-atom--宏观经济观察员">✖️ Atom -宏观经济观察员</h4>
-<p><span class="emoji">✖️</span> <a href="https://x.com/hongsv11/status/2116888506920526170" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">Atom -宏观经济观察员</a><br><br>金融监管部门跨部门协同，是重要的稳市信号<br><br>市场期待的是新一轮9.24级别的强政策，而非在原有框架上的小幅优化<br><br>924两大工具不缺额度，关键是使用的意愿<br><br>预期差之下，行情难免反复，但继续大幅下杀的概率正在收敛<br><br>大级别底部不会是尖底，而是在反复震荡中多次确认</p>
-<h4 id="-apple疑似正在收紧iphone的applecare补买资格">🖼 Apple疑似正在收紧iPhone的AppleCare补买资格</h4>
-<p><b>Apple疑似正在收紧iPhone的AppleCare补买资格</b><br><br>AppleCare作为一项保障计划对于经常手滑的用户能提供相比保外维修较为便宜的维修价格。<br>*1 通常情况该计划的购买在新购入设备后的7天内可以自行在线上购买60天内可以前往直营店进行检测后补买。不过对于线下直营店有一条不成文的规定，即便超过60天只要设备仍在有限保修内通过诊断和外观检查后依然可以补买计划。<br>不过近期有部分用户发帖称该方法已经在部分直营店失效，完成诊断和外观检查后无法进入付款阶段。截止发稿受影响的直营店确认了该问题表示目前该问题出现在第三方渠道的设备，*2部分店员建议这部分设备在错过7天线上购买机会后如果仍然想补充计划可以尝试等待60天在进行尝试。<br><br>*1: 对于该AppleCare的政策来自中国大陆AppleCare权益介绍，权益称用户可以在60天内前往线下补充计划。<br>*2: 该尝试仅作为单个员工建议不意味着一定能够补充。<br><br>小编（<span class="emoji">🤡</span>）锐评： 依然把AppleCare普通用户当<span class="emoji">🤡</span>耍。<br><br><a href="https://t.me/DNSPODT/15138?q=%23Apple">#Apple</a> <a href="https://t.me/DNSPODT/15138?q=%23Applecare">#Applecare</a></p><img src="https://cdn5.telesco.pe/file/hNBZ7gGYr3opZlEYrdzRMb3lxlJ5QbtsbsUOAccsTCT1mSPwiKPk54abtDekfYriLuGsosfjf3KeLXsWzjtBPYc27Ae1_2Opa44LNH7bEhqvlNO6y2jXWaIFkcZp0ReEIV6ijgjcH9AMmoAPY7SVUA-NaNF1-ECjbXSyG6U1JifIX1x16I8UCcTj1kvkuULZ-y5935q5pEerI_gc8Ms3BRIRBPASE1O89swv-ISTMaRHAf5yg0Vyq9wSyeGadNx9BwzMBJZ_Chbl8tJA3TkiIC7yTQpZ2uqgPowqhNm_j2x5DC4dNGPE1FNhXurbtluQ7asxcOf5_QRYS9aEh_og6g.jpg" width="746" height="800" referrerpolicy="no-referrer">
-<h4 id="--atom--宏观经济观察员">🖼 ✖️ Atom -宏观经济观察员</h4>
-<p><span class="emoji">✖️</span> <a href="https://x.com/hongsv11/status/2116795611471380904" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">Atom -宏观经济观察员</a><br><br>央行、证监会将于明天召开座谈会</p><img src="https://cdn4.telesco.pe/file/CoV6f_dYGT5VhtiISh_r_Gu-YsK6IZGVfa2OE6Rk9PY4R3bjCoy1hQKRNbzbf0UhXocJ7a7fim7Mta8HYFVHN0_ZFMaRHbk8irMVPi4VEGHP0n5npoNAJO7oe6gbCXx6rT6AORKqOpYu8HdEbiPzRZ2Qn4L9tRx1zSrT1GADZNT6vW4SOs0wVytHysVo3SehSWO_XzLmU3GWHM01uN0GEHJz1CdFRAVzVJCj86YKb3ocxna7tyNwcwQKsrBBaNKRz7dXIjNoG2ZyvY-mzunte7pAaN4yaqKc1LGgYVV8QMk71qjiRrC5TYJIu_opn2QpeRF3eS9-SQts553vsiPxnw.jpg" width="708" height="800" referrerpolicy="no-referrer">
-<h2 id="热点新闻-1">热点新闻</h2>
-<h3 id="热点新闻-2">热点新闻</h3>
-<h4 id="韩国总统李在明夫妇国务委员和总统府青瓦台工作人员等168人的个人信息一度在网上遭大规模泄露-kbs-2日报道今年6月一份名为乘客名单韩国-比利时">韩国总统李在明夫妇、国务委员和总统府青瓦台工作人员等168人的个人信息一度在网上遭大规模泄露。 KBS 2日报道，今年6月，一份名为“乘客名单（韩国-比利时）”&hellip;</h4>
-<p>韩国总统李在明夫妇、国务委员和总统府青瓦台工作人员等168人的个人信息一度在网上遭大规模泄露。<br>KBS 2日报道，今年6月，一份名为“乘客名单（韩国-比利时）”的文件被传至某付费网络安全服务相关网站上，政府却在信息‌泄露‌约五个月后才‌知情‌。该文件中包含李在明夫妇、时任青瓦台政策室长金容范、国家安保室长魏圣洛、国务总理韩圣淑，以及多个部门长官等高官名单和个人信息。泄露信息包括韩英文姓名、所属机构和职务、出生日期、护照号码，以及护照签发日期和有效期等。<br>上述网站据悉专门提供付费检测服务，可检查电脑文件或网址是否存在恶意软件感染风险。据此推测，上述包含李在明6月出访欧洲期间搭乘总统专机“空军一号”随行人员信息的文件可能是在接受恶意软件检测时被上传至该网站。<br>韩国“空军一号”由总管首脑外交礼宾工作的外交部负责管理。青瓦台方面表示，在得知信息泄露后已经采取行动，外交部等有关部门还将采取进一步措施。外交部表示，严正看待此次事件，正就具体原委等进行深度调查。<br>（<a href="https://cn.yna.co.kr/view/ACK20261103001400881" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">韩联社</a>）</p>
-<h4 id="-乌克兰和俄罗斯的防空警报应用11月1日晚遭到黑客攻击用户收到包括核攻击化学攻击在内的虚假消息-目前尚不清楚网络攻击的幕后黑手也尚不清楚这两起">↩️ 乌克兰和俄罗斯的防空警报应用11月1日晚遭到黑客攻击，用户收到包括核攻击、化学攻击在内的虚假消息。 目前尚不清楚网络攻击的幕后黑手，也尚不清楚这两起&hellip;</h4>
-<div class="rsshub-quote"><blockquote>                                    <p><a href="https://t.me/tnews365/35744"><b>竹新社</b>:</a></p>                                                                        <p>乌克兰第聂伯市两列客运列车10月29日遭俄无人机袭击，造成至少14人死亡、14人受伤。此外，切尔尼戈夫市和克列缅丘格市分别有2人和3人因袭击死亡，另有56人受伤。 俄国防部表示，防空部队在夜间击落了1214架乌克兰无人机。 在乌克兰赫尔松州奥列什基市，局部停火仍在继续，当地居民能够撤离进入俄罗斯或乌克兰。援助物资也在运送途中。 普京29日称赞马斯克是天才，称俄罗斯一直与SpaceX保持联系，协调“星链”的轨道活动。俄罗斯也在建造自己的“星链”卫星。 （美联社）</p>                                </blockquote></div><p>乌克兰和俄罗斯的防空警报应用11月1日晚遭到黑客攻击，用户收到包括核攻击、化学攻击在内的虚假消息。<br>目前尚不清楚网络攻击的幕后黑手，也尚不清楚这两起事件是否相互关联。<br>乌克兰警报服务已恢复正常，俄罗斯警报服务正在恢复中。<br>此外，乌克兰赫尔松州的局部停火已经结束。俄罗斯无人机已在2日凌晨进行多次袭击。<br>（<a href="https://apnews.com/article/russia-ukraine-cyberattacks-emergency-apps-717372f7bbf4e8a805bc918f06f9730f" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">美联社</a>，<a href="https://www.bbc.com/news/articles/c51kdy1ew7zvo" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">BBC</a>）</p>
-<h4 id="-中纪委审结原广州市委书记郭永航案认定他-对抗组织审查在干部选拔任用工作中违规为他人谋取利益违规干预和插手司法活动-无偿接受私营企业主提供">↩️ 中纪委审结原广州市委书记郭永航案，认定他： 对抗组织审查；在干部选拔任用工作中违规为他人谋取利益；违规干预和插手司法活动； 无偿接受私营企业主提供&hellip;</h4>
-<div class="rsshub-quote"><blockquote>                                    <p><a href="https://t.me/tnews365/35388"><b>竹新社</b>:</a></p>                                                                        <p>中共中央政治局6月30日通过《关于马兴瑞问题审查结果和处理意见的报告》，指他完全背离党性原则，严重违背党中央对高级干部提出的政治要求。 对身边工作人员严重违纪违法和涉嫌犯罪问题纵容失察失管，造成不良影响； 本人及亲友违规为他人安排工作； 帮助亲属低价购房，搞权色、钱色交易，纵容放任亲属利用其职务影响谋取巨额利益，大搞家族腐败； 为他人在企业经营、工程承揽、职务提拔等方面谋取利益，本人或伙同亲属、特定关系人受贿。 决定开除他党籍公职，移送检察起诉。 （新华社）</p>                                </blockquote></div><p>中纪委审结原广州市委书记郭永航案，认定他：<br>对抗组织审查；在干部选拔任用工作中违规为他人谋取利益；违规干预和插手司法活动；<br>无偿接受私营企业主提供的高端医疗服务；纵容默许亲属不实际工作而获取薪酬；<br>为他人工程项目承揽、企业进驻工业园区、土地出让方面谋利受贿。<br>决定开除他党籍公职，移送检察起诉。<br>（<a href="https://www.ccdi.gov.cn/toutiaon/202611/t20261102_520007.html" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">中央纪委国家监委</a>）</p>
-<h4 id="波兰宪法法院近日爆发领导权争议-今年以来总理图斯克领导的执政联盟占多数席位的波兰众议院先后选出8名宪法法院法官但其中5人的法官身份未获与反对党法律">波兰宪法法院近日爆发领导权争议。 今年以来，总理图斯克领导的执政联盟占多数席位的波兰众议院先后选出8名宪法法院法官，但其中5人的法官身份未获与反对党法律&hellip;</h4>
-<p>波兰宪法法院近日爆发领导权争议。<br>今年以来，总理图斯克领导的执政联盟占多数席位的波兰众议院先后选出8名宪法法院法官，但其中5人的法官身份未获与反对党法律与公正党结盟的总统和宪法法院院长承认，无法参与案件审理。<br>政府10月30日宣布暂停院长和副院长职务一个月，由法官安娜·科尔温－皮奥特罗夫斯卡暂时主持法院工作。科尔温－皮奥特罗夫斯卡是上述未获总统和院长承认的5人之一。总统纳夫罗茨基中断出访行程返回华沙，与部分法官发生激烈争执，甚至一度发生推搡。<br>纳夫罗茨基称波兰宪法秩序遭到破坏，宪法机构遭“强行占领”，呼吁与议会各派代表举行紧急磋商，以稳定政治局势、恢复宪法秩序。图斯克指责法律与公正党和总统破坏法治。他表示，即使是总统，也无权向法官下达命令或恐吓法官，政府将保障宪法法院的安全和正常运转。<br>科尔温－皮奥特罗夫斯卡计划于11月3日召开法官大会，讨论宪法法院预算等事宜。波兰媒体分析说，部分法官因不认可会议合法性而拒绝参加，会议可能因出席人数不足而无法通过有效决议。<br>此事引发反对党支持者在该法院外聚集抗议，部分抗议者与警方发生冲突，3名闯入法院院区的抗议者被警方控制，冲突造成多人受伤。<br>欧盟委员会10月31日表示，正密切关注波兰宪法法院局势，强调波兰应确保该法院依法正常运转，同时指出波兰众议院有权选举宪法法院法官。欧洲议会保守派和改革主义者党团则批评图斯克政府干涉司法独立。<br>（<a href="https://www.news.cn/world/20261101/24fb51ac3d714b02bf932d8745235a57/c.html" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">新华社</a>）</p>
-<h4 id="-中共五中全会通过的关于持之以恒推进全面从严治党若干重大问题的决定全文公布-坚决抵制商品交换原则和人身依附关系侵蚀党内生活反对搭天线拜码头">↩️ 中共五中全会通过的《关于持之以恒推进全面从严治党若干重大问题的决定》全文公布。 坚决抵制商品交换原则和人身依附关系侵蚀党内生活，反对搭天线拜码头。&hellip;</h4>
-<div class="rsshub-quote"><blockquote>                                    <p><a href="https://t.me/tnews365/35742"><b>竹新社</b>:</a></p>                                                                        <p>中共二十届五中全会10月29日闭幕，增选张升民为中央政治局委员。 出席这次全会的中央委员162人，候补中央委员117人。比四中全会减少36人，比三中全会减少85人，比二十大产生的中央（候补）委员少97人。 确认开除党籍处分：刘建超（原中联部长）金壮龙（原工信部长）雷凡培（原军民办副主任）黄铭（北部战区原司令员）汪海江（西部战区原司令员）刘青松（东部战区原政委）钟绍军（军委办公厅原主任）等24名中央委员；余剑锋（中核集团原董事长）袁洁（航天科工董事长）张忠阳（火箭院原院长）温刚（中国船舶原董事长）方永祥（军…</p>                                </blockquote></div><p>中共五中全会通过的《关于持之以恒推进全面从严治党若干重大问题的决定》全文公布。<br>坚决抵制商品交换原则和人身依附关系侵蚀党内生活，反对搭天线拜码头。健全对结交或充当政治掮客的举报机制。加大党内法规公开力度。<br>拓展党员表达意见渠道。健全党内情况通报制度、情况反映制度。不得压制排挤打击发表不同意见的同志。书记专题会议不得代替常委会议作出决策。<br>动态调整政绩观偏差主要问题清单，列入“只讲发展不讲安全”。<br>对领导班子成员、拟提拔干部、年轻干部做党性鉴别，评议其境界格局和忠诚度廉洁度。深化“讲忠信、尚气节、知廉耻、存戒惧、重自省”传统政德教育。<br>《决定》认为，改革开放后出生的干部比例越来越大，思想不纯组织不纯作风不纯的问题未根本解决。<br>（<a href="https://www.news.cn/20261101/bd5876c937fa4cc7ab5104bf33d7bc73/c.html" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">新华社</a>）</p>
-<h2 id="福利分享">福利分享</h2>
 ]]></content:encoded></item></channel></rss>
