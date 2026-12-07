@@ -1,4 +1,236 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>打工人日志</title><link>https://www.jobcher.com/</link><description>打工人日志（Jobcher）——面向开发者与运维的技术博客，覆盖 Kubernetes、Docker、Linux、监控、AI 与开发者工具的实战教程与干货。</description><generator>Hugo</generator><language>zh-cn</language><copyright>Copyright © 2022-2026 All Rights Reserved.</copyright><managingEditor>nb@nbtyfood.com (jobcher)</managingEditor><webMaster>nb@nbtyfood.com (jobcher)</webMaster><lastBuildDate>Sun, 06 Dec 2026 00:00:00 +0800</lastBuildDate><atom:link href="https://www.jobcher.com/index.xml" rel="self" type="application/rss+xml"/><item><title>2026-12-06 打工人日报</title><link>https://www.jobcher.com/new/daily/github_trending_2026-12-06/</link><pubDate>Sun, 06 Dec 2026 00:00:00 +0800</pubDate><author>nb@nbtyfood.com (jobcher)</author><guid isPermaLink="true">https://www.jobcher.com/new/daily/github_trending_2026-12-06/</guid><description><![CDATA[<h2 id="github-热门榜单">GitHub 热门榜单</h2>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>打工人日志</title><link>https://www.jobcher.com/</link><description>打工人日志（Jobcher）——面向开发者与运维的技术博客，覆盖 Kubernetes、Docker、Linux、监控、AI 与开发者工具的实战教程与干货。</description><generator>Hugo</generator><language>zh-cn</language><copyright>Copyright © 2022-2026 All Rights Reserved.</copyright><managingEditor>nb@nbtyfood.com (jobcher)</managingEditor><webMaster>nb@nbtyfood.com (jobcher)</webMaster><lastBuildDate>Mon, 07 Dec 2026 00:00:00 +0800</lastBuildDate><atom:link href="https://www.jobcher.com/index.xml" rel="self" type="application/rss+xml"/><item><title>2026-12-07 打工人日报</title><link>https://www.jobcher.com/new/daily/github_trending_2026-12-07/</link><pubDate>Mon, 07 Dec 2026 00:00:00 +0800</pubDate><author>nb@nbtyfood.com (jobcher)</author><guid isPermaLink="true">https://www.jobcher.com/new/daily/github_trending_2026-12-07/</guid><description><![CDATA[<h2 id="github-热门榜单">GitHub 热门榜单</h2>
+<h4 id="排名-1niko1221strata">排名 1:/Niko1221/Strata</h4>
+<ul>
+<li>简介: 任何消费类硬件上的大型AI模型：一键安装Windows/Linux/Mac。Strata推理引擎支持所有Intel、AMD、Nvidia和Apple硬件。</li>
+<li>URL: <a href="https://github.com/Niko1221/Strata">https://github.com/Niko1221/Strata</a></li>
+<li>作者: Niko1221</li>
+</ul>
+<h4 id="排名-2bitcoinbitcoin">排名 2:/bitcoin/bitcoin</h4>
+<ul>
+<li>简介: 比特币核心集成/暂存树</li>
+<li>URL: <a href="https://github.com/bitcoin/bitcoin">https://github.com/bitcoin/bitcoin</a></li>
+<li>作者: bitcoin</li>
+</ul>
+<h4 id="排名-4jundotomlx">排名 4:/jundot/omlx</h4>
+<ul>
+<li>简介: 用于Apple Silicon的LLM推理服务器，具有连续批处理和SSD缓存功能，可通过macOS菜单栏进行管理</li>
+<li>URL: <a href="https://github.com/jundot/omlx">https://github.com/jundot/omlx</a></li>
+<li>作者: jundot</li>
+</ul>
+<h4 id="排名-5jesdga95basalt">排名 5:/jesdga95/basalt</h4>
+<ul>
+<li>简介: 针对NVIDIA Blackwell优化的本地推理引擎</li>
+<li>URL: <a href="https://github.com/jesdga95/basalt">https://github.com/jesdga95/basalt</a></li>
+<li>作者: jesdga95</li>
+</ul>
+<h4 id="排名-6infisicalinfisical">排名 6:/Infisical/infisical</h4>
+<ul>
+<li>简介: Infisical是一个开源平台，用于保护机密、证书、访问和AI代理。</li>
+<li>URL: <a href="https://github.com/Infisical/infisical">https://github.com/Infisical/infisical</a></li>
+<li>作者: Infisical</li>
+</ul>
+<h4 id="排名-7chromedevtoolschrome-devtools-mcp">排名 7:/ChromeDevTools/chrome-devtools-mcp</h4>
+<ul>
+<li>简介: 用于编码代理的Chrome DevTools</li>
+<li>URL: <a href="https://github.com/ChromeDevTools/chrome-devtools-mcp">https://github.com/ChromeDevTools/chrome-devtools-mcp</a></li>
+<li>作者: ChromeDevTools</li>
+</ul>
+<h4 id="排名-8rindigicm-architect">排名 8:/RinDig/icm-architect</h4>
+<ul>
+<li>简介: 代理技能：将任何流程、想法或问题设计到ICM工作区（文件夹结构作为代理架构），或将现有文件夹重组为一个</li>
+<li>URL: <a href="https://github.com/RinDig/icm-architect">https://github.com/RinDig/icm-architect</a></li>
+<li>作者: RinDig</li>
+</ul>
+<h4 id="排名-9unslothaiunsloth">排名 9:/unslothai/unsloth</h4>
+<ul>
+<li>简介: 运行和训练LLM和扩散模型的本地UI。支持GGUF、MLX、Qwen4、DeepSeek-V4.1、MiniMax-H3、Gemma 4、FLUX等。</li>
+<li>URL: <a href="https://github.com/unslothai/unsloth">https://github.com/unslothai/unsloth</a></li>
+<li>作者: unslothai</li>
+</ul>
+<h4 id="排名-10thesysdevopenui">排名 10:/thesysdev/openui</h4>
+<ul>
+<li>简介: 生成式UI的开放标准</li>
+<li>URL: <a href="https://github.com/thesysdev/openui">https://github.com/thesysdev/openui</a></li>
+<li>作者: thesysdev</li>
+</ul>
+<h4 id="排名-11arnasdonwacrm">排名 11:/ArnasDon/wacrm</h4>
+<ul>
+<li>简介: WhatsApp的自托管CRM模板——共享收件箱、联系人、销售渠道、广播，无代码自动化。把它叉起来，给它打上品牌，招待它。</li>
+<li>URL: <a href="https://github.com/ArnasDon/wacrm">https://github.com/ArnasDon/wacrm</a></li>
+<li>作者: ArnasDon</li>
+</ul>
+<h4 id="排名-12bittersecuritydecepticon">排名 12:/BitterSecurity/Decepticon</h4>
+<ul>
+<li>简介: 红队自主黑客代理</li>
+<li>URL: <a href="https://github.com/BitterSecurity/Decepticon">https://github.com/BitterSecurity/Decepticon</a></li>
+<li>作者: BitterSecurity</li>
+</ul>
+<h2 id="v2ex-热门帖子">v2ex 热门帖子</h2>
+<ul>
+<li>1.<a href="https://www.v2ex.com/t/1262604#reply10">离音1.7.6本地的音乐播放器（iPhone/iPad/Apple芯片Mac）无内嵌广告、无订阅、无追踪，Wi-Fi拖歌、APE/FLAC/DSD10段均衡器，再送一波永久会员码</a></li>
+<li>2.<a href="https://www.v2ex.com/t/1262606#reply5">震荡行情开个银河免5定投纳指或者ETF吧，股票也有免5，抽键盘迈从Ace68V2</a></li>
+<li>3.<a href="https://www.v2ex.com/t/1262605#reply3">AbcTab1.6.0更新：多屏显示策略、应用黑名单和重做的设置界面，顺便送10个激活码</a></li>
+<li>4.<a href="https://www.v2ex.com/t/1262609#reply3">公司要降薪2k，怎么办</a></li>
+<li>5.<a href="https://www.v2ex.com/t/1262603#reply2">AI挖洞太强了，请使用trzsz/tssh相关软件的兄弟们尽快升级。</a></li>
+<li>6.<a href="https://www.v2ex.com/t/1262607#reply1">agent开发到底在做什么</a></li>
+<li>7.<a href="https://www.v2ex.com/t/1262608#reply1">如何迁移codex的session到agy</a></li>
+<li>8.<a href="https://www.v2ex.com/t/1262610#reply0">阿里云部分ip被运营商rst</a></li>
+</ul>
+<h3 id="热点新闻">热点新闻</h3>
+<h4 id="美国国家安全局考虑限制人工智能企业开展密码学研究">美国国家安全局考虑限制人工智能企业开展密码学研究</h4>
+<p><b>美国国家安全局考虑限制人工智能企业开展密码学研究</b><br><br>据路透社12月6日报道，美国国家安全局（NSA）正在考虑对人工智能企业开展的密码学研究实施更严格的限制，以应对AI技术可能发现现有加密算法安全漏洞所带来的风险。相关提案包括要求从事敏感密码学研究的人员取得美国政府安全许可、限制商业AI用户探测加密算法漏洞，以及要求NSA优先审查AI辅助密码破解研究取得的重要成果。据消息人士透露，Google、OpenAI和Anthropic已应NSA要求暂停部分相关研究，其中Google自11月起基本停止此类研究，Anthropic则自10月起处于暂停状态。<br><br>来源：<a href="https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">路透社</a></p>
+<h4 id="美国司法部称暂无证据显示英伟达及黄仁勋涉及刑事犯罪">美国司法部称暂无证据显示英伟达及黄仁勋涉及刑事犯罪</h4>
+<p><b>美国司法部称暂无证据显示英伟达及黄仁勋涉及刑事犯罪</b><br><br>美国司法部长托德·布兰奇12月6日表示，司法部目前没有证据表明英伟达（NVIDIA）及其首席执行官黄仁勋涉嫌刑事犯罪，并称英伟达一直积极配合相关调查，属于政府调查工作的合作伙伴。美国司法部正在追查芯片走私者，而非英伟达。该公司收到传票，是因为其掌握相关信息，而非因其是调查对象。<br><br>来源：<a href="https://www.bloomberg.com/news/articles/2026-12-06/doj-s-blanche-says-no-evidence-huang-nvidia-committed-crimes" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">彭博社</a></p>
+<h4 id="deepseek撤下官网ai风险管理政策文件社区消息称系员工未经授权使用ai辅助起草">DeepSeek撤下官网AI风险管理政策文件，社区消息称系员工未经授权使用AI辅助起草</h4>
+<p><b>DeepSeek撤下官网AI风险管理政策文件，社区消息称系员工未经授权使用AI辅助起草</b><br><br>12月3日晚，人工智能公司DeepSeek在其官网发布《AI系统性风险管理政策摘要》，内容涉及将模型按风险分级及特定情况下不再公开前沿模型权重等条款，引发外媒关注及全球开源社区对该公司转向闭源的担忧。然而，该文件在发布后不久便被撤下，目前官网相关入口及PDF链接均已失效。<br><br>针对文件下架原因，多个社交平台账号流传的消息及截图显示，该文件系公司个别法务员工为快速配合欧盟《人工智能法案》监管要求，在理解不够全面的情况下使用AI辅助起草，并在未经内部审核与授权的情况下发布至官网二级页面。据称相关内容与公司战略不符，公司发现后已第一时间撤下并规范了对外发布审批流程。目前，文件被撤下的事实已获多方证实，但上述具体撤回原因尚未得到DeepSeek官方正式回应。<br><br>来源：<a href="https://tech.ifeng.com/c/8yaJOMNQxOY" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">凤凰科技</a> / <a href="https://www.zhihu.com/question/2112565731204375932" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">知乎</a> / <a href="https://x.com/Fei2411/status/2129101136850571523" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">Fei2411</a> / <a href="https://x.com/LJL06019/status/2129395804372877473" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">LJL06019</a> / <a href="https://x.com/MaxForAI/status/2128970276214084015" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">MaxForAI</a></p>
+<h4 id="openai-和-anthropic-关于密码学近期进展的联合声明">OpenAI 和 Anthropic 关于密码学近期进展的联合声明</h4>
+<p>OpenAI 和 Anthropic 关于密码学近期进展的联合声明<br><br><br><a href="https://openai.com/index/joint-statement-recent-advances-cryptography/" target="_blank" rel="noopener">https://openai.com/index/joint-statement-recent-advances-cryptography/</a></p><blockquote><b>OpenAI</b><br><b><a href="https://openai.com/index/joint-statement-recent-advances-cryptography">Joint statement from OpenAI and Anthropic on recent advances in cryptography</a></b><br><p>OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.</p><img src="https://cdn4.telesco.pe/file/iFRVe45CUPETcPVdXOMKOyG7YwgvVhf7Qo1hlZBml316GgiUMZdnt12z87vZiIZ0ReTVCu8lfizThYNY1axbnpdGf3FIW87mZlB9Qq8_-NUNYms-UgRAqegZ1dePsPYhWTJAK6felVVg5brMZVA6AJ99a_22lof-5H5MGul1959InBMsI2Tr-Xi1hXNWdw1zHZlZDeES24sWnVdXwm5U1AKDkMFZnCzvRxyDWB2DlQ7Q1YRtZPELw4ooQFZ00a8aBgVLZXiJdG5wl0CbZBkE1A79xgLz4zTtGbGtFi5pyVcVxO3D3foZ8-njaohYEVDbhf2PdJh6_hTJbigZCHcnGA.jpg" referrerpolicy="no-referrer"></blockquote>
+<h4 id="-比特盘中跌破-41000-美元创下自-2024-年-1-月以来新低">↩️ 比特盘中跌破 41000 美元，创下自 2024 年 1 月以来新低。</h4>
+<div class="rsshub-quote"><blockquote>                                    <p><a href="https://t.me/DNSPODT/15314"><b>LoopDNS资讯播报</b>:</a></p>                                                                        <p>比特币价格一度下跌11.6%，跌破52300美元，创2024年8月以来盘中最低水平。</p>                                </blockquote></div><p>比特盘中跌破 41000 美元，创下自 2024 年 1 月以来新低。</p>
+<h4 id="人们往往高估了-anthropic-模型训练所消耗的算力">人们往往高估了 Anthropic 模型训练所消耗的算力。</h4>
+<p></p><blockquote>人们往往高估了 Anthropic 模型训练所消耗的算力。<br><br>我们今年发布的大多数 Claude 模型，包括那些推动能力前沿的模型，其训练所使用的算力都不到 1e26 FLOPs（即一次训练运行中所执行的计算总量）。在许多情况下，实际使用的算力还要少得多。这对于 AI 的发展节奏和监管方式都有着重要影响。<br><br>关于发展节奏（Pacing）： 这意味着，训练算力并不像许多人想象的那样，能够有效衡量 AI 能力前沿的推进速度。近期大量能力提升实际上来自算法的改进。随着 AI 越来越多地参与这类研究，即使训练任务的规模没有显著扩大，技术进步的速度也可能继续加快。<br><br>显然，算力对于 AI 研发仍然至关重要。但任何试图管理 AI 发展节奏的监管机制，都必须关注模型实际能够做到什么，以及 AI 加速研究进程的速度，而不能仅仅依据训练任务的规模来制定规则。</blockquote><br><b>▎</b><a href="https://x.com/Sam_McCandlish/status/2128885908955160845" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);"><b>Source</b></a><p></p>
+<h4 id="-沈海高速福鼎段隧道着火事故致26人死亡">🖼 沈海高速福鼎段隧道着火事故致26人死亡</h4>
+<p><b>沈海高速福鼎段隧道着火事故致26人死亡</b><br><br>12月5日，新华社记者从福建省宁德市相关部门获悉，沈海高速福鼎段一隧道内发生车辆着火事故致26人死亡。<br><br>福鼎市应急管理局5日上午发布通报称，2026年12月5日0时许，一辆重型半挂牵引车在沈海高速A道1874公里400米处吉坑隧道内起火并产生大量浓烟，导致途经隧道内的车辆人员被困。接警后，高速交警、消防救援、医疗急救、应急管理、交通运输等部门人员迅速赶赴现场，开展现场搜救、伤员救治、消防灭火、交通疏导等工作。<br><br>经现场搜救，22人确认无生命体征，另有4人送往医院救治无效死亡。<br><br>通报称，目前火已扑灭，道路交通管制、伤员救治、事故调查等善后工作正在有序开展。事故路段暂未恢复通行，请过往驾驶人关注高速路况提示，服从现场指挥，合理规划出行路线。<br><br>消息来源：<a href="https://www.news.cn/20261205/aed67b22e7824ad484cea6699090f041/c.html" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">新华社</a></p><img src="https://cdn5.telesco.pe/file/vqV-h3xkDAldeeR-OPXPNvWw0cJP8w3O2DwOMgxyUTqhuLkCWhLiYlC4rpUfaP4TlQHy4pD8YaunsAeLgIsrrr_7439AJ-KzUVaLv36c7CoEOdhmWkztKB_4Ed1qxvE3zll9dMJUfzLuiDKd16nPhU2DkhMr1kI4dMRLfaBrYyscaJXW8UDgUjxmhmc2S3CuVn4hS9Nb1rGy5bb6QDmduWnABfvApz_3xBs6NxSC7EsENqWLWlZQkLHnFE9GWvSEV5Ph6h7cPkV_Z5jqfpA5BCR9mdm5XFjQLyaSwNQdOC858CWcqL8nX_F6FQLiI8iHlYgu_c4u5ZC3GmAGb6N0sw.jpg" width="582" height="475" referrerpolicy="no-referrer">
+<h4 id="关键的问题是找到问题的关键">关键的问题是找到问题的关键</h4>
+<p><a href="https://telegra.ph/%E5%85%B3%E9%94%AE%E7%9A%84%E9%97%AE%E9%A2%98%E6%98%AF%E6%89%BE%E5%88%B0%E9%97%AE%E9%A2%98%E7%9A%84%E5%85%B3%E9%94%AE-12-05" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);"><b>关键的问题是找到问题的关键</b></a><br><br><b>▎</b><a href="https://mp.weixin.qq.com/s/_PS3msb6HHnw9bf8IGORcA" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);"><b>Source</b></a></p><blockquote><b>Telegraph</b><br><b><a href="https://telegra.ph/%E5%85%B3%E9%94%AE%E7%9A%84%E9%97%AE%E9%A2%98%E6%98%AF%E6%89%BE%E5%88%B0%E9%97%AE%E9%A2%98%E7%9A%84%E5%85%B3%E9%94%AE-12-05">关键的问题是找到问题的关键</a></b><br><p>许多朋友让我谈谈现在的货币/财政格局。 要理解当下美国的货币-财政困境，需要对08危机后的经济与政策叙事有完整的认识。 简言之，08-09以后，银行因强监管受约束，私人部门因去杠杆而受约束。此时在零利率下界和非常规货币政策被轮番祭出以后，经济体系中迫切需要一个主导性的借款者，而此时财政赤字的挤入就变得恰逢其时，可惜的是，奥巴马输掉中选以后，财政迎来了自动减支机制，财政赤字在此后几年迅速收窄。 那时的宏观研究员，听到的都是诸如全球储蓄过剩、长期停滞、菲利普斯曲线平坦化这种名词，在当时的三低环境中，FTPL…</p></blockquote>
+<h4 id="多家中小银行密集下调存款利率-覆盖短中长期多个期限">多家中小银行密集下调存款利率 覆盖短中长期多个期限</h4>
+<p></p><blockquote expandable=""><b>多家中小银行密集下调存款利率 覆盖短中长期多个期限</b><br><br>近期，国内多家地方性中小银行宣布下调存款利率，调整范围涵盖短、中、长期限。自11月下旬至12月初，包括江苏银行北京地区、辽宁振兴银行以及多地村镇银行均陆续对整存整取产品利率作出调降。其中，江苏银行北京地区将三年期、五年期整存整取最高利率分别下调至1.6%和1.5%，并将三年期起存门槛由5万元降至1万元；辽宁振兴银行则自12月4日起对三个月至五年期存款利率全面下调5至20个基点不等。<br><br>此外，昌吉国民村镇银行、南京浦口靖发村镇银行及上海松江富明村镇银行也相继跟进，对不同期限存款产品进行了5至15个基点的下调。部分机构表示，此次利率调整主要依据贷款市场报价利率（LPR）及资金市场利率变化，并结合自身存款产品结构进行动态优化，旨在进一步稳定银行负债端成本。<br><br>来源：<a href="https://www.thepaper.cn/newsDetail_forward_34630294" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">澎湃新闻</a></blockquote><p></p>
+<h2 id="热点新闻-1">热点新闻</h2>
+<h3 id="热点新闻-2">热点新闻</h3>
+<h4 id="-美军中央司令部12月6日称美军f-16战机坠毁系因另一架美军飞机错误瞄准导致此前伊朗多次使用无人机和导弹威胁霍尔木兹海峡及附近海域的商船和美军">↩️ 美军中央司令部12月6日称，美军F-16战机坠毁系因另一架美军飞机“错误瞄准”导致。此前伊朗多次使用无人机和导弹威胁霍尔木兹海峡及附近海域的商船和美军。&hellip;</h4>
+<div class="rsshub-quote"><blockquote>                                    <p><a href="https://t.me/tnews365/35843"><b>竹新社</b>:</a></p>                                                                        <p>美军一架F-16战斗机12月4日在霍尔木兹海峡附近坠毁，飞行员逃生后被无人艇救起。目前尚未公布坠毁原因，消息人士称初步迹象显示战机被击落。 （CNN）</p>                                </blockquote></div><p>美军中央司令部12月6日称，美军F-16战机坠毁系因另一架美军飞机“错误瞄准”导致。此前伊朗多次使用无人机和导弹威胁霍尔木兹海峡及附近海域的商船和美军。飞行员目前情况良好。全面调查仍在进行。<br>此外，国防部早些时候宣布，将用“错误瞄准”替代“友军误击”，描述友军部队对美军或盟军的交战。<br>（<a href="https://apnews.com/article/iran-hormuz-f16-friendly-fire-e422e4a81b3ca927623fa991d94f8b6c" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">美联社</a>）</p>
+<h4 id="-以色列正直党领导人艾森科特12月6日晚正式通知总统赫尔佐格他已成功组建政府-艾森科特随后表示他已决定将一个紧急政府提交议会表决目前尚未与">↩️ 以色列正直党领导人艾森科特12月6日晚正式通知总统赫尔佐格，他已成功组建政府。 艾森科特随后表示，他已决定将一个“紧急政府”提交议会表决。目前尚未与&hellip;</h4>
+<div class="rsshub-quote"><blockquote>                                    <p><a href="https://t.me/tnews365/35830"><b>竹新社</b>:</a></p>                                                                        <p>以色列正直党领导人艾森科特12月1日表示，已与“变革阵营”所有政党达成联盟协议，为下一步也是最重要阶段做好准备并协调一致。 艾森科特再次重申将设立国家调查委员会，增强以色列国防军，恢复政府部门，并恢复领导层的理智与政治家风范。 目前正直党已与前总理贝内特和拉皮德组建的团结党、戈兰领导的民主党、利伯曼领导的“以色列是我们的家园”党达成协议。但联盟四党仅有48个议会席位，尚未达到多数。 圣经犹太教联盟党的拉比领导层将于1日晚开会，审阅艾森科特的极端正统派草案框架，决定是否继续与艾森科特达成联盟协议。 特朗普1…</p>                                </blockquote></div><p>以色列正直党领导人艾森科特12月6日晚正式通知总统赫尔佐格，他已成功组建政府。<br>艾森科特随后表示，他已决定将一个“紧急政府”提交议会表决。目前尚未与极端正统派犹太教政党圣经犹太教联盟达成协议，但谈判仍在积极且实质性地进行。在议会投票之前，仍愿同有意加入政府的所有派别合作，包括利库德集团。<br>艾森科特组建政府依赖于阿拉伯裔政党提供支持。两个阿拉伯裔政党均承诺支持组建政府以取代内塔尼亚胡。<br>新政府的宣誓就职仪式必须在艾森科特通知总统后的七天内举行。<br>（<a href="https://www.jpost.com/israel-news/politics-and-diplomacy/article-917230" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">耶路撒冷邮报</a>）</p>
+<h4 id="-胡塞武装12月6日袭击了沙特阿拉伯首都利雅得的标志性建筑费萨利亚塔地区官员表示这很可能是一次无人机袭击沙特主导联军称袭击未造成人员伤亡胡塞">↩️ 胡塞武装12月6日袭击了沙特阿拉伯首都利雅得的标志性建筑费萨利亚塔。地区官员表示，这很可能是一次无人机袭击。沙特主导联军称，袭击未造成人员伤亡。胡塞&hellip;</h4>
+<div class="rsshub-quote"><blockquote>                                    <p><a href="https://t.me/tnews365/35735"><b>竹新社</b>:</a></p>                                                                        <p>沙特阿拉伯首都利雅得上空10月27日传出至少4次爆炸声。尚不清楚爆炸是导弹袭击还是防空系统拦截导致。沙特当局称其拦截并击落了胡塞武装发射的2枚弹道导弹。当天稍早，防空部队还拦截了3枚向沙特东部发射的导弹。 胡塞武装声称，一枚导弹击中了位于利雅得的国防部总部，导弹还袭击了东部的塔努拉角炼油厂。相关说法暂未得到沙特证实。 胡塞武装称，沙特支持的政府军26日袭击了塔伊兹省一家加油站，造成2人死亡，多人受伤。政府军27日还袭击了胡塞武装控制的穆哈和祖巴卜。 伊朗军方27日表示，一艘油轮在关闭船舶追踪系统后试图通过…</p>                                </blockquote></div><p>胡塞武装12月6日袭击了沙特阿拉伯首都利雅得的标志性建筑费萨利亚塔。地区官员表示，这很可能是一次无人机袭击。沙特主导联军称，袭击未造成人员伤亡。胡塞武装5日曾威胁要袭击该建筑。<br>（<a href="https://apnews.com/article/saudi-arabia-riyadh-attack-skyscraper-houthi-7aa5e55a1a1823ea39ca9d250a9d82da" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">美联社</a>）</p>
+<h4 id="-以色列12月6日空袭加沙城中部一处公寓造成包括哈马斯军事负责人纳菲兹萨比赫在内的6人死亡另有多人受伤-新华社半岛电视台">↩️ 以色列12月6日空袭加沙城中部一处公寓，造成包括哈马斯军事负责人纳菲兹·萨比赫在内的6人死亡，另有多人受伤。 （新华社，半岛电视台）</h4>
+<div class="rsshub-quote"><blockquote>                                    <p><a href="https://t.me/tnews365/35813"><b>竹新社</b>:</a></p>                                                                        <p>哈马斯政治局主席哈利勒·哈亚最小的儿子伊兹丁·哈亚在以军11月27日的袭击中幸存。伊兹丁·哈亚的妻子等亲属在袭击中受伤。 伊兹丁·哈亚是哈利勒·哈亚最后一个幸存的儿子。他的四个兄弟在2008年至2026年期间先后被以色列军队杀死。 哈马斯发表声明谴责此次袭击，并指责以色列违反此前达成的停火协议。声明称，以色列的系统性破坏政策旨在阻挠停火协议的落实。 （半岛电视台，新华社）</p>                                </blockquote></div><p>以色列12月6日空袭加沙城中部一处公寓，造成包括哈马斯军事负责人纳菲兹·萨比赫在内的6人死亡，另有多人受伤。<br>（<a href="https://www.news.cn/20261206/b6ccc9aa85c54b1e8afae9d90e14b036/c.html" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">新华社</a>，<a href="https://www.aljazeera.com/news/2026/12/6/israel-kills-fifth-hamas-chief-highlighting-gazas-ceasefire-trap-zone" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">半岛电视台</a>）</p>
+<h4 id="6日14时许在日本东京港区的一家超市停车场内自由播音员泷川克里斯特尔驾驶的汽车撞倒了她6岁的儿子和一名超市保安保安腰部骨折伤势严重其子仅受轻伤">6日14时许，在日本东京港区的一家超市停车场内，自由播音员泷川克里斯特尔驾驶的汽车撞倒了她6岁的儿子和一名超市保安。保安腰部骨折，伤势严重。其子仅受轻伤，&hellip;</h4>
+<p>6日14时许，在日本东京港区的一家超市停车场内，自由播音员泷川克里斯特尔驾驶的汽车撞倒了她6岁的儿子和一名超市保安。保安腰部骨折，伤势严重。其子仅受轻伤，警视厅正在对事故详情进行调查。<br>此外，当时其丈夫、防卫大臣小泉进次郎虽在车外，但并未受伤。<br>搜查相关人员透露，泷川驾驶的汽车在进入停车场后，径直向前行驶撞倒了保安和儿子，随后疑似又撞上了另一辆停着的车辆。<br>警视厅正以涉嫌过失驾驶致伤对泷川进行问询。<br>（<a href="https://news.web.nhk/newsweb/na/nd-20261206de87188" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">NHK</a>）</p>
+<h4 id="-宁德市通报沈海高速吉坑隧道火灾26死10伤全部位于同一辆大客车鲁bc3986威海莆田内隧道内被困的其他57辆车驾乘人员全部安全撤离-吉坑隧">↩️🖼 宁德市通报，沈海高速吉坑隧道火灾，26死10伤全部位于同一辆大客车（鲁BC3986，威海→莆田）内，隧道内被困的其他57辆车驾乘人员全部安全撤离。 吉坑隧&hellip;</h4>
+<div class="rsshub-quote"><blockquote>                                    <p><a href="https://t.me/tnews365/35841"><b>竹新社</b>:</a></p>                                                                        <p>沈海高速福建宁德段一隧道4日发生事故致26死。 当天23:50许，沈海高速A道1874公里400米处吉坑隧道内（福鼎市至霞浦县方向）一重型半挂牵引车起火并产生大量浓烟，导致后方车辆和人员被困。目前火情已被扑灭，但交通尚未恢复。 （央视新闻）</p>                                </blockquote></div><p>宁德市通报，沈海高速吉坑隧道火灾，26死10伤全部位于同一辆大客车（鲁BC3986，威海→莆田）内，隧道内被困的其他57辆车驾乘人员全部安全撤离。<br>吉坑隧道位于福鼎市太姥山镇境内，总长约2.4公里。半挂车（粤BFR903牵引，粤BXA35挂号）行驶至距隧道出口约600米处时轮胎起火，司机分离车头与挂车，驾驶车头撤离逃生。挂车滞留隧道内，装载的塑料编织袋被引燃，产生大量烟雾。<br><a href="https://mp.weixin.qq.com/s/IkBGKuobLflICgjBIdaYag" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">起火后，隧道口亮起<span class="emoji">❌</span>，但仍有车辆驶入</a>。大巴车堵在隧道车流中，车上人员起初未下车，<a href="https://tv.cctv.com/2026/12/05/VIDEf65SbfQMQOK734eT5q8y261205.shtml" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">数十分钟后传来爆燃声、浓烟窜入车内，客车驾驶员与部分乘客开门逃生</a>。<br>货车和大巴驾驶员等5人已被警方控制。<br>（<a href="https://mp.weixin.qq.com/s/McDM5pp4o2o1KoNhUEv4ww" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">宁德发布</a>）</p><img src="https://cdn5.telesco.pe/file/LW1iigwtdwZvOSL3mfdiOCZlkrBkSDG2y8XoNM0N5Q2LVbrjOQzOqlh31xeSpIMIoKVwwyXaS7t2dUNW2GUNmxDAklrBLPG08Gl7luEInZTrzuuOfQar2vZHCEDa1NvHcE-N1P2P3n3wi4NTOCahBPED00uhmYPNM4-WfKSGrJski30QTp-HLf3-S-iEhMv138VeATTisyAa9lOXg9QwsEAwtcxvaZ32zVMXMNnZxgoKR_2Ka2GgDtRbHoiclHWqq3QhG71xo3r12cJj-mBsuTHbtmpQxxWF34JXomlKb5X0T35tsrZzIGGhx6QK5P1sSs_T0g_vqvwtrV_aoC_W-Q.jpg" referrerpolicy="no-referrer">
+<h4 id="美军一架f-16战斗机12月4日在霍尔木兹海峡附近坠毁飞行员逃生后被无人艇救起目前尚未公布坠毁原因消息人士称初步迹象显示战机被击落-cnn">美军一架F-16战斗机12月4日在霍尔木兹海峡附近坠毁，飞行员逃生后被无人艇救起。目前尚未公布坠毁原因，消息人士称初步迹象显示战机被击落。 （CNN）</h4>
+<p>美军一架F-16战斗机12月4日在霍尔木兹海峡附近坠毁，飞行员逃生后被无人艇救起。目前尚未公布坠毁原因，消息人士称初步迹象显示战机被击落。<br>（<a href="https://edition.cnn.com/2026/12/04/politics/us-fighter-down-strait-of-hormuz-pilot-rescued" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">CNN</a>）</p>
+<h4 id="沈海高速福建宁德段一隧道4日发生事故致26死-当天2350许沈海高速a道1874公里400米处吉坑隧道内福鼎市至霞浦县方向一重型半挂牵引车起火并产生大量浓烟">沈海高速福建宁德段一隧道4日发生事故致26死。 当天23:50许，沈海高速A道1874公里400米处吉坑隧道内（福鼎市至霞浦县方向）一重型半挂牵引车起火并产生大量浓烟&hellip;</h4>
+<p>沈海高速福建宁德段一隧道4日发生事故致26死。<br>当天23:50许，沈海高速A道1874公里400米处吉坑隧道内（福鼎市至霞浦县方向）一重型半挂牵引车起火并产生大量浓烟，导致后方车辆和人员被困。目前火情已被扑灭，但交通尚未恢复。<br>（<a href="https://weibo.com/2656274875/Ruv1my7su" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">央视新闻</a>）</p>
+<h2 id="福利分享">福利分享</h2>
+]]></description><content:encoded><![CDATA[<h2 id="github-热门榜单">GitHub 热门榜单</h2>
+<h4 id="排名-1niko1221strata">排名 1:/Niko1221/Strata</h4>
+<ul>
+<li>简介: 任何消费类硬件上的大型AI模型：一键安装Windows/Linux/Mac。Strata推理引擎支持所有Intel、AMD、Nvidia和Apple硬件。</li>
+<li>URL: <a href="https://github.com/Niko1221/Strata">https://github.com/Niko1221/Strata</a></li>
+<li>作者: Niko1221</li>
+</ul>
+<h4 id="排名-2bitcoinbitcoin">排名 2:/bitcoin/bitcoin</h4>
+<ul>
+<li>简介: 比特币核心集成/暂存树</li>
+<li>URL: <a href="https://github.com/bitcoin/bitcoin">https://github.com/bitcoin/bitcoin</a></li>
+<li>作者: bitcoin</li>
+</ul>
+<h4 id="排名-4jundotomlx">排名 4:/jundot/omlx</h4>
+<ul>
+<li>简介: 用于Apple Silicon的LLM推理服务器，具有连续批处理和SSD缓存功能，可通过macOS菜单栏进行管理</li>
+<li>URL: <a href="https://github.com/jundot/omlx">https://github.com/jundot/omlx</a></li>
+<li>作者: jundot</li>
+</ul>
+<h4 id="排名-5jesdga95basalt">排名 5:/jesdga95/basalt</h4>
+<ul>
+<li>简介: 针对NVIDIA Blackwell优化的本地推理引擎</li>
+<li>URL: <a href="https://github.com/jesdga95/basalt">https://github.com/jesdga95/basalt</a></li>
+<li>作者: jesdga95</li>
+</ul>
+<h4 id="排名-6infisicalinfisical">排名 6:/Infisical/infisical</h4>
+<ul>
+<li>简介: Infisical是一个开源平台，用于保护机密、证书、访问和AI代理。</li>
+<li>URL: <a href="https://github.com/Infisical/infisical">https://github.com/Infisical/infisical</a></li>
+<li>作者: Infisical</li>
+</ul>
+<h4 id="排名-7chromedevtoolschrome-devtools-mcp">排名 7:/ChromeDevTools/chrome-devtools-mcp</h4>
+<ul>
+<li>简介: 用于编码代理的Chrome DevTools</li>
+<li>URL: <a href="https://github.com/ChromeDevTools/chrome-devtools-mcp">https://github.com/ChromeDevTools/chrome-devtools-mcp</a></li>
+<li>作者: ChromeDevTools</li>
+</ul>
+<h4 id="排名-8rindigicm-architect">排名 8:/RinDig/icm-architect</h4>
+<ul>
+<li>简介: 代理技能：将任何流程、想法或问题设计到ICM工作区（文件夹结构作为代理架构），或将现有文件夹重组为一个</li>
+<li>URL: <a href="https://github.com/RinDig/icm-architect">https://github.com/RinDig/icm-architect</a></li>
+<li>作者: RinDig</li>
+</ul>
+<h4 id="排名-9unslothaiunsloth">排名 9:/unslothai/unsloth</h4>
+<ul>
+<li>简介: 运行和训练LLM和扩散模型的本地UI。支持GGUF、MLX、Qwen4、DeepSeek-V4.1、MiniMax-H3、Gemma 4、FLUX等。</li>
+<li>URL: <a href="https://github.com/unslothai/unsloth">https://github.com/unslothai/unsloth</a></li>
+<li>作者: unslothai</li>
+</ul>
+<h4 id="排名-10thesysdevopenui">排名 10:/thesysdev/openui</h4>
+<ul>
+<li>简介: 生成式UI的开放标准</li>
+<li>URL: <a href="https://github.com/thesysdev/openui">https://github.com/thesysdev/openui</a></li>
+<li>作者: thesysdev</li>
+</ul>
+<h4 id="排名-11arnasdonwacrm">排名 11:/ArnasDon/wacrm</h4>
+<ul>
+<li>简介: WhatsApp的自托管CRM模板——共享收件箱、联系人、销售渠道、广播，无代码自动化。把它叉起来，给它打上品牌，招待它。</li>
+<li>URL: <a href="https://github.com/ArnasDon/wacrm">https://github.com/ArnasDon/wacrm</a></li>
+<li>作者: ArnasDon</li>
+</ul>
+<h4 id="排名-12bittersecuritydecepticon">排名 12:/BitterSecurity/Decepticon</h4>
+<ul>
+<li>简介: 红队自主黑客代理</li>
+<li>URL: <a href="https://github.com/BitterSecurity/Decepticon">https://github.com/BitterSecurity/Decepticon</a></li>
+<li>作者: BitterSecurity</li>
+</ul>
+<h2 id="v2ex-热门帖子">v2ex 热门帖子</h2>
+<ul>
+<li>1.<a href="https://www.v2ex.com/t/1262604#reply10">离音1.7.6本地的音乐播放器（iPhone/iPad/Apple芯片Mac）无内嵌广告、无订阅、无追踪，Wi-Fi拖歌、APE/FLAC/DSD10段均衡器，再送一波永久会员码</a></li>
+<li>2.<a href="https://www.v2ex.com/t/1262606#reply5">震荡行情开个银河免5定投纳指或者ETF吧，股票也有免5，抽键盘迈从Ace68V2</a></li>
+<li>3.<a href="https://www.v2ex.com/t/1262605#reply3">AbcTab1.6.0更新：多屏显示策略、应用黑名单和重做的设置界面，顺便送10个激活码</a></li>
+<li>4.<a href="https://www.v2ex.com/t/1262609#reply3">公司要降薪2k，怎么办</a></li>
+<li>5.<a href="https://www.v2ex.com/t/1262603#reply2">AI挖洞太强了，请使用trzsz/tssh相关软件的兄弟们尽快升级。</a></li>
+<li>6.<a href="https://www.v2ex.com/t/1262607#reply1">agent开发到底在做什么</a></li>
+<li>7.<a href="https://www.v2ex.com/t/1262608#reply1">如何迁移codex的session到agy</a></li>
+<li>8.<a href="https://www.v2ex.com/t/1262610#reply0">阿里云部分ip被运营商rst</a></li>
+</ul>
+<h3 id="热点新闻">热点新闻</h3>
+<h4 id="美国国家安全局考虑限制人工智能企业开展密码学研究">美国国家安全局考虑限制人工智能企业开展密码学研究</h4>
+<p><b>美国国家安全局考虑限制人工智能企业开展密码学研究</b><br><br>据路透社12月6日报道，美国国家安全局（NSA）正在考虑对人工智能企业开展的密码学研究实施更严格的限制，以应对AI技术可能发现现有加密算法安全漏洞所带来的风险。相关提案包括要求从事敏感密码学研究的人员取得美国政府安全许可、限制商业AI用户探测加密算法漏洞，以及要求NSA优先审查AI辅助密码破解研究取得的重要成果。据消息人士透露，Google、OpenAI和Anthropic已应NSA要求暂停部分相关研究，其中Google自11月起基本停止此类研究，Anthropic则自10月起处于暂停状态。<br><br>来源：<a href="https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">路透社</a></p>
+<h4 id="美国司法部称暂无证据显示英伟达及黄仁勋涉及刑事犯罪">美国司法部称暂无证据显示英伟达及黄仁勋涉及刑事犯罪</h4>
+<p><b>美国司法部称暂无证据显示英伟达及黄仁勋涉及刑事犯罪</b><br><br>美国司法部长托德·布兰奇12月6日表示，司法部目前没有证据表明英伟达（NVIDIA）及其首席执行官黄仁勋涉嫌刑事犯罪，并称英伟达一直积极配合相关调查，属于政府调查工作的合作伙伴。美国司法部正在追查芯片走私者，而非英伟达。该公司收到传票，是因为其掌握相关信息，而非因其是调查对象。<br><br>来源：<a href="https://www.bloomberg.com/news/articles/2026-12-06/doj-s-blanche-says-no-evidence-huang-nvidia-committed-crimes" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">彭博社</a></p>
+<h4 id="deepseek撤下官网ai风险管理政策文件社区消息称系员工未经授权使用ai辅助起草">DeepSeek撤下官网AI风险管理政策文件，社区消息称系员工未经授权使用AI辅助起草</h4>
+<p><b>DeepSeek撤下官网AI风险管理政策文件，社区消息称系员工未经授权使用AI辅助起草</b><br><br>12月3日晚，人工智能公司DeepSeek在其官网发布《AI系统性风险管理政策摘要》，内容涉及将模型按风险分级及特定情况下不再公开前沿模型权重等条款，引发外媒关注及全球开源社区对该公司转向闭源的担忧。然而，该文件在发布后不久便被撤下，目前官网相关入口及PDF链接均已失效。<br><br>针对文件下架原因，多个社交平台账号流传的消息及截图显示，该文件系公司个别法务员工为快速配合欧盟《人工智能法案》监管要求，在理解不够全面的情况下使用AI辅助起草，并在未经内部审核与授权的情况下发布至官网二级页面。据称相关内容与公司战略不符，公司发现后已第一时间撤下并规范了对外发布审批流程。目前，文件被撤下的事实已获多方证实，但上述具体撤回原因尚未得到DeepSeek官方正式回应。<br><br>来源：<a href="https://tech.ifeng.com/c/8yaJOMNQxOY" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">凤凰科技</a> / <a href="https://www.zhihu.com/question/2112565731204375932" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">知乎</a> / <a href="https://x.com/Fei2411/status/2129101136850571523" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">Fei2411</a> / <a href="https://x.com/LJL06019/status/2129395804372877473" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">LJL06019</a> / <a href="https://x.com/MaxForAI/status/2128970276214084015" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">MaxForAI</a></p>
+<h4 id="openai-和-anthropic-关于密码学近期进展的联合声明">OpenAI 和 Anthropic 关于密码学近期进展的联合声明</h4>
+<p>OpenAI 和 Anthropic 关于密码学近期进展的联合声明<br><br><br><a href="https://openai.com/index/joint-statement-recent-advances-cryptography/" target="_blank" rel="noopener">https://openai.com/index/joint-statement-recent-advances-cryptography/</a></p><blockquote><b>OpenAI</b><br><b><a href="https://openai.com/index/joint-statement-recent-advances-cryptography">Joint statement from OpenAI and Anthropic on recent advances in cryptography</a></b><br><p>OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.</p><img src="https://cdn4.telesco.pe/file/iFRVe45CUPETcPVdXOMKOyG7YwgvVhf7Qo1hlZBml316GgiUMZdnt12z87vZiIZ0ReTVCu8lfizThYNY1axbnpdGf3FIW87mZlB9Qq8_-NUNYms-UgRAqegZ1dePsPYhWTJAK6felVVg5brMZVA6AJ99a_22lof-5H5MGul1959InBMsI2Tr-Xi1hXNWdw1zHZlZDeES24sWnVdXwm5U1AKDkMFZnCzvRxyDWB2DlQ7Q1YRtZPELw4ooQFZ00a8aBgVLZXiJdG5wl0CbZBkE1A79xgLz4zTtGbGtFi5pyVcVxO3D3foZ8-njaohYEVDbhf2PdJh6_hTJbigZCHcnGA.jpg" referrerpolicy="no-referrer"></blockquote>
+<h4 id="-比特盘中跌破-41000-美元创下自-2024-年-1-月以来新低">↩️ 比特盘中跌破 41000 美元，创下自 2024 年 1 月以来新低。</h4>
+<div class="rsshub-quote"><blockquote>                                    <p><a href="https://t.me/DNSPODT/15314"><b>LoopDNS资讯播报</b>:</a></p>                                                                        <p>比特币价格一度下跌11.6%，跌破52300美元，创2024年8月以来盘中最低水平。</p>                                </blockquote></div><p>比特盘中跌破 41000 美元，创下自 2024 年 1 月以来新低。</p>
+<h4 id="人们往往高估了-anthropic-模型训练所消耗的算力">人们往往高估了 Anthropic 模型训练所消耗的算力。</h4>
+<p></p><blockquote>人们往往高估了 Anthropic 模型训练所消耗的算力。<br><br>我们今年发布的大多数 Claude 模型，包括那些推动能力前沿的模型，其训练所使用的算力都不到 1e26 FLOPs（即一次训练运行中所执行的计算总量）。在许多情况下，实际使用的算力还要少得多。这对于 AI 的发展节奏和监管方式都有着重要影响。<br><br>关于发展节奏（Pacing）： 这意味着，训练算力并不像许多人想象的那样，能够有效衡量 AI 能力前沿的推进速度。近期大量能力提升实际上来自算法的改进。随着 AI 越来越多地参与这类研究，即使训练任务的规模没有显著扩大，技术进步的速度也可能继续加快。<br><br>显然，算力对于 AI 研发仍然至关重要。但任何试图管理 AI 发展节奏的监管机制，都必须关注模型实际能够做到什么，以及 AI 加速研究进程的速度，而不能仅仅依据训练任务的规模来制定规则。</blockquote><br><b>▎</b><a href="https://x.com/Sam_McCandlish/status/2128885908955160845" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);"><b>Source</b></a><p></p>
+<h4 id="-沈海高速福鼎段隧道着火事故致26人死亡">🖼 沈海高速福鼎段隧道着火事故致26人死亡</h4>
+<p><b>沈海高速福鼎段隧道着火事故致26人死亡</b><br><br>12月5日，新华社记者从福建省宁德市相关部门获悉，沈海高速福鼎段一隧道内发生车辆着火事故致26人死亡。<br><br>福鼎市应急管理局5日上午发布通报称，2026年12月5日0时许，一辆重型半挂牵引车在沈海高速A道1874公里400米处吉坑隧道内起火并产生大量浓烟，导致途经隧道内的车辆人员被困。接警后，高速交警、消防救援、医疗急救、应急管理、交通运输等部门人员迅速赶赴现场，开展现场搜救、伤员救治、消防灭火、交通疏导等工作。<br><br>经现场搜救，22人确认无生命体征，另有4人送往医院救治无效死亡。<br><br>通报称，目前火已扑灭，道路交通管制、伤员救治、事故调查等善后工作正在有序开展。事故路段暂未恢复通行，请过往驾驶人关注高速路况提示，服从现场指挥，合理规划出行路线。<br><br>消息来源：<a href="https://www.news.cn/20261205/aed67b22e7824ad484cea6699090f041/c.html" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">新华社</a></p><img src="https://cdn5.telesco.pe/file/vqV-h3xkDAldeeR-OPXPNvWw0cJP8w3O2DwOMgxyUTqhuLkCWhLiYlC4rpUfaP4TlQHy4pD8YaunsAeLgIsrrr_7439AJ-KzUVaLv36c7CoEOdhmWkztKB_4Ed1qxvE3zll9dMJUfzLuiDKd16nPhU2DkhMr1kI4dMRLfaBrYyscaJXW8UDgUjxmhmc2S3CuVn4hS9Nb1rGy5bb6QDmduWnABfvApz_3xBs6NxSC7EsENqWLWlZQkLHnFE9GWvSEV5Ph6h7cPkV_Z5jqfpA5BCR9mdm5XFjQLyaSwNQdOC858CWcqL8nX_F6FQLiI8iHlYgu_c4u5ZC3GmAGb6N0sw.jpg" width="582" height="475" referrerpolicy="no-referrer">
+<h4 id="关键的问题是找到问题的关键">关键的问题是找到问题的关键</h4>
+<p><a href="https://telegra.ph/%E5%85%B3%E9%94%AE%E7%9A%84%E9%97%AE%E9%A2%98%E6%98%AF%E6%89%BE%E5%88%B0%E9%97%AE%E9%A2%98%E7%9A%84%E5%85%B3%E9%94%AE-12-05" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);"><b>关键的问题是找到问题的关键</b></a><br><br><b>▎</b><a href="https://mp.weixin.qq.com/s/_PS3msb6HHnw9bf8IGORcA" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);"><b>Source</b></a></p><blockquote><b>Telegraph</b><br><b><a href="https://telegra.ph/%E5%85%B3%E9%94%AE%E7%9A%84%E9%97%AE%E9%A2%98%E6%98%AF%E6%89%BE%E5%88%B0%E9%97%AE%E9%A2%98%E7%9A%84%E5%85%B3%E9%94%AE-12-05">关键的问题是找到问题的关键</a></b><br><p>许多朋友让我谈谈现在的货币/财政格局。 要理解当下美国的货币-财政困境，需要对08危机后的经济与政策叙事有完整的认识。 简言之，08-09以后，银行因强监管受约束，私人部门因去杠杆而受约束。此时在零利率下界和非常规货币政策被轮番祭出以后，经济体系中迫切需要一个主导性的借款者，而此时财政赤字的挤入就变得恰逢其时，可惜的是，奥巴马输掉中选以后，财政迎来了自动减支机制，财政赤字在此后几年迅速收窄。 那时的宏观研究员，听到的都是诸如全球储蓄过剩、长期停滞、菲利普斯曲线平坦化这种名词，在当时的三低环境中，FTPL…</p></blockquote>
+<h4 id="多家中小银行密集下调存款利率-覆盖短中长期多个期限">多家中小银行密集下调存款利率 覆盖短中长期多个期限</h4>
+<p></p><blockquote expandable=""><b>多家中小银行密集下调存款利率 覆盖短中长期多个期限</b><br><br>近期，国内多家地方性中小银行宣布下调存款利率，调整范围涵盖短、中、长期限。自11月下旬至12月初，包括江苏银行北京地区、辽宁振兴银行以及多地村镇银行均陆续对整存整取产品利率作出调降。其中，江苏银行北京地区将三年期、五年期整存整取最高利率分别下调至1.6%和1.5%，并将三年期起存门槛由5万元降至1万元；辽宁振兴银行则自12月4日起对三个月至五年期存款利率全面下调5至20个基点不等。<br><br>此外，昌吉国民村镇银行、南京浦口靖发村镇银行及上海松江富明村镇银行也相继跟进，对不同期限存款产品进行了5至15个基点的下调。部分机构表示，此次利率调整主要依据贷款市场报价利率（LPR）及资金市场利率变化，并结合自身存款产品结构进行动态优化，旨在进一步稳定银行负债端成本。<br><br>来源：<a href="https://www.thepaper.cn/newsDetail_forward_34630294" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">澎湃新闻</a></blockquote><p></p>
+<h2 id="热点新闻-1">热点新闻</h2>
+<h3 id="热点新闻-2">热点新闻</h3>
+<h4 id="-美军中央司令部12月6日称美军f-16战机坠毁系因另一架美军飞机错误瞄准导致此前伊朗多次使用无人机和导弹威胁霍尔木兹海峡及附近海域的商船和美军">↩️ 美军中央司令部12月6日称，美军F-16战机坠毁系因另一架美军飞机“错误瞄准”导致。此前伊朗多次使用无人机和导弹威胁霍尔木兹海峡及附近海域的商船和美军。&hellip;</h4>
+<div class="rsshub-quote"><blockquote>                                    <p><a href="https://t.me/tnews365/35843"><b>竹新社</b>:</a></p>                                                                        <p>美军一架F-16战斗机12月4日在霍尔木兹海峡附近坠毁，飞行员逃生后被无人艇救起。目前尚未公布坠毁原因，消息人士称初步迹象显示战机被击落。 （CNN）</p>                                </blockquote></div><p>美军中央司令部12月6日称，美军F-16战机坠毁系因另一架美军飞机“错误瞄准”导致。此前伊朗多次使用无人机和导弹威胁霍尔木兹海峡及附近海域的商船和美军。飞行员目前情况良好。全面调查仍在进行。<br>此外，国防部早些时候宣布，将用“错误瞄准”替代“友军误击”，描述友军部队对美军或盟军的交战。<br>（<a href="https://apnews.com/article/iran-hormuz-f16-friendly-fire-e422e4a81b3ca927623fa991d94f8b6c" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">美联社</a>）</p>
+<h4 id="-以色列正直党领导人艾森科特12月6日晚正式通知总统赫尔佐格他已成功组建政府-艾森科特随后表示他已决定将一个紧急政府提交议会表决目前尚未与">↩️ 以色列正直党领导人艾森科特12月6日晚正式通知总统赫尔佐格，他已成功组建政府。 艾森科特随后表示，他已决定将一个“紧急政府”提交议会表决。目前尚未与&hellip;</h4>
+<div class="rsshub-quote"><blockquote>                                    <p><a href="https://t.me/tnews365/35830"><b>竹新社</b>:</a></p>                                                                        <p>以色列正直党领导人艾森科特12月1日表示，已与“变革阵营”所有政党达成联盟协议，为下一步也是最重要阶段做好准备并协调一致。 艾森科特再次重申将设立国家调查委员会，增强以色列国防军，恢复政府部门，并恢复领导层的理智与政治家风范。 目前正直党已与前总理贝内特和拉皮德组建的团结党、戈兰领导的民主党、利伯曼领导的“以色列是我们的家园”党达成协议。但联盟四党仅有48个议会席位，尚未达到多数。 圣经犹太教联盟党的拉比领导层将于1日晚开会，审阅艾森科特的极端正统派草案框架，决定是否继续与艾森科特达成联盟协议。 特朗普1…</p>                                </blockquote></div><p>以色列正直党领导人艾森科特12月6日晚正式通知总统赫尔佐格，他已成功组建政府。<br>艾森科特随后表示，他已决定将一个“紧急政府”提交议会表决。目前尚未与极端正统派犹太教政党圣经犹太教联盟达成协议，但谈判仍在积极且实质性地进行。在议会投票之前，仍愿同有意加入政府的所有派别合作，包括利库德集团。<br>艾森科特组建政府依赖于阿拉伯裔政党提供支持。两个阿拉伯裔政党均承诺支持组建政府以取代内塔尼亚胡。<br>新政府的宣誓就职仪式必须在艾森科特通知总统后的七天内举行。<br>（<a href="https://www.jpost.com/israel-news/politics-and-diplomacy/article-917230" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">耶路撒冷邮报</a>）</p>
+<h4 id="-胡塞武装12月6日袭击了沙特阿拉伯首都利雅得的标志性建筑费萨利亚塔地区官员表示这很可能是一次无人机袭击沙特主导联军称袭击未造成人员伤亡胡塞">↩️ 胡塞武装12月6日袭击了沙特阿拉伯首都利雅得的标志性建筑费萨利亚塔。地区官员表示，这很可能是一次无人机袭击。沙特主导联军称，袭击未造成人员伤亡。胡塞&hellip;</h4>
+<div class="rsshub-quote"><blockquote>                                    <p><a href="https://t.me/tnews365/35735"><b>竹新社</b>:</a></p>                                                                        <p>沙特阿拉伯首都利雅得上空10月27日传出至少4次爆炸声。尚不清楚爆炸是导弹袭击还是防空系统拦截导致。沙特当局称其拦截并击落了胡塞武装发射的2枚弹道导弹。当天稍早，防空部队还拦截了3枚向沙特东部发射的导弹。 胡塞武装声称，一枚导弹击中了位于利雅得的国防部总部，导弹还袭击了东部的塔努拉角炼油厂。相关说法暂未得到沙特证实。 胡塞武装称，沙特支持的政府军26日袭击了塔伊兹省一家加油站，造成2人死亡，多人受伤。政府军27日还袭击了胡塞武装控制的穆哈和祖巴卜。 伊朗军方27日表示，一艘油轮在关闭船舶追踪系统后试图通过…</p>                                </blockquote></div><p>胡塞武装12月6日袭击了沙特阿拉伯首都利雅得的标志性建筑费萨利亚塔。地区官员表示，这很可能是一次无人机袭击。沙特主导联军称，袭击未造成人员伤亡。胡塞武装5日曾威胁要袭击该建筑。<br>（<a href="https://apnews.com/article/saudi-arabia-riyadh-attack-skyscraper-houthi-7aa5e55a1a1823ea39ca9d250a9d82da" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">美联社</a>）</p>
+<h4 id="-以色列12月6日空袭加沙城中部一处公寓造成包括哈马斯军事负责人纳菲兹萨比赫在内的6人死亡另有多人受伤-新华社半岛电视台">↩️ 以色列12月6日空袭加沙城中部一处公寓，造成包括哈马斯军事负责人纳菲兹·萨比赫在内的6人死亡，另有多人受伤。 （新华社，半岛电视台）</h4>
+<div class="rsshub-quote"><blockquote>                                    <p><a href="https://t.me/tnews365/35813"><b>竹新社</b>:</a></p>                                                                        <p>哈马斯政治局主席哈利勒·哈亚最小的儿子伊兹丁·哈亚在以军11月27日的袭击中幸存。伊兹丁·哈亚的妻子等亲属在袭击中受伤。 伊兹丁·哈亚是哈利勒·哈亚最后一个幸存的儿子。他的四个兄弟在2008年至2026年期间先后被以色列军队杀死。 哈马斯发表声明谴责此次袭击，并指责以色列违反此前达成的停火协议。声明称，以色列的系统性破坏政策旨在阻挠停火协议的落实。 （半岛电视台，新华社）</p>                                </blockquote></div><p>以色列12月6日空袭加沙城中部一处公寓，造成包括哈马斯军事负责人纳菲兹·萨比赫在内的6人死亡，另有多人受伤。<br>（<a href="https://www.news.cn/20261206/b6ccc9aa85c54b1e8afae9d90e14b036/c.html" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">新华社</a>，<a href="https://www.aljazeera.com/news/2026/12/6/israel-kills-fifth-hamas-chief-highlighting-gazas-ceasefire-trap-zone" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">半岛电视台</a>）</p>
+<h4 id="6日14时许在日本东京港区的一家超市停车场内自由播音员泷川克里斯特尔驾驶的汽车撞倒了她6岁的儿子和一名超市保安保安腰部骨折伤势严重其子仅受轻伤">6日14时许，在日本东京港区的一家超市停车场内，自由播音员泷川克里斯特尔驾驶的汽车撞倒了她6岁的儿子和一名超市保安。保安腰部骨折，伤势严重。其子仅受轻伤，&hellip;</h4>
+<p>6日14时许，在日本东京港区的一家超市停车场内，自由播音员泷川克里斯特尔驾驶的汽车撞倒了她6岁的儿子和一名超市保安。保安腰部骨折，伤势严重。其子仅受轻伤，警视厅正在对事故详情进行调查。<br>此外，当时其丈夫、防卫大臣小泉进次郎虽在车外，但并未受伤。<br>搜查相关人员透露，泷川驾驶的汽车在进入停车场后，径直向前行驶撞倒了保安和儿子，随后疑似又撞上了另一辆停着的车辆。<br>警视厅正以涉嫌过失驾驶致伤对泷川进行问询。<br>（<a href="https://news.web.nhk/newsweb/na/nd-20261206de87188" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">NHK</a>）</p>
+<h4 id="-宁德市通报沈海高速吉坑隧道火灾26死10伤全部位于同一辆大客车鲁bc3986威海莆田内隧道内被困的其他57辆车驾乘人员全部安全撤离-吉坑隧">↩️🖼 宁德市通报，沈海高速吉坑隧道火灾，26死10伤全部位于同一辆大客车（鲁BC3986，威海→莆田）内，隧道内被困的其他57辆车驾乘人员全部安全撤离。 吉坑隧&hellip;</h4>
+<div class="rsshub-quote"><blockquote>                                    <p><a href="https://t.me/tnews365/35841"><b>竹新社</b>:</a></p>                                                                        <p>沈海高速福建宁德段一隧道4日发生事故致26死。 当天23:50许，沈海高速A道1874公里400米处吉坑隧道内（福鼎市至霞浦县方向）一重型半挂牵引车起火并产生大量浓烟，导致后方车辆和人员被困。目前火情已被扑灭，但交通尚未恢复。 （央视新闻）</p>                                </blockquote></div><p>宁德市通报，沈海高速吉坑隧道火灾，26死10伤全部位于同一辆大客车（鲁BC3986，威海→莆田）内，隧道内被困的其他57辆车驾乘人员全部安全撤离。<br>吉坑隧道位于福鼎市太姥山镇境内，总长约2.4公里。半挂车（粤BFR903牵引，粤BXA35挂号）行驶至距隧道出口约600米处时轮胎起火，司机分离车头与挂车，驾驶车头撤离逃生。挂车滞留隧道内，装载的塑料编织袋被引燃，产生大量烟雾。<br><a href="https://mp.weixin.qq.com/s/IkBGKuobLflICgjBIdaYag" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">起火后，隧道口亮起<span class="emoji">❌</span>，但仍有车辆驶入</a>。大巴车堵在隧道车流中，车上人员起初未下车，<a href="https://tv.cctv.com/2026/12/05/VIDEf65SbfQMQOK734eT5q8y261205.shtml" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">数十分钟后传来爆燃声、浓烟窜入车内，客车驾驶员与部分乘客开门逃生</a>。<br>货车和大巴驾驶员等5人已被警方控制。<br>（<a href="https://mp.weixin.qq.com/s/McDM5pp4o2o1KoNhUEv4ww" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">宁德发布</a>）</p><img src="https://cdn5.telesco.pe/file/LW1iigwtdwZvOSL3mfdiOCZlkrBkSDG2y8XoNM0N5Q2LVbrjOQzOqlh31xeSpIMIoKVwwyXaS7t2dUNW2GUNmxDAklrBLPG08Gl7luEInZTrzuuOfQar2vZHCEDa1NvHcE-N1P2P3n3wi4NTOCahBPED00uhmYPNM4-WfKSGrJski30QTp-HLf3-S-iEhMv138VeATTisyAa9lOXg9QwsEAwtcxvaZ32zVMXMNnZxgoKR_2Ka2GgDtRbHoiclHWqq3QhG71xo3r12cJj-mBsuTHbtmpQxxWF34JXomlKb5X0T35tsrZzIGGhx6QK5P1sSs_T0g_vqvwtrV_aoC_W-Q.jpg" referrerpolicy="no-referrer">
+<h4 id="美军一架f-16战斗机12月4日在霍尔木兹海峡附近坠毁飞行员逃生后被无人艇救起目前尚未公布坠毁原因消息人士称初步迹象显示战机被击落-cnn">美军一架F-16战斗机12月4日在霍尔木兹海峡附近坠毁，飞行员逃生后被无人艇救起。目前尚未公布坠毁原因，消息人士称初步迹象显示战机被击落。 （CNN）</h4>
+<p>美军一架F-16战斗机12月4日在霍尔木兹海峡附近坠毁，飞行员逃生后被无人艇救起。目前尚未公布坠毁原因，消息人士称初步迹象显示战机被击落。<br>（<a href="https://edition.cnn.com/2026/12/04/politics/us-fighter-down-strait-of-hormuz-pilot-rescued" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">CNN</a>）</p>
+<h4 id="沈海高速福建宁德段一隧道4日发生事故致26死-当天2350许沈海高速a道1874公里400米处吉坑隧道内福鼎市至霞浦县方向一重型半挂牵引车起火并产生大量浓烟">沈海高速福建宁德段一隧道4日发生事故致26死。 当天23:50许，沈海高速A道1874公里400米处吉坑隧道内（福鼎市至霞浦县方向）一重型半挂牵引车起火并产生大量浓烟&hellip;</h4>
+<p>沈海高速福建宁德段一隧道4日发生事故致26死。<br>当天23:50许，沈海高速A道1874公里400米处吉坑隧道内（福鼎市至霞浦县方向）一重型半挂牵引车起火并产生大量浓烟，导致后方车辆和人员被困。目前火情已被扑灭，但交通尚未恢复。<br>（<a href="https://weibo.com/2656274875/Ruv1my7su" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">央视新闻</a>）</p>
+<h2 id="福利分享">福利分享</h2>
+]]></content:encoded></item><item><title>2026-12-06 打工人日报</title><link>https://www.jobcher.com/new/daily/github_trending_2026-12-06/</link><pubDate>Sun, 06 Dec 2026 00:00:00 +0800</pubDate><author>nb@nbtyfood.com (jobcher)</author><guid isPermaLink="true">https://www.jobcher.com/new/daily/github_trending_2026-12-06/</guid><description><![CDATA[<h2 id="github-热门榜单">GitHub 热门榜单</h2>
 <h4 id="排名-1infisicalinfisical">排名 1:/Infisical/infisical</h4>
 <ul>
 <li>简介: Infisical是一个开源平台，用于保护机密、证书、访问和AI代理。</li>
@@ -9564,320 +9796,4 @@
 <p>PDF 盖黑框，不等于真正打码：有些 PDF 只是遮住了文字，原始内容仍然可以被复制出来。<br><br>AnyRedact 是一款在线 PDF 打码工具，可以用 AI 查找姓名、证件号、银行卡号、API Key 等敏感信息，逐项确认后导出，也支持手动框选。<br><br>无需安装软件或注册账号，每天有 10 个免费 Credits，普通文字 PDF 约 1 Credit/页。<br><br>不过，AI 检测会把提取的文本发送到云端，导出的 PDF 会图片化，不能直接搜索或复制文字。<br><br>ZH<span class="emoji">👉</span> <a href="https://www.ahhhhfs.com/98435/" target="_blank" rel="noopener">https://www.ahhhhfs.com/98435/</a><br><br>EN<span class="emoji">👉</span> <a href="https://www.ahhhhfs.com/en/98452/" target="_blank" rel="noopener">https://www.ahhhhfs.com/en/98452/</a></p><img src="https://cdn5.telesco.pe/file/GF6NFQ8YPd1las3Ot5CbzMRyvdz-p8c3nn4pvDDiHhPZv5VmkDvaR6yvTKGM6UXl0VYl3jw947exeRv-36XgcTrCH2UwGBbN0--dwyxk5md-OPFDiuHdliFDwIAhQcTrTUU9yaPyShsPyynFrR6iL3p5PzPdq96TlYxLB4vfONPqepr8Qd96l_ApTuV1laXh6gwBvQ_4xrKFSW757FBUpDCDzQggBy5RK8opBFdHE2yyVbCeyPtW4pG9RD-X0YQtl_1sN1ny6WJLywcRrJhQ1frpHvJmNsu5trDcP910G8-nf1c8gOe-7CWFRshmHLcOLAHOW0YFy5zeFfOvEk_zJQ.jpg" referrerpolicy="no-referrer">
 <h4 id="-开源-ssh-客户端-sshyard把-ssh-终端sftp-文件管理和-ai-助手整合到一个-go-开发的原生桌面应用中-支持-macos--windows--linuxai-在获得授权后可">🖼 开源 SSH 客户端 SSHYard：把 SSH 终端、SFTP 文件管理和 AI 助手整合到一个 Go 开发的原生桌面应用中。 支持 macOS / Windows / Linux，AI 在获得授权后可&hellip;</h4>
 <p>开源 SSH 客户端 SSHYard：把 SSH 终端、SFTP 文件管理和 AI 助手整合到一个 Go 开发的原生桌面应用中。<br><br>支持 macOS / Windows / Linux，AI 在获得授权后可以直接连接远程服务器，执行命令、检查日志和修改配置文件。提供 Ask、Review、Full access 三种操作模式，分别控制人工确认、自动审核和直接执行。<br><br>还支持 MCP 和 Agent Skill，可以让 Claude Code、Codex 等本地 AI Agent 连接 SSH 主机，执行远程运维任务。<br><br>SSH 凭据采用本地加密存储，官方安装包约 7–11 MB。项目免费开源，建议先用测试服务器体验。<br><br>ZH<span class="emoji">👉</span> <a href="https://www.ahhhhfs.com/98400/" target="_blank" rel="noopener">https://www.ahhhhfs.com/98400/</a><br><br>EN<span class="emoji">👉</span> <a href="https://www.ahhhhfs.com/en/98421/" target="_blank" rel="noopener">https://www.ahhhhfs.com/en/98421/</a></p><img src="https://cdn5.telesco.pe/file/JMROFOVLk2dNFHJkpbqh2_mxX71hPGi-r3is26lFcz-Vm3NBlB5htjz2DrS1MJsSFDq27JAep0CFl_V3kvqqlAUt-m0gK3kCJZz98gnVJyfQu3sx49Y0Fs_UAQzkDo9DWSZpIeWTQT90neABjwozzq2xpVe0xBEbvFYhJVlEe6ztLef0syRKVUS832FnystdgmZiPReO5wMGNsHXwSc49FFMBn4BDLqBYLxR8MZfCd8vLHl7apDApqxZmYWbm3V1hbAu_EkXYrmUD6U2FYjQLLJaBbtZ2Bid8c-yZJ4_4qlFip24SBDkx2n0Xeda3V4DVh9gpcfjyXqaaNLt3F03lw.jpg" referrerpolicy="no-referrer">
-]]></content:encoded></item><item><title>2026-11-06 打工人日报</title><link>https://www.jobcher.com/new/daily/github_trending_2026-11-06/</link><pubDate>Fri, 06 Nov 2026 00:00:00 +0800</pubDate><author>nb@nbtyfood.com (jobcher)</author><guid isPermaLink="true">https://www.jobcher.com/new/daily/github_trending_2026-11-06/</guid><description><![CDATA[<h2 id="github-热门榜单">GitHub 热门榜单</h2>
-<h4 id="排名-1nvidiaauto-ontology">排名 1:/NVIDIA/auto-ontology</h4>
-<ul>
-<li>简介: Auto Ontology是一个Python框架，用于在数据上构建语义、基于图的推理层。它支持确定性查询生成、更好的上下文检索，以及用于LLM和代理工作流的更可解释的AI。</li>
-<li>URL: <a href="https://github.com/NVIDIA/auto-ontology">https://github.com/NVIDIA/auto-ontology</a></li>
-<li>作者: NVIDIA</li>
-</ul>
-<h4 id="排名-2mattpocockskills">排名 2:/mattpocock/skills</h4>
-<ul>
-<li>简介: 真正工程师的技能。直接从我的特工目录中。</li>
-<li>URL: <a href="https://github.com/mattpocock/skills">https://github.com/mattpocock/skills</a></li>
-<li>作者: mattpocock</li>
-</ul>
-<h4 id="排名-3garrytangstack">排名 3:/garrytan/gstack</h4>
-<ul>
-<li>简介: 使用Garry Tan的Claude Code设置：23个有主见的工具，担任首席执行官、设计师、工程经理、发布经理、文档工程师和质量保证</li>
-<li>URL: <a href="https://github.com/garrytan/gstack">https://github.com/garrytan/gstack</a></li>
-<li>作者: garrytan</li>
-</ul>
-<h4 id="排名-4usagi-orgai-goofish-monitor">排名 4:/Usagi-org/ai-goofish-monitor</h4>
-<ul>
-<li>简介: 基于 剧作家和AI实现的闲鱼多任务实时/定时监控与智能分析系统，配备了功能完善的后台管理UI。帮助用户从闲鱼海量商品中，找到心仪产品。</li>
-<li>URL: <a href="https://github.com/Usagi-org/ai-goofish-monitor">https://github.com/Usagi-org/ai-goofish-monitor</a></li>
-<li>作者: Usagi-org</li>
-</ul>
-<h4 id="排名-5d4vinciscrapling">排名 5:/D4Vinci/Scrapling</h4>
-<ul>
-<li>简介: 🕷️ 最好的Web抓取框架，可以处理从单个请求到全面抓取的所有内容！不要害羞，加入这里：https://discord.gg/EMgGbDceNQ请点击此处获取每日提示和技巧：https://x.com/Scrapling_dev</li>
-<li>URL: <a href="https://github.com/D4Vinci/Scrapling">https://github.com/D4Vinci/Scrapling</a></li>
-<li>作者: D4Vinci</li>
-</ul>
-<h4 id="排名-6vercel-labsagent-desktop">排名 6:/vercel-labs/agent-desktop</h4>
-<ul>
-<li>简介: 计算机使用CLI进行AI代理</li>
-<li>URL: <a href="https://github.com/vercel-labs/agent-desktop">https://github.com/vercel-labs/agent-desktop</a></li>
-<li>作者: vercel-labs</li>
-</ul>
-<h4 id="排名-7max-sixtyworktrunk">排名 7:/max-sixty/worktrunk</h4>
-<ul>
-<li>简介: Worktrunk是一个用于Git工作树管理的CLI，专为并行AI代理工作流而设计</li>
-<li>URL: <a href="https://github.com/max-sixty/worktrunk">https://github.com/max-sixty/worktrunk</a></li>
-<li>作者: max-sixty</li>
-</ul>
-<h4 id="排名-8lz4lz4">排名 8:/lz4/lz4</h4>
-<ul>
-<li>简介: 极速压缩算法</li>
-<li>URL: <a href="https://github.com/lz4/lz4">https://github.com/lz4/lz4</a></li>
-<li>作者: lz4</li>
-</ul>
-<h4 id="排名-9googleskills">排名 9:/google/skills</h4>
-<ul>
-<li>简介: Google产品和技术的代理技能</li>
-<li>URL: <a href="https://github.com/google/skills">https://github.com/google/skills</a></li>
-<li>作者: google</li>
-</ul>
-<h4 id="排名-10vercel-labsagent-browser">排名 10:/vercel-labs/agent-browser</h4>
-<ul>
-<li>简介: 用于AI代理的浏览器自动化CLI</li>
-<li>URL: <a href="https://github.com/vercel-labs/agent-browser">https://github.com/vercel-labs/agent-browser</a></li>
-<li>作者: vercel-labs</li>
-</ul>
-<h4 id="排名-11scenario-labsskills">排名 11:/scenario-labs/skills</h4>
-<ul>
-<li>简介: 从任何人工智能代理那里获得制作就绪的图像、视频、音频和3D：通过场景MCP选择正确模型、定价并保持角色和品牌一致的技能，以及驱动Blender、Maya、ZBrush、虚幻和Unity的专家团队。</li>
-<li>URL: <a href="https://github.com/scenario-labs/skills">https://github.com/scenario-labs/skills</a></li>
-<li>作者: scenario-labs</li>
-</ul>
-<h4 id="排名-12conardligarden-skills">排名 12:/ConardLi/garden-skills</h4>
-<ul>
-<li>简介: ConardLi的开源技能集，包括网页设计、知识检索、图像生成等。</li>
-<li>URL: <a href="https://github.com/ConardLi/garden-skills">https://github.com/ConardLi/garden-skills</a></li>
-<li>作者: ConardLi</li>
-</ul>
-<h4 id="排名-13microsoftvibevoice">排名 13:/microsoft/VibeVoice</h4>
-<ul>
-<li>简介: 开源前沿语音AI</li>
-<li>URL: <a href="https://github.com/microsoft/VibeVoice">https://github.com/microsoft/VibeVoice</a></li>
-<li>作者: microsoft</li>
-</ul>
-<h4 id="排名-14floci-iofloci">排名 14:/floci-io/floci</h4>
-<ul>
-<li>简介: 轻便、蓬松且始终免费-AWS本地模拟器的替代方案</li>
-<li>URL: <a href="https://github.com/floci-io/floci">https://github.com/floci-io/floci</a></li>
-<li>作者: floci-io</li>
-</ul>
-<h2 id="v2ex-热门帖子">v2ex 热门帖子</h2>
-<ul>
-<li>1.<a href="https://www.v2ex.com/t/1254864#reply105">微信输入法敏感词提取器</a></li>
-<li>2.<a href="https://www.v2ex.com/t/1254937#reply63">一人一本书</a></li>
-<li>3.<a href="https://www.v2ex.com/t/1254933#reply60">为了充实虚无的人生，开始第三次尝试学吉他。。。</a></li>
-<li>4.<a href="https://www.v2ex.com/t/1254880#reply60">今天要不要逃命，美股大跌、</a></li>
-<li>5.<a href="https://www.v2ex.com/t/1254892#reply58">二狗匹配对象突然删好友加拉黑</a></li>
-<li>6.<a href="https://www.v2ex.com/t/1254865#reply57">无人在意的角落，idea2026.3发布了</a></li>
-<li>7.<a href="https://www.v2ex.com/t/1254971#reply54">如果不上班了，你还能靠什么继续谋生！</a></li>
-<li>8.<a href="https://www.v2ex.com/t/1254870#reply53">jetbrains好像已经亏损了。ai冲击好大啊</a></li>
-<li>9.<a href="https://www.v2ex.com/t/1254899#reply44">苹果礼品卡全部缺货</a></li>
-<li>10.<a href="https://www.v2ex.com/t/1254872#reply40">AI来了，我把目前工作当作最后一份工作</a></li>
-<li>11.<a href="https://www.v2ex.com/t/1254951#reply39">上个月在这里求内测的取餐号收集册「杯号」，上架AppStore了（送30个永久Pro码）</a></li>
-<li>12.<a href="https://www.v2ex.com/t/1254949#reply33">这次通缩会持续多久？</a></li>
-<li>13.<a href="https://www.v2ex.com/t/1254942#reply32">没用过BOSS直聘，HR已读不回需要再追问么？</a></li>
-<li>14.<a href="https://www.v2ex.com/t/1254940#reply31">V2EXPolish2.5.6版本导致谷歌浏览器卡死</a></li>
-<li>15.<a href="https://www.v2ex.com/t/1254885#reply30">微信小微杀死了所有的笔记软件</a></li>
-<li>16.<a href="https://www.v2ex.com/t/1254894#reply30">xhs里面北京落户的有了解的么</a></li>
-<li>17.<a href="https://www.v2ex.com/t/1254886#reply26">眼睛可以镀膜嘛</a></li>
-<li>18.<a href="https://www.v2ex.com/t/1254878#reply22">这个月被封三个号了…</a></li>
-<li>19.<a href="https://www.v2ex.com/t/1254966#reply21">居委会是如何精准知道家里住了哪些人的</a></li>
-<li>20.<a href="https://www.v2ex.com/t/1254927#reply20">Jio18个月的GeminiPro被封了</a></li>
-<li>21.<a href="https://www.v2ex.com/t/1254938#reply20">李佳琦双十一卖token卖了两万亿token，时代已经快的我想不到了</a></li>
-<li>22.<a href="https://www.v2ex.com/t/1254935#reply18">V2EXPolish2.5.5异常占用</a></li>
-<li>23.<a href="https://www.v2ex.com/t/1254969#reply18">大佬们今年双11准备买点啥？</a></li>
-<li>24.<a href="https://www.v2ex.com/t/1254907#reply17">有没有可以笔记本部署比较不错的代码模型</a></li>
-<li>25.<a href="https://www.v2ex.com/t/1254944#reply16">为什么这里这么多法盲觉得无固定期限被开就是2n的赔偿？</a></li>
-<li>26.<a href="https://www.v2ex.com/t/1254881#reply15">把钱还我，我不玩了</a></li>
-<li>27.<a href="https://www.v2ex.com/t/1255000#reply14">用的飞机节点都被送中了</a></li>
-<li>28.<a href="https://www.v2ex.com/t/1254866#reply14">我被A/封号并且黑掉的钱要回来了</a></li>
-<li>29.<a href="https://www.v2ex.com/t/1254893#reply14">进京证平移刷CD会有啥问题</a></li>
-<li>30.<a href="https://www.v2ex.com/t/1254980#reply13">最近发现更新小火箭不需要切换美区苹果ID了</a></li>
-<li>31.<a href="https://www.v2ex.com/t/1254917#reply12">workbuddy的hy4属于什么水平了？</a></li>
-<li>32.<a href="https://www.v2ex.com/t/1254900#reply11">问下用美国豆包学生套餐的？</a></li>
-<li>33.<a href="https://www.v2ex.com/t/1254989#reply10">人类的睡眠质量是天生的吗？定点醒和封顶6小时自然醒真的无解</a></li>
-<li>34.<a href="https://www.v2ex.com/t/1255008#reply10">做了一个叫「窝囊费」的小程序，大佬们给点意见。</a></li>
-<li>35.<a href="https://www.v2ex.com/t/1254871#reply10">现在AI某种意义上是不是实现了科幻小说中的外置大脑，一键继承全人类的知识</a></li>
-<li>36.<a href="https://www.v2ex.com/t/1254912#reply9">被kyc了，ios订的年付，能上传自己护照封号走退款吗？</a></li>
-<li>37.<a href="https://www.v2ex.com/t/1254867#reply9">有人可以做个iPad镜像吗？</a></li>
-<li>38.<a href="https://www.v2ex.com/t/1254956#reply8">为什么在ClashVerge配置Antigravity怎么都不生效？</a></li>
-</ul>
-<h3 id="热点新闻">热点新闻</h3>
-<h4 id="韩国kospi指数开盘下跌8触发熔断机制暂停交易20分钟">韩国KOSPI指数开盘下跌8%，触发熔断机制，暂停交易20分钟。</h4>
-<p>韩国KOSPI指数开盘下跌8%，触发熔断机制，暂停交易20分钟。</p>
-<h4 id="-openai发布全新网络安全模型gpt-6-cyber安全性与漏洞挖掘能力显著提升">🖼 OpenAI发布全新网络安全模型GPT-6 Cyber，安全性与漏洞挖掘能力显著提升</h4>
-<p><b>OpenAI发布全新网络安全模型GPT-6 Cyber，安全性与漏洞挖掘能力显著提升</b><br><br>OpenAI近日正式推出全新网络安全AI模型GPT-6 Cyber。测试表明，该模型在漏洞挖掘与安全性方面表现优于前代版本，越界违规率从上一代的约5%降至不足1%。在ExploitGym评估中，其得分达48.5%，并成功协助发现了Firefox中81个未知漏洞。目前，该模型已被列为网络安全最高风险等级“Critical”，并率先向Daybreak Red项目的授权防守类客户推出。<br><br>来源：<a href="https://www.theverge.com/ai-artificial-intelligence/1027599/openai-gpt-6-cyber-launch" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">The Verge</a></p><img src="https://cdn5.telesco.pe/file/ZwhRVqbcnxOsjp4z7RCqLaE2B-qdHlQFejJ6VUnD-Em43SZ5WPU3Rl9ITUfhMfB_8epOhNBInO_jmo4I2Fhnz_KmP7v8iymEv6rc4ZeeZmU92H1Ks80nqRFNR3hCOJ3L6xT0Yt3vFkyKjJBCeTVGzIgtvA848LoaOR5cn46oaRJNp1w6NzbmPuFB1iXYgn3k57cT7-oe3z5eqIfR9aGi4ua2p9t7tFDM9UvirO1n8T2Rr7WvCVJcEAqg7s-3Ey8wRcatwwS4H6esrXxW_I9cCfozMyRKjtmuQ7GXcqAujm9I1Y0CVxWu6ChV48SzJD-yRd0Zh-wsDyrnYTPwZphltA.jpg" width="800" height="649" referrerpolicy="no-referrer">
-<h4 id="费城半导体指数盘中跌超10势创2020年3月以来最大单日跌幅">费城半导体指数盘中跌超10%，势创2020年3月以来最大单日跌幅。</h4>
-<p>费城半导体指数盘中跌超10%，势创2020年3月以来最大单日跌幅。</p>
-<h4 id="选民表达对算力建设担忧-美ai行业大发扩张前景受阻">选民表达对算力建设担忧 美AI行业大发扩张前景受阻</h4>
-<p><b>选民表达对算力建设担忧 美AI行业大发扩张前景受阻</b><br><br>在最新一轮选举中，全美多地选民对数据中心的大规模建设表达了强烈关切，支持限制或暂停相关基础设施扩张的候选人及法案。随着数据中心对当地电力和水资源造成巨大负担，加之公众对AI引发的失业与网络安全隐患感到担忧，包含俄亥俄州、密歇根州、德克萨斯州和佐治亚州在内的多地选民纷纷投出反对票。这一选举结果可能遏制美国人工智能技术的快速增长，进一步加剧科技企业本已严峻的算力短缺危机。<br><br>针对该局面，包含OpenAI在内的多家科技巨头高层已开始评估政策变化带来的影响，并探讨是否需要调整未来的数据中心建设规划与预期。业内分析指出，基础设施建设若遭遇停滞，不仅将直接冲击科技企业的前沿研发，还将对依赖AI产业拉动的美国宏观经济增长构成潜在威胁。<br><br>来源：<a href="https://www.wsj.com/tech/ai/the-election-day-revolt-that-threatens-americas-ai-boom-03a53b52" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">WSJ</a></p>
-<h4 id="-詹姆斯塔拉里科赢得得州参议院席位后演讲--2026114--美剧级别字幕">🎬 詹姆斯·塔拉里科赢得得州参议院席位后演讲 | 2026.11.4 | 美剧级别字幕</h4>
-<p><b>詹姆斯·塔拉里科赢得得州参议院席位后演讲 | 2026.11.4 | 美剧级别字幕</b><br><br>民主党人詹姆斯·塔拉里科在赢得德州参议院席位后发表胜选演说。他将这场胜利称为基层选民对金钱政治和分裂政治的反击，呼吁以跨越党派的“爱的政治”修复社会，并提出限制大额金钱干政、扩大医疗保障、投资教育等改革方向。<br><br><b>▎</b><a href="https://www.bilibili.com/video/BV1p5x96XEw1/" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);"><b>Source</b></a></p> <blockquote><b>Video is too big</b></blockquote> 
-<h4 id="sam-altman回应内存分配言论争议-短暂更名ram-altman自嘲">Sam Altman回应内存分配言论争议 短暂更名“Ram Altman”自嘲</h4>
-<p><b>Sam Altman回应内存分配言论争议 短暂更名“Ram Altman”自嘲</b><br><br>针对此前因计算机内存分配言论引发的争议，OpenAI首席执行官萨姆·奥特曼（Sam Altman）在社交平台X上短暂将用户名修改为“Ram Altman”以回应网友调侃。事件起因为奥特曼在播客节目中表示，个人电脑中大量闲置的内存应优先分配给云数据中心以实现最大化利用。该言论遭到埃隆·马斯克及多位网民的嘲讽与质疑，面对网友的互动建议，奥特曼随后改名自嘲，但不久后便恢复原名。目前，OpenAI方面未对此事作出进一步回应。<br><br>来源：<a href="https://www.tribuneindia.com/news/trending/sam-altman-publicly-embraces-the-nickname-ram-altman-after-backlash-over-comments-on-pc/" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">THE TRIBUNE</a></p>
-<h4 id="微软上周表示其第三季度资本支出比此前预期少了约-50-亿美元原因是其计划租赁的数据中心容量未能按时就绪微软未点名造成这些延误的第三方但据知情人">微软上周表示，其第三季度资本支出比此前预期少了约 50 亿美元，原因是其计划租赁的数据中心容量未能按时就绪。微软未点名造成这些延误的“第三方”，但据知情人&hellip;</h4>
-<p>微软上周表示，其第三季度资本支出比此前预期少了约 50 亿美元，原因是其计划租赁的数据中心容量未能按时就绪。微软未点名造成这些延误的“第三方”，但据知情人士透露，其中之一是 Iren——一家公开上市的云服务提供商，随着借贷成本上升，该公司本已面临压力。</p>
-<h4 id="openai-发布-images-26">OpenAI 发布 Images 2.6</h4>
-<p>OpenAI 发布 Images 2.6<br><br>11 月 4 日，OpenAI 正式发布 ChatGPT Images 2.6，支持通过文字提示或参考图片生成 GIF 动图，并进一步改善图像编辑能力。新版本增强了人物、产品及品牌元素在多轮编辑中的一致性。<br><br>据 OpenAI 介绍，新模型的图像生成速度提升约 50%。API 同步推出 GPT-Image-2.6 Flare 和 Sunburst 两款模型，前者侧重生成速度，后者侧重画质与编辑一致性。此外，API 还新增图像标注编辑、SVG 导出及复杂度控制等功能。<br><br>Images 2.6 现已面向全球所有订阅层级的 ChatGPT 和 Codex 用户开放，两款 API 模型也已上线。<br><br>来源：<a href="https://openai.com/index/introducing-images-2-6/" target="_blank" rel="noopener">https://openai.com/index/introducing-images-2-6/</a></p>
-<h4 id="苹果公司缩减员工ai预算以控制成本">苹果公司缩减员工AI预算以控制成本</h4>
-<p><b>苹果公司缩减员工AI预算以控制成本</b><br><br>据彭博新闻社报道，苹果公司近期降低了员工使用人工智能（AI）工具的每日预算额度，旨在进一步控制运营成本。据悉，苹果自上月起已将部分工程师的每日AI支出上限由300美元降至200美元，并计划进一步压缩至100美元；非工程部门的日额度则可能由100美元降至25美元。预算主要涉及用于调用ChatGPT、Claude及Gemini等大模型的数据单位（Token）。若员工有更高使用需求，需向高级管理层申请豁免许可。<br><br>此举反映出科技巨头在初期推广AI应用后，开始对其高昂的研发与算力成本进行更严苛的审查与管控。截至发稿时，苹果公司尚未对相关报道作出回应。<br><br>来源：<a href="https://www.reuters.com/business/retail-consumer/apple-cuts-employee-ai-budgets-cost-control-push-bloomberg-news-reports-2026-11-04/" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">路透社</a></p>
-<h2 id="热点新闻-1">热点新闻</h2>
-<h3 id="热点新闻-2">热点新闻</h3>
-<h4 id="巴拉圭总统培尼亚11月5日宣布辞职-此次风波源于私人银行韦诺银行暴雷培尼亚直到去年都是韦诺银行的股东韦诺银行在培尼亚任内获得了养老金等公共资金-巴">巴拉圭总统培尼亚11月5日宣布辞职。 此次风波源于私人银行韦诺银行暴雷。培尼亚直到去年都是韦诺银行的股东，韦诺银行在培尼亚任内获得了养老金等公共资金。 巴&hellip;</h4>
-<p>巴拉圭总统培尼亚11月5日宣布辞职。<br>此次风波源于私人银行韦诺银行暴雷。培尼亚直到去年都是韦诺银行的股东，韦诺银行在培尼亚任内获得了养老金等公共资金。<br>巴拉圭中央银行发现，韦诺银行的偿付能力已低于最低要求的50%，因此3日对该银行进行查封。数百万客户的资金因此被冻结。<br>巴拉圭总检察长对培尼亚和其他3名与银行危机相关的前官员立案调查。国会也对培尼亚启动弹劾程序，指责其在与银行的交易中存在“严重且系统性的失职”。<br>在培尼亚宣布辞职后，参众两院需要审议其辞职，但因投票过程中多名议员退席，会议休会。如果议员接受其辞职，培尼亚就将获得豁免权，但如果将其弹劾下台，培尼亚将不会获得豁免权。<br>巴拉圭是中华民国目前仅剩的12个邦交国之一。<br>（<a href="https://edition.cnn.com/2026/11/05/americas/president-paraguay-resigns-latam-intl" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">CNN</a>，<a href="https://www.bbc.com/news/articles/c6p9g39vln3yo" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">BBC</a>）</p>
-<h4 id="-前香港众志秘书长黄之锋11月5日因串谋勾结外国或者境外势力危害国家安全罪被判处监禁10年-黄之锋被控2020年7月1日至11月23日间在香港与罗冠">↩️🖼 前香港众志秘书长黄之锋11月5日因“串谋勾结外国或者境外势力危害国家安全”罪，被判处监禁10年。 黄之锋被控2020年7月1日至11月23日间，在香港与罗冠&hellip;</h4>
-<div class="rsshub-quote"><blockquote>                                    <p><a href="https://t.me/tnews365/33584"><b>竹新社</b>:</a></p>                                                                        <p>正就初选案服刑的黄之锋6月6日在赤柱狱中被捕。他被指控于2020年7月至11月与罗冠聪等请求外国制裁，涉犯《香港国安法》下的串谋勾结外国或者境外势力危害国家安全罪。案件于同日下午提堂，押后8月8日再讯。黄不申请保释。 （法庭线）</p>                                </blockquote></div><p>前香港众志秘书长黄之锋11月5日因“串谋勾结外国或者境外势力危害国家安全”罪，被判处监禁10年。<br>黄之锋被控2020年7月1日至11月23日间，在香港与罗冠聪及其他身份不详的人串谋请求外国或者境外机构、组织、人员实施对香港或者中国制裁、封锁或者采取其他敌对行动。<br>法官谭耀豪指，被告“罪行重大”，黄之锋和罗冠聪在《国安法》后继续串谋寻求外国制裁中港，严重危害国家安全，裁定13年监禁作为量刑起点，但考虑其适时认罪，最终裁定监禁10年，其中2个月2日与“47人案”同期执行。<br>（<a href="https://news.mingpao.com/ins/%E6%B8%AF%E8%81%9E/article/20261105/s00001/1793841231810/%E9%BB%83%E4%B9%8B%E9%8B%92%E8%AA%8D%E4%B8%B2%E8%AC%80%E5%8B%BE%E7%B5%90%E5%A4%96%E5%9C%8B%E5%8B%A2%E5%8A%9B-%E5%88%A4%E5%9B%9A10%E5%B9%B4" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">明报</a>，<a href="https://www.hk01.com/%E6%94%BF%E6%83%85/60385666/%E9%BB%83%E4%B9%8B%E9%8B%92%E6%89%BF%E8%AA%8D%E4%B8%B2%E8%AC%80%E5%8B%BE%E7%B5%90%E5%A4%96%E5%9C%8B%E5%8B%A2%E5%8A%9B-%E8%A2%AB%E5%88%A4%E5%9B%9A10%E5%B9%B4-%E5%AE%98%E6%8C%87%E5%B1%AC%E7%BD%AA%E8%A1%8C%E9%87%8D%E5%A4%A7" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">香港01</a>）</p><img src="https://cdn5.telesco.pe/file/ltTDv_-bJS3ek3n575wfyniqFtelRl3ERr-cW-NJSQG5twGKp6-4_cKB6Z5APmPcGT5Mx1pzqkt-IPiCuXRQ2rxwVAIPxY5bJMZxe4SRKB4Nng2jy0SyVCLE-ymxaYvem_r_j5yIWQEpPzWVNAzhcrz3PL3Jz9VhsI19dLuqZGJT7__wlgw-ctWj8eaRIMFqj1OJRdA9-ZEFT6Zc9ZqxRLCIJ6a2Xc6pJTtIdwDNfMYu7PsBvcvbjXFiU57hJFlJISBDK4m4BfXgh1c-mUHdRqG69mCHgsUiy-vj-P4mVkCKwAuoz_vy37KyQsBoIAm0RGqVQFkjVdM3Z1ZsP0uFEg.jpg" referrerpolicy="no-referrer">
-<h4 id="-余艳红中医药局局长王宁20142020武警司令员王彤宙中国交建董事长被撤销全国政协委员资格全国政协常委会11月4日作出这一决定-新华社">↩️ 余艳红（中医药局局长）王宁（2014–2020武警司令员）王彤宙（中国交建董事长）被撤销全国政协委员资格。全国政协常委会11月4日作出这一决定。 （新华社）</h4>
-<div class="rsshub-quote"><blockquote>                                    <p><a href="https://t.me/tnews365/35742"><b>竹新社</b>:</a></p>                                                                        <p>中共二十届五中全会10月29日闭幕，增选张升民为中央政治局委员。 出席这次全会的中央委员162人，候补中央委员117人。比四中全会减少36人，比三中全会减少85人，比二十大产生的中央（候补）委员少97人。 确认开除党籍处分：刘建超（原中联部长）金壮龙（原工信部长）雷凡培（原军民办副主任）黄铭（北部战区原司令员）汪海江（西部战区原司令员）刘青松（东部战区原政委）钟绍军（军委办公厅原主任）等24名中央委员；余剑锋（中核集团原董事长）袁洁（航天科工董事长）张忠阳（火箭院原院长）温刚（中国船舶原董事长）方永祥（军…</p>                                </blockquote></div><p>余艳红（中医药局局长）王宁（2014–2020武警司令员）王彤宙（中国交建董事长）被撤销全国政协委员资格。全国政协常委会11月4日作出这一决定。<br>（<a href="https://www.news.cn/20261104/a49313c7be084b91b78f622d75e5027d/c.html" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">新华社</a>）</p>
-<h2 id="福利分享">福利分享</h2>
-<h4 id="-开源-ssh-客户端-sshyard把-ssh-终端sftp-文件管理和-ai-助手整合到一个-go-开发的原生桌面应用中-支持-macos--windows--linuxai-在获得授权后可">🖼 开源 SSH 客户端 SSHYard：把 SSH 终端、SFTP 文件管理和 AI 助手整合到一个 Go 开发的原生桌面应用中。 支持 macOS / Windows / Linux，AI 在获得授权后可&hellip;</h4>
-<p>开源 SSH 客户端 SSHYard：把 SSH 终端、SFTP 文件管理和 AI 助手整合到一个 Go 开发的原生桌面应用中。<br><br>支持 macOS / Windows / Linux，AI 在获得授权后可以直接连接远程服务器，执行命令、检查日志和修改配置文件。提供 Ask、Review、Full access 三种操作模式，分别控制人工确认、自动审核和直接执行。<br><br>还支持 MCP 和 Agent Skill，可以让 Claude Code、Codex 等本地 AI Agent 连接 SSH 主机，执行远程运维任务。<br><br>SSH 凭据采用本地加密存储，官方安装包约 7–11 MB。项目免费开源，建议先用测试服务器体验。<br><br>ZH<span class="emoji">👉</span> <a href="https://www.ahhhhfs.com/98400/" target="_blank" rel="noopener">https://www.ahhhhfs.com/98400/</a><br><br>EN<span class="emoji">👉</span> <a href="https://www.ahhhhfs.com/en/98421/" target="_blank" rel="noopener">https://www.ahhhhfs.com/en/98421/</a></p><img src="https://cdn5.telesco.pe/file/VpuLgVDVynCtzqY5jd43GMboVNHgngt-HlNsBzVdrXLoynokKc_vmNk-1YXS6I-QvIinFLbyde2wUSwoJInXViXE0GQ25N5MXqnNb0kBooH1f4GHWbx75fBXzF6NOzJnRg75ui_9JEKKZzoNdNGATnXO1o4iVQGSlj9HbuojW6nB0SzNCW9YJeDajBPyBao1of1oQs_QzTgJwjHh0Hr5WVE9v3d1T7oK6-qLKc9NuXXk2EdWaEBlHbVFb2LUFPFXPT1PhDl9bdFSIx3hVs-Z_hzKVw4vSsbc9BlZswmFLeocCp4pB40Ywvx_ZOi-f0GExEyXP4MenPoeaZt1x3tkqA.jpg" referrerpolicy="no-referrer">
-<h4 id="-用-ai-生成-cad-模型还能修改尺寸导出-step-文件-开源项目-text-to-cad-支持-claude-codecodexcursor让-ai-agent-通过-python--build123d-生">🖼 用 AI 生成 CAD 模型，还能修改尺寸、导出 STEP 文件。 开源项目 Text-to-CAD 支持 Claude Code、Codex、Cursor，让 AI Agent 通过 Python + build123d 生&hellip;</h4>
-<p>用 AI 生成 CAD 模型，还能修改尺寸、导出 STEP 文件。<br><br>开源项目 Text-to-CAD 支持 Claude Code、Codex、Cursor，让 AI Agent 通过 Python + build123d 生成参数化 CAD 模型。<br><br>比如做一块带螺丝孔的安装板，长度从 60mm 改成 80mm，修改参数就能重新生成，不用从头画。<br><br>与普通文生 3D 工具不同，它保留可编辑的建模脚本，在本地构建 CAD 实体，支持 STEP、STL、3MF 导出。<br><br>适合机械零件设计、产品原型和 3D 打印。<br><br>ZH<span class="emoji">👉</span><a href="https://www.ahhhhfs.com/98363/" target="_blank" rel="noopener">https://www.ahhhhfs.com/98363/</a><br><br>EN<span class="emoji">👉</span> <a href="https://www.ahhhhfs.com/en/98381/" target="_blank" rel="noopener">https://www.ahhhhfs.com/en/98381/</a></p><img src="https://cdn5.telesco.pe/file/DDrbQL-5AMyb1_L9z84c4KbKYaJUZ6Etb0LmV4X6bVp2k4W4xQuhia01PsjBYngZsf_DwHcIq45x-MMvMhiCTDNBlPmTKvO7Z0K5BJQsiXmuv8UgmMwDvWKmteVD-wgA355Gk9tRCypWn2qR8ol7Wp2YXIkz5ZrUNQr0GbX-GdZ0KtBUN96k9PsrsD6AipjW9fk8p1hC_6EMqWE0DqoNWT4hJnsqg27kZyBj0-dPt0uh6EYLo0oax509PHvzSnSrwSYBBx_58XCOQJanwxpdRIVrBe-IZGlUeQJcFiYJ6ocwrRP4JW_pX_DEy-TAX_9bv6pf84q9dVl3za8cBlycZw.jpg" referrerpolicy="no-referrer">
-]]></description><content:encoded><![CDATA[<h2 id="github-热门榜单">GitHub 热门榜单</h2>
-<h4 id="排名-1nvidiaauto-ontology">排名 1:/NVIDIA/auto-ontology</h4>
-<ul>
-<li>简介: Auto Ontology是一个Python框架，用于在数据上构建语义、基于图的推理层。它支持确定性查询生成、更好的上下文检索，以及用于LLM和代理工作流的更可解释的AI。</li>
-<li>URL: <a href="https://github.com/NVIDIA/auto-ontology">https://github.com/NVIDIA/auto-ontology</a></li>
-<li>作者: NVIDIA</li>
-</ul>
-<h4 id="排名-2mattpocockskills">排名 2:/mattpocock/skills</h4>
-<ul>
-<li>简介: 真正工程师的技能。直接从我的特工目录中。</li>
-<li>URL: <a href="https://github.com/mattpocock/skills">https://github.com/mattpocock/skills</a></li>
-<li>作者: mattpocock</li>
-</ul>
-<h4 id="排名-3garrytangstack">排名 3:/garrytan/gstack</h4>
-<ul>
-<li>简介: 使用Garry Tan的Claude Code设置：23个有主见的工具，担任首席执行官、设计师、工程经理、发布经理、文档工程师和质量保证</li>
-<li>URL: <a href="https://github.com/garrytan/gstack">https://github.com/garrytan/gstack</a></li>
-<li>作者: garrytan</li>
-</ul>
-<h4 id="排名-4usagi-orgai-goofish-monitor">排名 4:/Usagi-org/ai-goofish-monitor</h4>
-<ul>
-<li>简介: 基于 剧作家和AI实现的闲鱼多任务实时/定时监控与智能分析系统，配备了功能完善的后台管理UI。帮助用户从闲鱼海量商品中，找到心仪产品。</li>
-<li>URL: <a href="https://github.com/Usagi-org/ai-goofish-monitor">https://github.com/Usagi-org/ai-goofish-monitor</a></li>
-<li>作者: Usagi-org</li>
-</ul>
-<h4 id="排名-5d4vinciscrapling">排名 5:/D4Vinci/Scrapling</h4>
-<ul>
-<li>简介: 🕷️ 最好的Web抓取框架，可以处理从单个请求到全面抓取的所有内容！不要害羞，加入这里：https://discord.gg/EMgGbDceNQ请点击此处获取每日提示和技巧：https://x.com/Scrapling_dev</li>
-<li>URL: <a href="https://github.com/D4Vinci/Scrapling">https://github.com/D4Vinci/Scrapling</a></li>
-<li>作者: D4Vinci</li>
-</ul>
-<h4 id="排名-6vercel-labsagent-desktop">排名 6:/vercel-labs/agent-desktop</h4>
-<ul>
-<li>简介: 计算机使用CLI进行AI代理</li>
-<li>URL: <a href="https://github.com/vercel-labs/agent-desktop">https://github.com/vercel-labs/agent-desktop</a></li>
-<li>作者: vercel-labs</li>
-</ul>
-<h4 id="排名-7max-sixtyworktrunk">排名 7:/max-sixty/worktrunk</h4>
-<ul>
-<li>简介: Worktrunk是一个用于Git工作树管理的CLI，专为并行AI代理工作流而设计</li>
-<li>URL: <a href="https://github.com/max-sixty/worktrunk">https://github.com/max-sixty/worktrunk</a></li>
-<li>作者: max-sixty</li>
-</ul>
-<h4 id="排名-8lz4lz4">排名 8:/lz4/lz4</h4>
-<ul>
-<li>简介: 极速压缩算法</li>
-<li>URL: <a href="https://github.com/lz4/lz4">https://github.com/lz4/lz4</a></li>
-<li>作者: lz4</li>
-</ul>
-<h4 id="排名-9googleskills">排名 9:/google/skills</h4>
-<ul>
-<li>简介: Google产品和技术的代理技能</li>
-<li>URL: <a href="https://github.com/google/skills">https://github.com/google/skills</a></li>
-<li>作者: google</li>
-</ul>
-<h4 id="排名-10vercel-labsagent-browser">排名 10:/vercel-labs/agent-browser</h4>
-<ul>
-<li>简介: 用于AI代理的浏览器自动化CLI</li>
-<li>URL: <a href="https://github.com/vercel-labs/agent-browser">https://github.com/vercel-labs/agent-browser</a></li>
-<li>作者: vercel-labs</li>
-</ul>
-<h4 id="排名-11scenario-labsskills">排名 11:/scenario-labs/skills</h4>
-<ul>
-<li>简介: 从任何人工智能代理那里获得制作就绪的图像、视频、音频和3D：通过场景MCP选择正确模型、定价并保持角色和品牌一致的技能，以及驱动Blender、Maya、ZBrush、虚幻和Unity的专家团队。</li>
-<li>URL: <a href="https://github.com/scenario-labs/skills">https://github.com/scenario-labs/skills</a></li>
-<li>作者: scenario-labs</li>
-</ul>
-<h4 id="排名-12conardligarden-skills">排名 12:/ConardLi/garden-skills</h4>
-<ul>
-<li>简介: ConardLi的开源技能集，包括网页设计、知识检索、图像生成等。</li>
-<li>URL: <a href="https://github.com/ConardLi/garden-skills">https://github.com/ConardLi/garden-skills</a></li>
-<li>作者: ConardLi</li>
-</ul>
-<h4 id="排名-13microsoftvibevoice">排名 13:/microsoft/VibeVoice</h4>
-<ul>
-<li>简介: 开源前沿语音AI</li>
-<li>URL: <a href="https://github.com/microsoft/VibeVoice">https://github.com/microsoft/VibeVoice</a></li>
-<li>作者: microsoft</li>
-</ul>
-<h4 id="排名-14floci-iofloci">排名 14:/floci-io/floci</h4>
-<ul>
-<li>简介: 轻便、蓬松且始终免费-AWS本地模拟器的替代方案</li>
-<li>URL: <a href="https://github.com/floci-io/floci">https://github.com/floci-io/floci</a></li>
-<li>作者: floci-io</li>
-</ul>
-<h2 id="v2ex-热门帖子">v2ex 热门帖子</h2>
-<ul>
-<li>1.<a href="https://www.v2ex.com/t/1254864#reply105">微信输入法敏感词提取器</a></li>
-<li>2.<a href="https://www.v2ex.com/t/1254937#reply63">一人一本书</a></li>
-<li>3.<a href="https://www.v2ex.com/t/1254933#reply60">为了充实虚无的人生，开始第三次尝试学吉他。。。</a></li>
-<li>4.<a href="https://www.v2ex.com/t/1254880#reply60">今天要不要逃命，美股大跌、</a></li>
-<li>5.<a href="https://www.v2ex.com/t/1254892#reply58">二狗匹配对象突然删好友加拉黑</a></li>
-<li>6.<a href="https://www.v2ex.com/t/1254865#reply57">无人在意的角落，idea2026.3发布了</a></li>
-<li>7.<a href="https://www.v2ex.com/t/1254971#reply54">如果不上班了，你还能靠什么继续谋生！</a></li>
-<li>8.<a href="https://www.v2ex.com/t/1254870#reply53">jetbrains好像已经亏损了。ai冲击好大啊</a></li>
-<li>9.<a href="https://www.v2ex.com/t/1254899#reply44">苹果礼品卡全部缺货</a></li>
-<li>10.<a href="https://www.v2ex.com/t/1254872#reply40">AI来了，我把目前工作当作最后一份工作</a></li>
-<li>11.<a href="https://www.v2ex.com/t/1254951#reply39">上个月在这里求内测的取餐号收集册「杯号」，上架AppStore了（送30个永久Pro码）</a></li>
-<li>12.<a href="https://www.v2ex.com/t/1254949#reply33">这次通缩会持续多久？</a></li>
-<li>13.<a href="https://www.v2ex.com/t/1254942#reply32">没用过BOSS直聘，HR已读不回需要再追问么？</a></li>
-<li>14.<a href="https://www.v2ex.com/t/1254940#reply31">V2EXPolish2.5.6版本导致谷歌浏览器卡死</a></li>
-<li>15.<a href="https://www.v2ex.com/t/1254885#reply30">微信小微杀死了所有的笔记软件</a></li>
-<li>16.<a href="https://www.v2ex.com/t/1254894#reply30">xhs里面北京落户的有了解的么</a></li>
-<li>17.<a href="https://www.v2ex.com/t/1254886#reply26">眼睛可以镀膜嘛</a></li>
-<li>18.<a href="https://www.v2ex.com/t/1254878#reply22">这个月被封三个号了…</a></li>
-<li>19.<a href="https://www.v2ex.com/t/1254966#reply21">居委会是如何精准知道家里住了哪些人的</a></li>
-<li>20.<a href="https://www.v2ex.com/t/1254927#reply20">Jio18个月的GeminiPro被封了</a></li>
-<li>21.<a href="https://www.v2ex.com/t/1254938#reply20">李佳琦双十一卖token卖了两万亿token，时代已经快的我想不到了</a></li>
-<li>22.<a href="https://www.v2ex.com/t/1254935#reply18">V2EXPolish2.5.5异常占用</a></li>
-<li>23.<a href="https://www.v2ex.com/t/1254969#reply18">大佬们今年双11准备买点啥？</a></li>
-<li>24.<a href="https://www.v2ex.com/t/1254907#reply17">有没有可以笔记本部署比较不错的代码模型</a></li>
-<li>25.<a href="https://www.v2ex.com/t/1254944#reply16">为什么这里这么多法盲觉得无固定期限被开就是2n的赔偿？</a></li>
-<li>26.<a href="https://www.v2ex.com/t/1254881#reply15">把钱还我，我不玩了</a></li>
-<li>27.<a href="https://www.v2ex.com/t/1255000#reply14">用的飞机节点都被送中了</a></li>
-<li>28.<a href="https://www.v2ex.com/t/1254866#reply14">我被A/封号并且黑掉的钱要回来了</a></li>
-<li>29.<a href="https://www.v2ex.com/t/1254893#reply14">进京证平移刷CD会有啥问题</a></li>
-<li>30.<a href="https://www.v2ex.com/t/1254980#reply13">最近发现更新小火箭不需要切换美区苹果ID了</a></li>
-<li>31.<a href="https://www.v2ex.com/t/1254917#reply12">workbuddy的hy4属于什么水平了？</a></li>
-<li>32.<a href="https://www.v2ex.com/t/1254900#reply11">问下用美国豆包学生套餐的？</a></li>
-<li>33.<a href="https://www.v2ex.com/t/1254989#reply10">人类的睡眠质量是天生的吗？定点醒和封顶6小时自然醒真的无解</a></li>
-<li>34.<a href="https://www.v2ex.com/t/1255008#reply10">做了一个叫「窝囊费」的小程序，大佬们给点意见。</a></li>
-<li>35.<a href="https://www.v2ex.com/t/1254871#reply10">现在AI某种意义上是不是实现了科幻小说中的外置大脑，一键继承全人类的知识</a></li>
-<li>36.<a href="https://www.v2ex.com/t/1254912#reply9">被kyc了，ios订的年付，能上传自己护照封号走退款吗？</a></li>
-<li>37.<a href="https://www.v2ex.com/t/1254867#reply9">有人可以做个iPad镜像吗？</a></li>
-<li>38.<a href="https://www.v2ex.com/t/1254956#reply8">为什么在ClashVerge配置Antigravity怎么都不生效？</a></li>
-</ul>
-<h3 id="热点新闻">热点新闻</h3>
-<h4 id="韩国kospi指数开盘下跌8触发熔断机制暂停交易20分钟">韩国KOSPI指数开盘下跌8%，触发熔断机制，暂停交易20分钟。</h4>
-<p>韩国KOSPI指数开盘下跌8%，触发熔断机制，暂停交易20分钟。</p>
-<h4 id="-openai发布全新网络安全模型gpt-6-cyber安全性与漏洞挖掘能力显著提升">🖼 OpenAI发布全新网络安全模型GPT-6 Cyber，安全性与漏洞挖掘能力显著提升</h4>
-<p><b>OpenAI发布全新网络安全模型GPT-6 Cyber，安全性与漏洞挖掘能力显著提升</b><br><br>OpenAI近日正式推出全新网络安全AI模型GPT-6 Cyber。测试表明，该模型在漏洞挖掘与安全性方面表现优于前代版本，越界违规率从上一代的约5%降至不足1%。在ExploitGym评估中，其得分达48.5%，并成功协助发现了Firefox中81个未知漏洞。目前，该模型已被列为网络安全最高风险等级“Critical”，并率先向Daybreak Red项目的授权防守类客户推出。<br><br>来源：<a href="https://www.theverge.com/ai-artificial-intelligence/1027599/openai-gpt-6-cyber-launch" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">The Verge</a></p><img src="https://cdn5.telesco.pe/file/ZwhRVqbcnxOsjp4z7RCqLaE2B-qdHlQFejJ6VUnD-Em43SZ5WPU3Rl9ITUfhMfB_8epOhNBInO_jmo4I2Fhnz_KmP7v8iymEv6rc4ZeeZmU92H1Ks80nqRFNR3hCOJ3L6xT0Yt3vFkyKjJBCeTVGzIgtvA848LoaOR5cn46oaRJNp1w6NzbmPuFB1iXYgn3k57cT7-oe3z5eqIfR9aGi4ua2p9t7tFDM9UvirO1n8T2Rr7WvCVJcEAqg7s-3Ey8wRcatwwS4H6esrXxW_I9cCfozMyRKjtmuQ7GXcqAujm9I1Y0CVxWu6ChV48SzJD-yRd0Zh-wsDyrnYTPwZphltA.jpg" width="800" height="649" referrerpolicy="no-referrer">
-<h4 id="费城半导体指数盘中跌超10势创2020年3月以来最大单日跌幅">费城半导体指数盘中跌超10%，势创2020年3月以来最大单日跌幅。</h4>
-<p>费城半导体指数盘中跌超10%，势创2020年3月以来最大单日跌幅。</p>
-<h4 id="选民表达对算力建设担忧-美ai行业大发扩张前景受阻">选民表达对算力建设担忧 美AI行业大发扩张前景受阻</h4>
-<p><b>选民表达对算力建设担忧 美AI行业大发扩张前景受阻</b><br><br>在最新一轮选举中，全美多地选民对数据中心的大规模建设表达了强烈关切，支持限制或暂停相关基础设施扩张的候选人及法案。随着数据中心对当地电力和水资源造成巨大负担，加之公众对AI引发的失业与网络安全隐患感到担忧，包含俄亥俄州、密歇根州、德克萨斯州和佐治亚州在内的多地选民纷纷投出反对票。这一选举结果可能遏制美国人工智能技术的快速增长，进一步加剧科技企业本已严峻的算力短缺危机。<br><br>针对该局面，包含OpenAI在内的多家科技巨头高层已开始评估政策变化带来的影响，并探讨是否需要调整未来的数据中心建设规划与预期。业内分析指出，基础设施建设若遭遇停滞，不仅将直接冲击科技企业的前沿研发，还将对依赖AI产业拉动的美国宏观经济增长构成潜在威胁。<br><br>来源：<a href="https://www.wsj.com/tech/ai/the-election-day-revolt-that-threatens-americas-ai-boom-03a53b52" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">WSJ</a></p>
-<h4 id="-詹姆斯塔拉里科赢得得州参议院席位后演讲--2026114--美剧级别字幕">🎬 詹姆斯·塔拉里科赢得得州参议院席位后演讲 | 2026.11.4 | 美剧级别字幕</h4>
-<p><b>詹姆斯·塔拉里科赢得得州参议院席位后演讲 | 2026.11.4 | 美剧级别字幕</b><br><br>民主党人詹姆斯·塔拉里科在赢得德州参议院席位后发表胜选演说。他将这场胜利称为基层选民对金钱政治和分裂政治的反击，呼吁以跨越党派的“爱的政治”修复社会，并提出限制大额金钱干政、扩大医疗保障、投资教育等改革方向。<br><br><b>▎</b><a href="https://www.bilibili.com/video/BV1p5x96XEw1/" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);"><b>Source</b></a></p> <blockquote><b>Video is too big</b></blockquote> 
-<h4 id="sam-altman回应内存分配言论争议-短暂更名ram-altman自嘲">Sam Altman回应内存分配言论争议 短暂更名“Ram Altman”自嘲</h4>
-<p><b>Sam Altman回应内存分配言论争议 短暂更名“Ram Altman”自嘲</b><br><br>针对此前因计算机内存分配言论引发的争议，OpenAI首席执行官萨姆·奥特曼（Sam Altman）在社交平台X上短暂将用户名修改为“Ram Altman”以回应网友调侃。事件起因为奥特曼在播客节目中表示，个人电脑中大量闲置的内存应优先分配给云数据中心以实现最大化利用。该言论遭到埃隆·马斯克及多位网民的嘲讽与质疑，面对网友的互动建议，奥特曼随后改名自嘲，但不久后便恢复原名。目前，OpenAI方面未对此事作出进一步回应。<br><br>来源：<a href="https://www.tribuneindia.com/news/trending/sam-altman-publicly-embraces-the-nickname-ram-altman-after-backlash-over-comments-on-pc/" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">THE TRIBUNE</a></p>
-<h4 id="微软上周表示其第三季度资本支出比此前预期少了约-50-亿美元原因是其计划租赁的数据中心容量未能按时就绪微软未点名造成这些延误的第三方但据知情人">微软上周表示，其第三季度资本支出比此前预期少了约 50 亿美元，原因是其计划租赁的数据中心容量未能按时就绪。微软未点名造成这些延误的“第三方”，但据知情人&hellip;</h4>
-<p>微软上周表示，其第三季度资本支出比此前预期少了约 50 亿美元，原因是其计划租赁的数据中心容量未能按时就绪。微软未点名造成这些延误的“第三方”，但据知情人士透露，其中之一是 Iren——一家公开上市的云服务提供商，随着借贷成本上升，该公司本已面临压力。</p>
-<h4 id="openai-发布-images-26">OpenAI 发布 Images 2.6</h4>
-<p>OpenAI 发布 Images 2.6<br><br>11 月 4 日，OpenAI 正式发布 ChatGPT Images 2.6，支持通过文字提示或参考图片生成 GIF 动图，并进一步改善图像编辑能力。新版本增强了人物、产品及品牌元素在多轮编辑中的一致性。<br><br>据 OpenAI 介绍，新模型的图像生成速度提升约 50%。API 同步推出 GPT-Image-2.6 Flare 和 Sunburst 两款模型，前者侧重生成速度，后者侧重画质与编辑一致性。此外，API 还新增图像标注编辑、SVG 导出及复杂度控制等功能。<br><br>Images 2.6 现已面向全球所有订阅层级的 ChatGPT 和 Codex 用户开放，两款 API 模型也已上线。<br><br>来源：<a href="https://openai.com/index/introducing-images-2-6/" target="_blank" rel="noopener">https://openai.com/index/introducing-images-2-6/</a></p>
-<h4 id="苹果公司缩减员工ai预算以控制成本">苹果公司缩减员工AI预算以控制成本</h4>
-<p><b>苹果公司缩减员工AI预算以控制成本</b><br><br>据彭博新闻社报道，苹果公司近期降低了员工使用人工智能（AI）工具的每日预算额度，旨在进一步控制运营成本。据悉，苹果自上月起已将部分工程师的每日AI支出上限由300美元降至200美元，并计划进一步压缩至100美元；非工程部门的日额度则可能由100美元降至25美元。预算主要涉及用于调用ChatGPT、Claude及Gemini等大模型的数据单位（Token）。若员工有更高使用需求，需向高级管理层申请豁免许可。<br><br>此举反映出科技巨头在初期推广AI应用后，开始对其高昂的研发与算力成本进行更严苛的审查与管控。截至发稿时，苹果公司尚未对相关报道作出回应。<br><br>来源：<a href="https://www.reuters.com/business/retail-consumer/apple-cuts-employee-ai-budgets-cost-control-push-bloomberg-news-reports-2026-11-04/" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">路透社</a></p>
-<h2 id="热点新闻-1">热点新闻</h2>
-<h3 id="热点新闻-2">热点新闻</h3>
-<h4 id="巴拉圭总统培尼亚11月5日宣布辞职-此次风波源于私人银行韦诺银行暴雷培尼亚直到去年都是韦诺银行的股东韦诺银行在培尼亚任内获得了养老金等公共资金-巴">巴拉圭总统培尼亚11月5日宣布辞职。 此次风波源于私人银行韦诺银行暴雷。培尼亚直到去年都是韦诺银行的股东，韦诺银行在培尼亚任内获得了养老金等公共资金。 巴&hellip;</h4>
-<p>巴拉圭总统培尼亚11月5日宣布辞职。<br>此次风波源于私人银行韦诺银行暴雷。培尼亚直到去年都是韦诺银行的股东，韦诺银行在培尼亚任内获得了养老金等公共资金。<br>巴拉圭中央银行发现，韦诺银行的偿付能力已低于最低要求的50%，因此3日对该银行进行查封。数百万客户的资金因此被冻结。<br>巴拉圭总检察长对培尼亚和其他3名与银行危机相关的前官员立案调查。国会也对培尼亚启动弹劾程序，指责其在与银行的交易中存在“严重且系统性的失职”。<br>在培尼亚宣布辞职后，参众两院需要审议其辞职，但因投票过程中多名议员退席，会议休会。如果议员接受其辞职，培尼亚就将获得豁免权，但如果将其弹劾下台，培尼亚将不会获得豁免权。<br>巴拉圭是中华民国目前仅剩的12个邦交国之一。<br>（<a href="https://edition.cnn.com/2026/11/05/americas/president-paraguay-resigns-latam-intl" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">CNN</a>，<a href="https://www.bbc.com/news/articles/c6p9g39vln3yo" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">BBC</a>）</p>
-<h4 id="-前香港众志秘书长黄之锋11月5日因串谋勾结外国或者境外势力危害国家安全罪被判处监禁10年-黄之锋被控2020年7月1日至11月23日间在香港与罗冠">↩️🖼 前香港众志秘书长黄之锋11月5日因“串谋勾结外国或者境外势力危害国家安全”罪，被判处监禁10年。 黄之锋被控2020年7月1日至11月23日间，在香港与罗冠&hellip;</h4>
-<div class="rsshub-quote"><blockquote>                                    <p><a href="https://t.me/tnews365/33584"><b>竹新社</b>:</a></p>                                                                        <p>正就初选案服刑的黄之锋6月6日在赤柱狱中被捕。他被指控于2020年7月至11月与罗冠聪等请求外国制裁，涉犯《香港国安法》下的串谋勾结外国或者境外势力危害国家安全罪。案件于同日下午提堂，押后8月8日再讯。黄不申请保释。 （法庭线）</p>                                </blockquote></div><p>前香港众志秘书长黄之锋11月5日因“串谋勾结外国或者境外势力危害国家安全”罪，被判处监禁10年。<br>黄之锋被控2020年7月1日至11月23日间，在香港与罗冠聪及其他身份不详的人串谋请求外国或者境外机构、组织、人员实施对香港或者中国制裁、封锁或者采取其他敌对行动。<br>法官谭耀豪指，被告“罪行重大”，黄之锋和罗冠聪在《国安法》后继续串谋寻求外国制裁中港，严重危害国家安全，裁定13年监禁作为量刑起点，但考虑其适时认罪，最终裁定监禁10年，其中2个月2日与“47人案”同期执行。<br>（<a href="https://news.mingpao.com/ins/%E6%B8%AF%E8%81%9E/article/20261105/s00001/1793841231810/%E9%BB%83%E4%B9%8B%E9%8B%92%E8%AA%8D%E4%B8%B2%E8%AC%80%E5%8B%BE%E7%B5%90%E5%A4%96%E5%9C%8B%E5%8B%A2%E5%8A%9B-%E5%88%A4%E5%9B%9A10%E5%B9%B4" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">明报</a>，<a href="https://www.hk01.com/%E6%94%BF%E6%83%85/60385666/%E9%BB%83%E4%B9%8B%E9%8B%92%E6%89%BF%E8%AA%8D%E4%B8%B2%E8%AC%80%E5%8B%BE%E7%B5%90%E5%A4%96%E5%9C%8B%E5%8B%A2%E5%8A%9B-%E8%A2%AB%E5%88%A4%E5%9B%9A10%E5%B9%B4-%E5%AE%98%E6%8C%87%E5%B1%AC%E7%BD%AA%E8%A1%8C%E9%87%8D%E5%A4%A7" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">香港01</a>）</p><img src="https://cdn5.telesco.pe/file/ltTDv_-bJS3ek3n575wfyniqFtelRl3ERr-cW-NJSQG5twGKp6-4_cKB6Z5APmPcGT5Mx1pzqkt-IPiCuXRQ2rxwVAIPxY5bJMZxe4SRKB4Nng2jy0SyVCLE-ymxaYvem_r_j5yIWQEpPzWVNAzhcrz3PL3Jz9VhsI19dLuqZGJT7__wlgw-ctWj8eaRIMFqj1OJRdA9-ZEFT6Zc9ZqxRLCIJ6a2Xc6pJTtIdwDNfMYu7PsBvcvbjXFiU57hJFlJISBDK4m4BfXgh1c-mUHdRqG69mCHgsUiy-vj-P4mVkCKwAuoz_vy37KyQsBoIAm0RGqVQFkjVdM3Z1ZsP0uFEg.jpg" referrerpolicy="no-referrer">
-<h4 id="-余艳红中医药局局长王宁20142020武警司令员王彤宙中国交建董事长被撤销全国政协委员资格全国政协常委会11月4日作出这一决定-新华社">↩️ 余艳红（中医药局局长）王宁（2014–2020武警司令员）王彤宙（中国交建董事长）被撤销全国政协委员资格。全国政协常委会11月4日作出这一决定。 （新华社）</h4>
-<div class="rsshub-quote"><blockquote>                                    <p><a href="https://t.me/tnews365/35742"><b>竹新社</b>:</a></p>                                                                        <p>中共二十届五中全会10月29日闭幕，增选张升民为中央政治局委员。 出席这次全会的中央委员162人，候补中央委员117人。比四中全会减少36人，比三中全会减少85人，比二十大产生的中央（候补）委员少97人。 确认开除党籍处分：刘建超（原中联部长）金壮龙（原工信部长）雷凡培（原军民办副主任）黄铭（北部战区原司令员）汪海江（西部战区原司令员）刘青松（东部战区原政委）钟绍军（军委办公厅原主任）等24名中央委员；余剑锋（中核集团原董事长）袁洁（航天科工董事长）张忠阳（火箭院原院长）温刚（中国船舶原董事长）方永祥（军…</p>                                </blockquote></div><p>余艳红（中医药局局长）王宁（2014–2020武警司令员）王彤宙（中国交建董事长）被撤销全国政协委员资格。全国政协常委会11月4日作出这一决定。<br>（<a href="https://www.news.cn/20261104/a49313c7be084b91b78f622d75e5027d/c.html" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">新华社</a>）</p>
-<h2 id="福利分享">福利分享</h2>
-<h4 id="-开源-ssh-客户端-sshyard把-ssh-终端sftp-文件管理和-ai-助手整合到一个-go-开发的原生桌面应用中-支持-macos--windows--linuxai-在获得授权后可">🖼 开源 SSH 客户端 SSHYard：把 SSH 终端、SFTP 文件管理和 AI 助手整合到一个 Go 开发的原生桌面应用中。 支持 macOS / Windows / Linux，AI 在获得授权后可&hellip;</h4>
-<p>开源 SSH 客户端 SSHYard：把 SSH 终端、SFTP 文件管理和 AI 助手整合到一个 Go 开发的原生桌面应用中。<br><br>支持 macOS / Windows / Linux，AI 在获得授权后可以直接连接远程服务器，执行命令、检查日志和修改配置文件。提供 Ask、Review、Full access 三种操作模式，分别控制人工确认、自动审核和直接执行。<br><br>还支持 MCP 和 Agent Skill，可以让 Claude Code、Codex 等本地 AI Agent 连接 SSH 主机，执行远程运维任务。<br><br>SSH 凭据采用本地加密存储，官方安装包约 7–11 MB。项目免费开源，建议先用测试服务器体验。<br><br>ZH<span class="emoji">👉</span> <a href="https://www.ahhhhfs.com/98400/" target="_blank" rel="noopener">https://www.ahhhhfs.com/98400/</a><br><br>EN<span class="emoji">👉</span> <a href="https://www.ahhhhfs.com/en/98421/" target="_blank" rel="noopener">https://www.ahhhhfs.com/en/98421/</a></p><img src="https://cdn5.telesco.pe/file/VpuLgVDVynCtzqY5jd43GMboVNHgngt-HlNsBzVdrXLoynokKc_vmNk-1YXS6I-QvIinFLbyde2wUSwoJInXViXE0GQ25N5MXqnNb0kBooH1f4GHWbx75fBXzF6NOzJnRg75ui_9JEKKZzoNdNGATnXO1o4iVQGSlj9HbuojW6nB0SzNCW9YJeDajBPyBao1of1oQs_QzTgJwjHh0Hr5WVE9v3d1T7oK6-qLKc9NuXXk2EdWaEBlHbVFb2LUFPFXPT1PhDl9bdFSIx3hVs-Z_hzKVw4vSsbc9BlZswmFLeocCp4pB40Ywvx_ZOi-f0GExEyXP4MenPoeaZt1x3tkqA.jpg" referrerpolicy="no-referrer">
-<h4 id="-用-ai-生成-cad-模型还能修改尺寸导出-step-文件-开源项目-text-to-cad-支持-claude-codecodexcursor让-ai-agent-通过-python--build123d-生">🖼 用 AI 生成 CAD 模型，还能修改尺寸、导出 STEP 文件。 开源项目 Text-to-CAD 支持 Claude Code、Codex、Cursor，让 AI Agent 通过 Python + build123d 生&hellip;</h4>
-<p>用 AI 生成 CAD 模型，还能修改尺寸、导出 STEP 文件。<br><br>开源项目 Text-to-CAD 支持 Claude Code、Codex、Cursor，让 AI Agent 通过 Python + build123d 生成参数化 CAD 模型。<br><br>比如做一块带螺丝孔的安装板，长度从 60mm 改成 80mm，修改参数就能重新生成，不用从头画。<br><br>与普通文生 3D 工具不同，它保留可编辑的建模脚本，在本地构建 CAD 实体，支持 STEP、STL、3MF 导出。<br><br>适合机械零件设计、产品原型和 3D 打印。<br><br>ZH<span class="emoji">👉</span><a href="https://www.ahhhhfs.com/98363/" target="_blank" rel="noopener">https://www.ahhhhfs.com/98363/</a><br><br>EN<span class="emoji">👉</span> <a href="https://www.ahhhhfs.com/en/98381/" target="_blank" rel="noopener">https://www.ahhhhfs.com/en/98381/</a></p><img src="https://cdn5.telesco.pe/file/DDrbQL-5AMyb1_L9z84c4KbKYaJUZ6Etb0LmV4X6bVp2k4W4xQuhia01PsjBYngZsf_DwHcIq45x-MMvMhiCTDNBlPmTKvO7Z0K5BJQsiXmuv8UgmMwDvWKmteVD-wgA355Gk9tRCypWn2qR8ol7Wp2YXIkz5ZrUNQr0GbX-GdZ0KtBUN96k9PsrsD6AipjW9fk8p1hC_6EMqWE0DqoNWT4hJnsqg27kZyBj0-dPt0uh6EYLo0oax509PHvzSnSrwSYBBx_58XCOQJanwxpdRIVrBe-IZGlUeQJcFiYJ6ocwrRP4JW_pX_DEy-TAX_9bv6pf84q9dVl3za8cBlycZw.jpg" referrerpolicy="no-referrer">
 ]]></content:encoded></item></channel></rss>
