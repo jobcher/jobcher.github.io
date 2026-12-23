@@ -1,4 +1,364 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>日报 - 打工人日志</title><link>https://www.jobcher.com/categories/%E6%97%A5%E6%8A%A5/</link><description>打工人日志（Jobcher）——面向开发者与运维的技术博客，覆盖 Kubernetes、Docker、Linux、监控、AI 与开发者工具的实战教程与干货。</description><generator>Hugo</generator><language>zh-cn</language><copyright>Copyright © 2022-2026 All Rights Reserved.</copyright><managingEditor>nb@nbtyfood.com (jobcher)</managingEditor><webMaster>nb@nbtyfood.com (jobcher)</webMaster><lastBuildDate>Wed, 23 Dec 2026 00:00:00 +0800</lastBuildDate><atom:link href="https://www.jobcher.com/categories/%E6%97%A5%E6%8A%A5/index.xml" rel="self" type="application/rss+xml"/><item><title>2026-12-23 打工人日报</title><link>https://www.jobcher.com/new/daily/github_trending_2026-12-23/</link><pubDate>Wed, 23 Dec 2026 00:00:00 +0800</pubDate><author>nb@nbtyfood.com (jobcher)</author><guid isPermaLink="true">https://www.jobcher.com/new/daily/github_trending_2026-12-23/</guid><description><![CDATA[<h2 id="github-热门榜单">GitHub 热门榜单</h2>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>日报 - 打工人日志</title><link>https://www.jobcher.com/categories/%E6%97%A5%E6%8A%A5/</link><description>打工人日志（Jobcher）——面向开发者与运维的技术博客，覆盖 Kubernetes、Docker、Linux、监控、AI 与开发者工具的实战教程与干货。</description><generator>Hugo</generator><language>zh-cn</language><copyright>Copyright © 2022-2026 All Rights Reserved.</copyright><managingEditor>nb@nbtyfood.com (jobcher)</managingEditor><webMaster>nb@nbtyfood.com (jobcher)</webMaster><lastBuildDate>Thu, 24 Dec 2026 00:00:00 +0800</lastBuildDate><atom:link href="https://www.jobcher.com/categories/%E6%97%A5%E6%8A%A5/index.xml" rel="self" type="application/rss+xml"/><item><title>2026-12-24 打工人日报</title><link>https://www.jobcher.com/new/daily/github_trending_2026-12-24/</link><pubDate>Thu, 24 Dec 2026 00:00:00 +0800</pubDate><author>nb@nbtyfood.com (jobcher)</author><guid isPermaLink="true">https://www.jobcher.com/new/daily/github_trending_2026-12-24/</guid><description><![CDATA[<h2 id="github-热门榜单">GitHub 热门榜单</h2>
+<h4 id="排名-1mlflowmlflow">排名 1:/mlflow/mlflow</h4>
+<ul>
+<li>简介: 用于代理、LLM和ML模型的开源AI工程平台。MLflow使各种规模的团队能够调试、评估、监控和优化生产质量的人工智能应用程序，同时控制成本并管理对模型和数据的访问。</li>
+<li>URL: <a href="https://github.com/mlflow/mlflow">https://github.com/mlflow/mlflow</a></li>
+<li>作者: mlflow</li>
+</ul>
+<h4 id="排名-2pydanticpydantic">排名 2:/pydantic/pydantic</h4>
+<ul>
+<li>简介: 使用Python类型提示进行数据验证</li>
+<li>URL: <a href="https://github.com/pydantic/pydantic">https://github.com/pydantic/pydantic</a></li>
+<li>作者: pydantic</li>
+</ul>
+<h4 id="排名-3apachekafka">排名 3:/apache/kafka</h4>
+<ul>
+<li>简介: Apache Kafka-一个分布式事件流平台</li>
+<li>URL: <a href="https://github.com/apache/kafka">https://github.com/apache/kafka</a></li>
+<li>作者: apache</li>
+</ul>
+<h4 id="排名-4solidjssolid">排名 4:/solidjs/solid</h4>
+<ul>
+<li>简介: 一个用于构建用户界面的声明性、高效和灵活的JavaScript库。</li>
+<li>URL: <a href="https://github.com/solidjs/solid">https://github.com/solidjs/solid</a></li>
+<li>作者: solidjs</li>
+</ul>
+<h4 id="排名-5sveltejssvelte">排名 5:/sveltejs/svelte</h4>
+<ul>
+<li>简介: 为我们其他人开发web</li>
+<li>URL: <a href="https://github.com/sveltejs/svelte">https://github.com/sveltejs/svelte</a></li>
+<li>作者: sveltejs</li>
+</ul>
+<h4 id="排名-6golanggo">排名 6:/golang/go</h4>
+<ul>
+<li>简介: Go编程语言</li>
+<li>URL: <a href="https://github.com/golang/go">https://github.com/golang/go</a></li>
+<li>作者: golang</li>
+</ul>
+<h4 id="排名-7dmlcxgboost">排名 7:/dmlc/xgboost</h4>
+<ul>
+<li>简介: 可扩展、可移植和分布式梯度增强（GBDT、GBRT或GBM）库，适用于Python、R、Java、Scala、C等。在单机、Hadoop、Spark、Dask、Flink和DataFlow上运行</li>
+<li>URL: <a href="https://github.com/dmlc/xgboost">https://github.com/dmlc/xgboost</a></li>
+<li>作者: dmlc</li>
+</ul>
+<h4 id="排名-8vllm-projectvllm">排名 8:/vllm-project/vllm</h4>
+<ul>
+<li>简介: 一种高吞吐量、内存高效的LLM推理和服务引擎</li>
+<li>URL: <a href="https://github.com/vllm-project/vllm">https://github.com/vllm-project/vllm</a></li>
+<li>作者: vllm-project</li>
+</ul>
+<h4 id="排名-9n8n-ion8n">排名 9:/n8n-io/n8n</h4>
+<ul>
+<li>简介: 具有原生AI功能的公平代码工作流自动化平台。将可视化建筑与自定义代码、自托管或云相结合，400多种集成。</li>
+<li>URL: <a href="https://github.com/n8n-io/n8n">https://github.com/n8n-io/n8n</a></li>
+<li>作者: n8n-io</li>
+</ul>
+<h4 id="排名-10electronelectron">排名 10:/electron/electron</h4>
+<ul>
+<li>简介: 使用JavaScript、HTML和CSS构建跨平台桌面应用程序</li>
+<li>URL: <a href="https://github.com/electron/electron">https://github.com/electron/electron</a></li>
+<li>作者: electron</li>
+</ul>
+<h4 id="排名-11eslinteslint">排名 11:/eslint/eslint</h4>
+<ul>
+<li>简介: 查找并修复JavaScript代码中的问题。</li>
+<li>URL: <a href="https://github.com/eslint/eslint">https://github.com/eslint/eslint</a></li>
+<li>作者: eslint</li>
+</ul>
+<h4 id="排名-12ruvnetruview">排名 12:/ruvnet/RuView</h4>
+<ul>
+<li>简介: πRuView将商用WiFi信号转化为实时空间智能、生命体征监测和存在检测，所有这些都不需要一个像素的视频。</li>
+<li>URL: <a href="https://github.com/ruvnet/RuView">https://github.com/ruvnet/RuView</a></li>
+<li>作者: ruvnet</li>
+</ul>
+<h4 id="排名-13gohugoiohugo">排名 13:/gohugoio/hugo</h4>
+<ul>
+<li>简介: 世界上最快的网站构建框架。</li>
+<li>URL: <a href="https://github.com/gohugoio/hugo">https://github.com/gohugoio/hugo</a></li>
+<li>作者: gohugoio</li>
+</ul>
+<h4 id="排名-14nextlevelbuilderui-ux-pro-max-skill">排名 14:/nextlevelbuilder/ui-ux-pro-max-skill</h4>
+<ul>
+<li>简介: 一种AI技能，为跨多个平台构建专业UI/UX提供设计智能。</li>
+<li>URL: <a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill">https://github.com/nextlevelbuilder/ui-ux-pro-max-skill</a></li>
+<li>作者: nextlevelbuilder</li>
+</ul>
+<h4 id="排名-15mongodbmongo">排名 15:/mongodb/mongo</h4>
+<ul>
+<li>简介: MongoDB数据库</li>
+<li>URL: <a href="https://github.com/mongodb/mongo">https://github.com/mongodb/mongo</a></li>
+<li>作者: mongodb</li>
+</ul>
+<h4 id="排名-16keycloakkeycloak">排名 16:/keycloak/keycloak</h4>
+<ul>
+<li>简介: 现代应用程序和服务的开源身份和访问管理</li>
+<li>URL: <a href="https://github.com/keycloak/keycloak">https://github.com/keycloak/keycloak</a></li>
+<li>作者: keycloak</li>
+</ul>
+<h4 id="排名-17kalil0321reverse-api-engineer">排名 17:/kalil0321/reverse-api-engineer</h4>
+<ul>
+<li>简介: 对任何网站进行逆向工程，使其成为一个有类型的API客户端。适用于Claude Code、Codex、Cursor和OpenCode。</li>
+<li>URL: <a href="https://github.com/kalil0321/reverse-api-engineer">https://github.com/kalil0321/reverse-api-engineer</a></li>
+<li>作者: kalil0321</li>
+</ul>
+<h4 id="排名-18nvidianoca">排名 18:/NVIDIA/NOCA</h4>
+<ul>
+<li>简介: NVIDIA Open Computer Agent（NOCA）：一种用于隔离目标机器上的桌面、浏览器和终端工作流的计算机使用代理和CLI。</li>
+<li>URL: <a href="https://github.com/NVIDIA/NOCA">https://github.com/NVIDIA/NOCA</a></li>
+<li>作者: NVIDIA</li>
+</ul>
+<h4 id="排名-19earendil-workspi">排名 19:/earendil-works/pi</h4>
+<ul>
+<li>简介: AI代理工具包：统一LLM API、代理循环、TUI、编码代理CLI</li>
+<li>URL: <a href="https://github.com/earendil-works/pi">https://github.com/earendil-works/pi</a></li>
+<li>作者: earendil-works</li>
+</ul>
+<h4 id="排名-20appwriteappwrite">排名 20:/appwrite/appwrite</h4>
+<ul>
+<li>简介: 面向代理和开发人员的开源云。包括身份验证、数据库、存储、功能、消息传递、托管、实时、WAF等</li>
+<li>URL: <a href="https://github.com/appwrite/appwrite">https://github.com/appwrite/appwrite</a></li>
+<li>作者: appwrite</li>
+</ul>
+<h4 id="排名-21alibabaopen-code-review">排名 21:/alibaba/open-code-review</h4>
+<ul>
+<li>简介: 安全、快速、高效，在阿里巴巴的规模上久经考验。混合架构代码审查工具：确定性管道+LLM代理，精确的行级注释，内置多语言规则集（NPE、线程安全、XSS、SQL注入），兼容OpenAI和Anthropic。</li>
+<li>URL: <a href="https://github.com/alibaba/open-code-review">https://github.com/alibaba/open-code-review</a></li>
+<li>作者: alibaba</li>
+</ul>
+<h4 id="排名-22mrdoobthreejs">排名 22:/mrdoob/three.js</h4>
+<ul>
+<li>简介: JavaScript 3D库。</li>
+<li>URL: <a href="https://github.com/mrdoob/three.js">https://github.com/mrdoob/three.js</a></li>
+<li>作者: mrdoob</li>
+</ul>
+<h4 id="排名-23evanwesbuild">排名 23:/evanw/esbuild</h4>
+<ul>
+<li>简介: 一个速度极快的网络打包器</li>
+<li>URL: <a href="https://github.com/evanw/esbuild">https://github.com/evanw/esbuild</a></li>
+<li>作者: evanw</li>
+</ul>
+<h2 id="v2ex-热门帖子">v2ex 热门帖子</h2>
+<ul>
+<li>1.<a href="https://www.v2ex.com/t/1266813#reply198">你们真的分得清ai的强弱吗?</a></li>
+<li>2.<a href="https://www.v2ex.com/t/1266936#reply174">A6API：每天可领1000万token，万家商家比价，留言ID再加1000万</a></li>
+<li>3.<a href="https://www.v2ex.com/t/1266945#reply169">两个月前还在劝大家别换车，昨天老婆给我换了辆SU7</a></li>
+<li>4.<a href="https://www.v2ex.com/t/1266868#reply153">相亲对象说我不会来事</a></li>
+<li>5.<a href="https://www.v2ex.com/t/1266857#reply123">今年你换手机了吗？</a></li>
+<li>6.<a href="https://www.v2ex.com/t/1266877#reply101">做了个换发型换五官的app上架后曝光量为0</a></li>
+<li>7.<a href="https://www.v2ex.com/t/1266858#reply96">[HyperAPI中转站]的老友们来领鸡蛋了，评论留ID，送$15体验额度</a></li>
+<li>8.<a href="https://www.v2ex.com/t/1266890#reply89">再一次被学历卡了</a></li>
+<li>9.<a href="https://www.v2ex.com/t/1266842#reply82">普通上班族如何坚持一周五练？</a></li>
+<li>10.<a href="https://www.v2ex.com/t/1266830#reply77">这次115只需1800就能开通长期高级会员</a></li>
+<li>11.<a href="https://www.v2ex.com/t/1266849#reply65">我给Mac触控板加了个「手机小白条」，自定义手势丰富，还不跟系统冲突（抽20个终身码）</a></li>
+<li>12.<a href="https://www.v2ex.com/t/1266855#reply61">阔直板，这种手机形态会火吗？</a></li>
+<li>13.<a href="https://www.v2ex.com/t/1266881#reply56">2026年要结束了，大家今年买到最不值的东西是什么？</a></li>
+<li>14.<a href="https://www.v2ex.com/t/1266922#reply53">感觉软件快到头了，有开始搞硬件的吗？</a></li>
+<li>15.<a href="https://www.v2ex.com/t/1266846#reply51">程序员这个行业还能维持几年</a></li>
+<li>16.<a href="https://www.v2ex.com/t/1266943#reply42">人一定要上班？</a></li>
+<li>17.<a href="https://www.v2ex.com/t/1266937#reply39">115会员上传大量文件会封号</a></li>
+<li>18.<a href="https://www.v2ex.com/t/1266867#reply38">最近看了《三体》，人类是否已经到了技术爆炸的前夜，是否更大概率被外星文明毁灭？</a></li>
+<li>19.<a href="https://www.v2ex.com/t/1266879#reply36">看到这张图该怎么形容呢，曾经让我们引以为傲的职业说没就没了。</a></li>
+<li>20.<a href="https://www.v2ex.com/t/1266814#reply35">Chatgptplus/GeminiPro买哪个</a></li>
+<li>21.<a href="https://www.v2ex.com/t/1266827#reply35">Google的黑五优惠，暂时存活说明</a></li>
+<li>22.<a href="https://www.v2ex.com/t/1266921#reply35">我做了一款macOS上的快速预览工具Peeka，直接按空格预览大多数的文件类型（送20份Pro）</a></li>
+<li>23.<a href="https://www.v2ex.com/t/1266812#reply34">5090录制—4K60Ultra画质的V2EXWORLD</a></li>
+<li>24.<a href="https://www.v2ex.com/t/1266944#reply33">请教个关于草莓的问题</a></li>
+<li>25.<a href="https://www.v2ex.com/t/1266819#reply33">MacStudio512G不够用，NAS还是硬盘盒？越看越迷茫</a></li>
+<li>26.<a href="https://www.v2ex.com/t/1266832#reply32">可以把下面这段话发给你常用的AI，并准备好纸巾</a></li>
+<li>27.<a href="https://www.v2ex.com/t/1266895#reply32">马上2027了，求推荐性价比高的蛋白粉，主要为了增肌</a></li>
+<li>28.<a href="https://www.v2ex.com/t/1266902#reply29">Claude用不完了</a></li>
+<li>29.<a href="https://www.v2ex.com/t/1266970#reply27">做了一个八手游戏。欢迎试玩。</a></li>
+<li>30.<a href="https://www.v2ex.com/t/1266833#reply27">谷歌这是啥情况，土区老号也取消了，GoogleAIPro(5TB)</a></li>
+<li>31.<a href="https://www.v2ex.com/t/1266839#reply27">搞了一套家庭网络流量监控与分析，终于可以知道哪台设备跟我抢带宽了</a></li>
+<li>32.<a href="https://www.v2ex.com/t/1266873#reply27">是我没找到，还是真的没有一款Surge+Proxyman的合体工具？</a></li>
+<li>33.<a href="https://www.v2ex.com/t/1267017#reply24">聊个今日午饭见闻，现在还有程序员自己写代码？</a></li>
+<li>34.<a href="https://www.v2ex.com/t/1266980#reply23">做了个Mac改键小软件，鼠标、键盘、小米遥控器都能改，免费全功能+（送10个激活码）</a></li>
+<li>35.<a href="https://www.v2ex.com/t/1266822#reply21">纯ADB拿下小米电视root，然后把厂商连接从设备侧彻底掐断</a></li>
+<li>36.<a href="https://www.v2ex.com/t/1267081#reply21">请不要在开源你那破代码了</a></li>
+</ul>
+<h2 id="热点新闻">热点新闻</h2>
+<h2 id="福利分享">福利分享</h2>
+]]></description><content:encoded><![CDATA[<h2 id="github-热门榜单">GitHub 热门榜单</h2>
+<h4 id="排名-1mlflowmlflow">排名 1:/mlflow/mlflow</h4>
+<ul>
+<li>简介: 用于代理、LLM和ML模型的开源AI工程平台。MLflow使各种规模的团队能够调试、评估、监控和优化生产质量的人工智能应用程序，同时控制成本并管理对模型和数据的访问。</li>
+<li>URL: <a href="https://github.com/mlflow/mlflow">https://github.com/mlflow/mlflow</a></li>
+<li>作者: mlflow</li>
+</ul>
+<h4 id="排名-2pydanticpydantic">排名 2:/pydantic/pydantic</h4>
+<ul>
+<li>简介: 使用Python类型提示进行数据验证</li>
+<li>URL: <a href="https://github.com/pydantic/pydantic">https://github.com/pydantic/pydantic</a></li>
+<li>作者: pydantic</li>
+</ul>
+<h4 id="排名-3apachekafka">排名 3:/apache/kafka</h4>
+<ul>
+<li>简介: Apache Kafka-一个分布式事件流平台</li>
+<li>URL: <a href="https://github.com/apache/kafka">https://github.com/apache/kafka</a></li>
+<li>作者: apache</li>
+</ul>
+<h4 id="排名-4solidjssolid">排名 4:/solidjs/solid</h4>
+<ul>
+<li>简介: 一个用于构建用户界面的声明性、高效和灵活的JavaScript库。</li>
+<li>URL: <a href="https://github.com/solidjs/solid">https://github.com/solidjs/solid</a></li>
+<li>作者: solidjs</li>
+</ul>
+<h4 id="排名-5sveltejssvelte">排名 5:/sveltejs/svelte</h4>
+<ul>
+<li>简介: 为我们其他人开发web</li>
+<li>URL: <a href="https://github.com/sveltejs/svelte">https://github.com/sveltejs/svelte</a></li>
+<li>作者: sveltejs</li>
+</ul>
+<h4 id="排名-6golanggo">排名 6:/golang/go</h4>
+<ul>
+<li>简介: Go编程语言</li>
+<li>URL: <a href="https://github.com/golang/go">https://github.com/golang/go</a></li>
+<li>作者: golang</li>
+</ul>
+<h4 id="排名-7dmlcxgboost">排名 7:/dmlc/xgboost</h4>
+<ul>
+<li>简介: 可扩展、可移植和分布式梯度增强（GBDT、GBRT或GBM）库，适用于Python、R、Java、Scala、C等。在单机、Hadoop、Spark、Dask、Flink和DataFlow上运行</li>
+<li>URL: <a href="https://github.com/dmlc/xgboost">https://github.com/dmlc/xgboost</a></li>
+<li>作者: dmlc</li>
+</ul>
+<h4 id="排名-8vllm-projectvllm">排名 8:/vllm-project/vllm</h4>
+<ul>
+<li>简介: 一种高吞吐量、内存高效的LLM推理和服务引擎</li>
+<li>URL: <a href="https://github.com/vllm-project/vllm">https://github.com/vllm-project/vllm</a></li>
+<li>作者: vllm-project</li>
+</ul>
+<h4 id="排名-9n8n-ion8n">排名 9:/n8n-io/n8n</h4>
+<ul>
+<li>简介: 具有原生AI功能的公平代码工作流自动化平台。将可视化建筑与自定义代码、自托管或云相结合，400多种集成。</li>
+<li>URL: <a href="https://github.com/n8n-io/n8n">https://github.com/n8n-io/n8n</a></li>
+<li>作者: n8n-io</li>
+</ul>
+<h4 id="排名-10electronelectron">排名 10:/electron/electron</h4>
+<ul>
+<li>简介: 使用JavaScript、HTML和CSS构建跨平台桌面应用程序</li>
+<li>URL: <a href="https://github.com/electron/electron">https://github.com/electron/electron</a></li>
+<li>作者: electron</li>
+</ul>
+<h4 id="排名-11eslinteslint">排名 11:/eslint/eslint</h4>
+<ul>
+<li>简介: 查找并修复JavaScript代码中的问题。</li>
+<li>URL: <a href="https://github.com/eslint/eslint">https://github.com/eslint/eslint</a></li>
+<li>作者: eslint</li>
+</ul>
+<h4 id="排名-12ruvnetruview">排名 12:/ruvnet/RuView</h4>
+<ul>
+<li>简介: πRuView将商用WiFi信号转化为实时空间智能、生命体征监测和存在检测，所有这些都不需要一个像素的视频。</li>
+<li>URL: <a href="https://github.com/ruvnet/RuView">https://github.com/ruvnet/RuView</a></li>
+<li>作者: ruvnet</li>
+</ul>
+<h4 id="排名-13gohugoiohugo">排名 13:/gohugoio/hugo</h4>
+<ul>
+<li>简介: 世界上最快的网站构建框架。</li>
+<li>URL: <a href="https://github.com/gohugoio/hugo">https://github.com/gohugoio/hugo</a></li>
+<li>作者: gohugoio</li>
+</ul>
+<h4 id="排名-14nextlevelbuilderui-ux-pro-max-skill">排名 14:/nextlevelbuilder/ui-ux-pro-max-skill</h4>
+<ul>
+<li>简介: 一种AI技能，为跨多个平台构建专业UI/UX提供设计智能。</li>
+<li>URL: <a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill">https://github.com/nextlevelbuilder/ui-ux-pro-max-skill</a></li>
+<li>作者: nextlevelbuilder</li>
+</ul>
+<h4 id="排名-15mongodbmongo">排名 15:/mongodb/mongo</h4>
+<ul>
+<li>简介: MongoDB数据库</li>
+<li>URL: <a href="https://github.com/mongodb/mongo">https://github.com/mongodb/mongo</a></li>
+<li>作者: mongodb</li>
+</ul>
+<h4 id="排名-16keycloakkeycloak">排名 16:/keycloak/keycloak</h4>
+<ul>
+<li>简介: 现代应用程序和服务的开源身份和访问管理</li>
+<li>URL: <a href="https://github.com/keycloak/keycloak">https://github.com/keycloak/keycloak</a></li>
+<li>作者: keycloak</li>
+</ul>
+<h4 id="排名-17kalil0321reverse-api-engineer">排名 17:/kalil0321/reverse-api-engineer</h4>
+<ul>
+<li>简介: 对任何网站进行逆向工程，使其成为一个有类型的API客户端。适用于Claude Code、Codex、Cursor和OpenCode。</li>
+<li>URL: <a href="https://github.com/kalil0321/reverse-api-engineer">https://github.com/kalil0321/reverse-api-engineer</a></li>
+<li>作者: kalil0321</li>
+</ul>
+<h4 id="排名-18nvidianoca">排名 18:/NVIDIA/NOCA</h4>
+<ul>
+<li>简介: NVIDIA Open Computer Agent（NOCA）：一种用于隔离目标机器上的桌面、浏览器和终端工作流的计算机使用代理和CLI。</li>
+<li>URL: <a href="https://github.com/NVIDIA/NOCA">https://github.com/NVIDIA/NOCA</a></li>
+<li>作者: NVIDIA</li>
+</ul>
+<h4 id="排名-19earendil-workspi">排名 19:/earendil-works/pi</h4>
+<ul>
+<li>简介: AI代理工具包：统一LLM API、代理循环、TUI、编码代理CLI</li>
+<li>URL: <a href="https://github.com/earendil-works/pi">https://github.com/earendil-works/pi</a></li>
+<li>作者: earendil-works</li>
+</ul>
+<h4 id="排名-20appwriteappwrite">排名 20:/appwrite/appwrite</h4>
+<ul>
+<li>简介: 面向代理和开发人员的开源云。包括身份验证、数据库、存储、功能、消息传递、托管、实时、WAF等</li>
+<li>URL: <a href="https://github.com/appwrite/appwrite">https://github.com/appwrite/appwrite</a></li>
+<li>作者: appwrite</li>
+</ul>
+<h4 id="排名-21alibabaopen-code-review">排名 21:/alibaba/open-code-review</h4>
+<ul>
+<li>简介: 安全、快速、高效，在阿里巴巴的规模上久经考验。混合架构代码审查工具：确定性管道+LLM代理，精确的行级注释，内置多语言规则集（NPE、线程安全、XSS、SQL注入），兼容OpenAI和Anthropic。</li>
+<li>URL: <a href="https://github.com/alibaba/open-code-review">https://github.com/alibaba/open-code-review</a></li>
+<li>作者: alibaba</li>
+</ul>
+<h4 id="排名-22mrdoobthreejs">排名 22:/mrdoob/three.js</h4>
+<ul>
+<li>简介: JavaScript 3D库。</li>
+<li>URL: <a href="https://github.com/mrdoob/three.js">https://github.com/mrdoob/three.js</a></li>
+<li>作者: mrdoob</li>
+</ul>
+<h4 id="排名-23evanwesbuild">排名 23:/evanw/esbuild</h4>
+<ul>
+<li>简介: 一个速度极快的网络打包器</li>
+<li>URL: <a href="https://github.com/evanw/esbuild">https://github.com/evanw/esbuild</a></li>
+<li>作者: evanw</li>
+</ul>
+<h2 id="v2ex-热门帖子">v2ex 热门帖子</h2>
+<ul>
+<li>1.<a href="https://www.v2ex.com/t/1266813#reply198">你们真的分得清ai的强弱吗?</a></li>
+<li>2.<a href="https://www.v2ex.com/t/1266936#reply174">A6API：每天可领1000万token，万家商家比价，留言ID再加1000万</a></li>
+<li>3.<a href="https://www.v2ex.com/t/1266945#reply169">两个月前还在劝大家别换车，昨天老婆给我换了辆SU7</a></li>
+<li>4.<a href="https://www.v2ex.com/t/1266868#reply153">相亲对象说我不会来事</a></li>
+<li>5.<a href="https://www.v2ex.com/t/1266857#reply123">今年你换手机了吗？</a></li>
+<li>6.<a href="https://www.v2ex.com/t/1266877#reply101">做了个换发型换五官的app上架后曝光量为0</a></li>
+<li>7.<a href="https://www.v2ex.com/t/1266858#reply96">[HyperAPI中转站]的老友们来领鸡蛋了，评论留ID，送$15体验额度</a></li>
+<li>8.<a href="https://www.v2ex.com/t/1266890#reply89">再一次被学历卡了</a></li>
+<li>9.<a href="https://www.v2ex.com/t/1266842#reply82">普通上班族如何坚持一周五练？</a></li>
+<li>10.<a href="https://www.v2ex.com/t/1266830#reply77">这次115只需1800就能开通长期高级会员</a></li>
+<li>11.<a href="https://www.v2ex.com/t/1266849#reply65">我给Mac触控板加了个「手机小白条」，自定义手势丰富，还不跟系统冲突（抽20个终身码）</a></li>
+<li>12.<a href="https://www.v2ex.com/t/1266855#reply61">阔直板，这种手机形态会火吗？</a></li>
+<li>13.<a href="https://www.v2ex.com/t/1266881#reply56">2026年要结束了，大家今年买到最不值的东西是什么？</a></li>
+<li>14.<a href="https://www.v2ex.com/t/1266922#reply53">感觉软件快到头了，有开始搞硬件的吗？</a></li>
+<li>15.<a href="https://www.v2ex.com/t/1266846#reply51">程序员这个行业还能维持几年</a></li>
+<li>16.<a href="https://www.v2ex.com/t/1266943#reply42">人一定要上班？</a></li>
+<li>17.<a href="https://www.v2ex.com/t/1266937#reply39">115会员上传大量文件会封号</a></li>
+<li>18.<a href="https://www.v2ex.com/t/1266867#reply38">最近看了《三体》，人类是否已经到了技术爆炸的前夜，是否更大概率被外星文明毁灭？</a></li>
+<li>19.<a href="https://www.v2ex.com/t/1266879#reply36">看到这张图该怎么形容呢，曾经让我们引以为傲的职业说没就没了。</a></li>
+<li>20.<a href="https://www.v2ex.com/t/1266814#reply35">Chatgptplus/GeminiPro买哪个</a></li>
+<li>21.<a href="https://www.v2ex.com/t/1266827#reply35">Google的黑五优惠，暂时存活说明</a></li>
+<li>22.<a href="https://www.v2ex.com/t/1266921#reply35">我做了一款macOS上的快速预览工具Peeka，直接按空格预览大多数的文件类型（送20份Pro）</a></li>
+<li>23.<a href="https://www.v2ex.com/t/1266812#reply34">5090录制—4K60Ultra画质的V2EXWORLD</a></li>
+<li>24.<a href="https://www.v2ex.com/t/1266944#reply33">请教个关于草莓的问题</a></li>
+<li>25.<a href="https://www.v2ex.com/t/1266819#reply33">MacStudio512G不够用，NAS还是硬盘盒？越看越迷茫</a></li>
+<li>26.<a href="https://www.v2ex.com/t/1266832#reply32">可以把下面这段话发给你常用的AI，并准备好纸巾</a></li>
+<li>27.<a href="https://www.v2ex.com/t/1266895#reply32">马上2027了，求推荐性价比高的蛋白粉，主要为了增肌</a></li>
+<li>28.<a href="https://www.v2ex.com/t/1266902#reply29">Claude用不完了</a></li>
+<li>29.<a href="https://www.v2ex.com/t/1266970#reply27">做了一个八手游戏。欢迎试玩。</a></li>
+<li>30.<a href="https://www.v2ex.com/t/1266833#reply27">谷歌这是啥情况，土区老号也取消了，GoogleAIPro(5TB)</a></li>
+<li>31.<a href="https://www.v2ex.com/t/1266839#reply27">搞了一套家庭网络流量监控与分析，终于可以知道哪台设备跟我抢带宽了</a></li>
+<li>32.<a href="https://www.v2ex.com/t/1266873#reply27">是我没找到，还是真的没有一款Surge+Proxyman的合体工具？</a></li>
+<li>33.<a href="https://www.v2ex.com/t/1267017#reply24">聊个今日午饭见闻，现在还有程序员自己写代码？</a></li>
+<li>34.<a href="https://www.v2ex.com/t/1266980#reply23">做了个Mac改键小软件，鼠标、键盘、小米遥控器都能改，免费全功能+（送10个激活码）</a></li>
+<li>35.<a href="https://www.v2ex.com/t/1266822#reply21">纯ADB拿下小米电视root，然后把厂商连接从设备侧彻底掐断</a></li>
+<li>36.<a href="https://www.v2ex.com/t/1267081#reply21">请不要在开源你那破代码了</a></li>
+</ul>
+<h2 id="热点新闻">热点新闻</h2>
+<h2 id="福利分享">福利分享</h2>
+]]></content:encoded></item><item><title>2026-12-23 打工人日报</title><link>https://www.jobcher.com/new/daily/github_trending_2026-12-23/</link><pubDate>Wed, 23 Dec 2026 00:00:00 +0800</pubDate><author>nb@nbtyfood.com (jobcher)</author><guid isPermaLink="true">https://www.jobcher.com/new/daily/github_trending_2026-12-23/</guid><description><![CDATA[<h2 id="github-热门榜单">GitHub 热门榜单</h2>
 <h4 id="排名-1nvidianoca">排名 1:/NVIDIA/NOCA</h4>
 <ul>
 <li>简介: NVIDIA Open Computer Agent（NOCA）：一种用于隔离目标机器上的桌面、浏览器和终端工作流的计算机使用代理和CLI。</li>
@@ -8339,336 +8699,6 @@
 <div class="rsshub-quote"><blockquote>                                    <p><a href="https://t.me/tnews365/35803"><b>竹新社</b>:</a></p>                                                                        <p>芬兰海岸警卫队11月22日称，俄罗斯一艘被无人机击中的货船目前正在被救援船拖出芬兰海域。芬兰军方认为，此次袭击应该是乌克兰实施的。 俄罗斯22日袭击基辅附近一座村庄的公寓楼，造成至少2人死亡、4人受伤。 靠近波兰和立陶宛的俄罗斯飞地加里宁格勒11月21日晚响起了罕见的防空警报，系俄罗斯全面入侵乌克兰以来的首次。 一艘停泊在利比亚班加西海军基地的俄罗斯船只22日凌晨遭无人机袭击。消息人士称，乌克兰国家安全局策划了此次远程打击。 （路透社，美联社，新华社）</p>                                </blockquote></div><p>乌克兰11月22日使用7艘无人艇在利比亚沿海袭击了俄罗斯“水星”号护卫舰和一艘据称运输武器的干货船，并摧毁一架俄军卡-27直升机。<br>利比亚官员称，乌军根据西方认可的秘密协议在利比亚西部行动，其中大多人是无人机专家。<br>克里姆林宫拒绝对此事置评，仅表示俄国防部将在适当情况下提供更多信息。<br>（<a href="https://apnews.com/article/ukraine-russia-zelenskyy-warship-attack-libya-c382f8eb06dca7d87e89bc6c18ba7d61" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">美联社</a>）</p> <video src="https://cdn5.telesco.pe/file/592d3f8c68.mp4?token=Lce9eq3YQnVSXN_H8OUXJMFWlUfK6eoU-rqLRzxvzmET7PfgOQ3q_4akdzRkofODbSorB2lPhhnvzSJPfmmnBWteMuyTu4zvfbwwn7ZOy1Vhics1RAbKBGJ1F8OdJ9u6m4dNvADBAe2PSrISizzVt2kqdWoxfgnTaysNQtOb-6BhHO2efc1HdacMv_wyY39Gx8AG022nzdJQzVCEEnkhxAG4PahN9pd61Yx1YBSGAZbv8nmaNAjCZZeD9QqQY-0KaJE5lVSnNiZDiHH1vs7jP7CpIwPQhfm5CwZPV7mPkHfncQH93xtlhanG8oxHV2RDD4tHGbq8gTU3WLdGUtHyuA" controls="controls" poster="https://cdn5.telesco.pe/file/BEwPByrey319ti-JRWKp90kx63n-Iuy20k3lctQAxeALq7sQgYYLLGoI7ppbXi0fo263CNAjQ2GNboPusZoPXF70DObfw9amQErcBALR9UxPbISSH9UMBYkR93OOMS9jUz3pS0yJWgiDJuUISqbrv9FKDGVskWKXexdab9lowLoFtKZ3ADrbWrigWi_D9dY_ixAnhtYK7rO-i5Cm28TqgBUcesdtUb8JMPRGp_46diM4Yl3BsyThp2AOiKf0S1EizYbSNYjgfCVs_fVep1oV07ujno6Rp5AN6x1dRVRBJYJKv0prU8uY4Zo-unoPzM4iL_4tV7XBMl7W6aIOoNJbRg" style="width:100%"></video> 
 <h4 id="-英伟达11月23日宣布黄仁勋复行视事重新担任公司总裁ceo董事-勘误-11月12日上任的哈维c琼斯将继续担任董事会主席-新闻稿说做出这一决定是">↩️ 英伟达11月23日宣布黄仁勋复行视事，重新担任公司总裁、CEO、董事。 #勘误 11月12日上任的哈维·C·琼斯将继续担任董事会主席。 新闻稿说，做出这一决定是&hellip;</h4>
 <div class="rsshub-quote"><blockquote>                                    <p><a href="https://t.me/tnews365/35777"><b>竹新社</b>:</a></p>                                                                        <p>英伟达董事会11月12日宣布，黄仁勋已辞去总裁、CEO和董事会成员职务。现任CFO的科莱特·克雷斯将担任临时CEO。任命曾任新思科技CEO的哈维·C·琼斯为首任董事会主席。 （英伟达）</p>                                </blockquote></div><p>英伟达11月23日宣布黄仁勋复行视事，重新担任公司总裁、CEO、董事。<br><a href="https://t.me/tnews365/35805?q=%23%E5%8B%98%E8%AF%AF">#勘误</a> 11月12日上任的哈维·C·琼斯将继续担任董事会主席。<br>新闻稿说，做出这一决定是基于美国政府高层向董事会传达的信息，使其相信复职没有国安风险。<br>董事会已成立一个国家安全和出口管制委员会，正招募一名首席合规官，将继续配合政府调查。<br>（<a href="https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">英伟达</a>）</p>
-<h4 id="印度尼西亚警方11月22日晚表示万丹省21日晚发生火灾的糖果厂整理出24个尸袋另有约30人失联-火仍未被完全扑灭搜救工作计划23日上午恢复由于厂房部分结">印度尼西亚警方11月22日晚表示，万丹省21日晚发生火灾的糖果厂整理出24个尸袋，另有约30人失联。 火仍未被完全扑灭，搜救工作计划23日上午恢复。由于厂房部分结&hellip;</h4>
-<p>印度尼西亚警方11月22日晚表示，万丹省21日晚发生火灾的糖果厂整理出24个尸袋，另有约30人失联。<br>火仍未被完全扑灭，搜救工作计划23日上午恢复。由于厂房部分结构仍存在坍塌风险，加之现场仍有余火，救援工作面临困难。<br>工厂方面称，事发时共有约300人在场。目前，火灾原因仍在调查中。<br>（<a href="https://www.reuters.com/world/asia-pacific/indonesia-rescuers-search-36-missing-after-factory-fire-kills-3-2026-11-22/" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">路透社</a>，<a href="https://www.news.cn/20261122/f94365f56c1342c9bc6cd24c09076052/c.html" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">新华社</a>）</p>
-<h4 id="-芬兰海岸警卫队11月22日称俄罗斯一艘被无人机击中的货船目前正在被救援船拖出芬兰海域芬兰军方认为此次袭击应该是乌克兰实施的-俄罗斯22日袭击基辅">↩️ 芬兰海岸警卫队11月22日称，俄罗斯一艘被无人机击中的货船目前正在被救援船拖出芬兰海域。芬兰军方认为，此次袭击应该是乌克兰实施的。 俄罗斯22日袭击基辅&hellip;</h4>
-<div class="rsshub-quote"><blockquote>                                    <p><a href="https://t.me/tnews365/35794"><b>竹新社</b>:</a></p>                                                                        <p>乌克兰已在4天内连续3次袭击克里米亚大桥。克里米亚大桥铁路段的列车通行暂停，当局预计交通能于19日16时左右恢复。 普京表示，克里米亚大桥是民用资产，他已禁止克里米亚大桥用于军事装备或弹药运输。普京誓言会作出回应并重建桥梁。 （美联社）</p>                                </blockquote></div><p>芬兰海岸警卫队11月22日称，俄罗斯一艘被无人机击中的货船目前正在被救援船拖出芬兰海域。芬兰军方认为，此次袭击应该是乌克兰实施的。<br>俄罗斯22日袭击基辅附近一座村庄的公寓楼，造成至少2人死亡、4人受伤。<br>靠近波兰和立陶宛的俄罗斯飞地加里宁格勒11月21日晚响起了罕见的防空警报，系俄罗斯全面入侵乌克兰以来的首次。<br>一艘停泊在利比亚班加西海军基地的俄罗斯船只22日凌晨遭无人机袭击。消息人士称，乌克兰国家安全局策划了此次远程打击。<br>（<a href="https://www.reuters.com/world/europe/russian-cargo-ship-still-fire-off-finland-after-attack-2026-11-22/" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">路透社</a>，<a href="https://apnews.com/article/russia-ukraine-war-kaliningrad-baltic-fleet-drones-14fecc1c55d601bb9f5b5fc8c9fb0b94" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">美联社</a>，<a href="https://www.news.cn/20261122/ec6bde81eb37446a98d88f57e1a3df84/c.html" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">新华社</a>）</p>
-<h4 id="韩国教育部长官崔教振11月22日辞职-为应对ai技术作弊2027学年度大学修学能力考试高考临近仅几天内多次紧急调整防作弊对策引发混乱崔教振还作出意为">韩国教育部长官崔教振11月22日辞职。 为应对AI技术作弊，2027学年度大学修学能力考试（高考）临近仅几天内多次紧急调整防作弊对策，引发混乱。崔教振还作出意为&hellip;</h4>
-<p>韩国教育部长官崔教振11月22日辞职。<br>为应对AI技术作弊，2027学年度大学修学能力考试（高考）临近仅几天内多次紧急调整防作弊对策，引发混乱。崔教振还作出意为“没有信心查出作弊行为”的言论，招致更大非议。<br>崔教振称，本次高考筹备过程给考生及国民带来不便，对此深感责任重大，因此决定辞职。总统李在明当天就受理了辞呈。<br>（<a href="https://cn.yna.co.kr/view/ACK20261122000400881" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">韩联社</a>）</p>
-<h4 id="-63届金马奖11月22日在台北流行音乐中心颁奖-香港电影善男信女获最佳剧情长片最佳原著剧本第四幕袁澧林获最佳女主角我们不是什么江烨生">↩️ 63届金马奖11月22日在台北流行音乐中心颁奖。 香港电影《善男信女》获最佳剧情长片、最佳原著剧本。《第四幕》袁澧林获最佳女主角。《我们不是什么》江烨生&hellip;</h4>
-<div class="rsshub-quote"><blockquote>                                    <p><a href="https://t.me/tnews365/34525"><b>竹新社</b>:</a></p>                                                                        <p>62届金马奖11月22日在台北流行音乐中心颁奖。 台湾电影《大濛》获最佳剧情长片、最佳原著剧本、最佳造型设计、最佳美术设计。《我家的事》获最佳改编剧本，曾敬驊获最佳男配角。 马来西亚电影《地母》获最佳摄影、最佳原创电影歌曲。范冰冰获最佳女主角，她通过电话发表感言。 中国大陆，胡鹿《叠罗汉》获最佳剧情短片。其没有出席颁奖礼，也没有提交书面感言。 香港，李骏硕《众生相》获最佳导演。《世外》获最佳动画片。雪美莲《隐迹之书：重写自我》获最佳纪录片、最佳剪辑。 其他奖项：最佳男主角《幸福之路》张震。最佳女配角《人生…</p>                                </blockquote></div><p>63届金马奖11月22日在台北流行音乐中心颁奖。<br>香港电影《善男信女》获最佳剧情长片、最佳原著剧本。《第四幕》袁澧林获最佳女主角。《我们不是什么》江烨生获最佳男配角。《三只小猪》获最佳剧情短片。《离开即景》获最佳纪录长片。<br>台湾《双囍》许承杰获最佳导演，刘冠廷获最佳男主角，陈俊宏获最佳剪辑。舒淇《女孩》获最佳新导演。《阳光女子合唱团》翁倩玉获最佳女配角。蔡明亮《夜行》获最佳纪录短片。<br>新加坡《沧海琴声》获最佳动画片、最佳改编剧本。马来西亚《黑潮》获最佳摄影、最佳电影歌曲，《沙央》Nandagopall MOHAN获最佳新演员。<br>中国大陆出身的<a href="https://puzhenzhang.com/about.html" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">张朴真</a>《深水区》获最佳动画短片，这是她的硕士毕业作，以BJD人偶制作定格动画。<br>（<a href="https://www.cna.com.tw/news/amov/202611225003.aspx" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">中央社</a>）</p>
-<h2 id="福利分享">福利分享</h2>
-]]></content:encoded></item><item><title>2026-11-23 打工人日报</title><link>https://www.jobcher.com/new/daily/github_trending_2026-11-23/</link><pubDate>Mon, 23 Nov 2026 00:00:00 +0800</pubDate><author>nb@nbtyfood.com (jobcher)</author><guid isPermaLink="true">https://www.jobcher.com/new/daily/github_trending_2026-11-23/</guid><description><![CDATA[<h2 id="github-热门榜单">GitHub 热门榜单</h2>
-<h4 id="排名-1elementalsoulsclaude-bughunter">排名 1:/elementalsouls/Claude-BugHunter</h4>
-<ul>
-<li>简介: 用于bug搜寻和外部红队工作的Claude Code技能包——82项技能、15条斜线命令、681项披露的报告模式，涵盖24个核心漏洞类别，以及企业身份+基础设施攻击矩阵。</li>
-<li>URL: <a href="https://github.com/elementalsouls/Claude-BugHunter">https://github.com/elementalsouls/Claude-BugHunter</a></li>
-<li>作者: elementalsouls</li>
-</ul>
-<h4 id="排名-2obrasuperpowers">排名 2:/obra/superpowers</h4>
-<ul>
-<li>简介: 一个有效的代理技能框架和软件开发方法。</li>
-<li>URL: <a href="https://github.com/obra/superpowers">https://github.com/obra/superpowers</a></li>
-<li>作者: obra</li>
-</ul>
-<h4 id="排名-3hkudscli-anything">排名 3:/HKUDS/CLI-Anything</h4>
-<ul>
-<li>简介: “CLI Anything：使所有软件代理都成为本机”&ndash;CLI Hub：https://clianything.cc/</li>
-<li>URL: <a href="https://github.com/HKUDS/CLI-Anything">https://github.com/HKUDS/CLI-Anything</a></li>
-<li>作者: HKUDS</li>
-</ul>
-<h4 id="排名-4jingyaogongminimind">排名 4:/jingyaogong/minimind</h4>
-<ul>
-<li>简介: 🧠 两小时从 0 训出你的 64M 大模型。在2小时内从头开始训练自己的64M法学硕士。</li>
-<li>URL: <a href="https://github.com/jingyaogong/minimind">https://github.com/jingyaogong/minimind</a></li>
-<li>作者: jingyaogong</li>
-</ul>
-<h4 id="排名-5cursorplugins">排名 5:/cursor/plugins</h4>
-<ul>
-<li>简介: 游标插件规范和官方插件</li>
-<li>URL: <a href="https://github.com/cursor/plugins">https://github.com/cursor/plugins</a></li>
-<li>作者: cursor</li>
-</ul>
-<h4 id="排名-6firecrawlfirecrawl">排名 6:/firecrawl/firecrawl</h4>
-<ul>
-<li>简介: 知识基础设施，使您的代理更智能。通过一个API搜索、抓取和访问550+个数据提供商。</li>
-<li>URL: <a href="https://github.com/firecrawl/firecrawl">https://github.com/firecrawl/firecrawl</a></li>
-<li>作者: firecrawl</li>
-</ul>
-<h4 id="排名-7nginxnginx">排名 7:/nginx/nginx</h4>
-<ul>
-<li>简介: NGINX官方开源仓库。</li>
-<li>URL: <a href="https://github.com/nginx/nginx">https://github.com/nginx/nginx</a></li>
-<li>作者: nginx</li>
-</ul>
-<h4 id="排名-8openvinotoolkitopenvino">排名 8:/openvinotoolkit/openvino</h4>
-<ul>
-<li>简介: OpenVINO™是一个用于优化和部署AI推理的开源工具包</li>
-<li>URL: <a href="https://github.com/openvinotoolkit/openvino">https://github.com/openvinotoolkit/openvino</a></li>
-<li>作者: openvinotoolkit</li>
-</ul>
-<h4 id="排名-9cathrynlaverydiagram-design">排名 9:/cathrynlavery/diagram-design</h4>
-<ul>
-<li>简介: Claude Code、Codex、GitHub Copilot、Cursor、Factory Droid、Qoder和Pi的编辑图设计。45种图表类型。独立的HTML+SVG。没有阴影。没有美人鱼的粪便。</li>
-<li>URL: <a href="https://github.com/cathrynlavery/diagram-design">https://github.com/cathrynlavery/diagram-design</a></li>
-<li>作者: cathrynlavery</li>
-</ul>
-<h4 id="排名-10mvanhornlast30days-skill">排名 10:/mvanhorn/last30days-skill</h4>
-<ul>
-<li>简介: 人工智能代理技能，研究Reddit、X、YouTube、HN、Polymarket和网络上的任何主题，然后综合一个有根据的总结</li>
-<li>URL: <a href="https://github.com/mvanhorn/last30days-skill">https://github.com/mvanhorn/last30days-skill</a></li>
-<li>作者: mvanhorn</li>
-</ul>
-<h4 id="排名-11google-labs-codestitch-skills">排名 11:/google-labs-code/stitch-skills</h4>
-<ul>
-<li>简介: 一个旨在与Stitch MCP服务器配合使用的代理技能库。每种技能都遵循Agent Skills开放标准，与Antigravity、Gemini CLI、Claude Code、Cursor等编码代理兼容。</li>
-<li>URL: <a href="https://github.com/google-labs-code/stitch-skills">https://github.com/google-labs-code/stitch-skills</a></li>
-<li>作者: google-labs-code</li>
-</ul>
-<h4 id="排名-12mjmirzaapp-store-compliance">排名 12:/mjmirza/app-store-compliance</h4>
-<ul>
-<li>简介: 避免常见的App Store和Google Play拒绝。开放式剧本和预提交保护，有124个记录在案的拒绝模式和修复程序、隐私清单和数据安全检查、112个跟踪截止日期（欧盟人工智能法案、DSA、COPPA、年龄法），以及人工智能编码代理的技能。</li>
-<li>URL: <a href="https://github.com/mjmirza/app-store-compliance">https://github.com/mjmirza/app-store-compliance</a></li>
-<li>作者: mjmirza</li>
-</ul>
-<h4 id="排名-13tracer-cloudopensre">排名 13:/Tracer-Cloud/opensre</h4>
-<ul>
-<li>简介: CI/CD可靠性的开源代理。</li>
-<li>URL: <a href="https://github.com/Tracer-Cloud/opensre">https://github.com/Tracer-Cloud/opensre</a></li>
-<li>作者: Tracer-Cloud</li>
-</ul>
-<h4 id="排名-14toeverythingaffine">排名 14:/toeverything/AFFiNE</h4>
-<ul>
-<li>简介: 可能不止Notion和Miro。AFFiNE（发音为[ə&rsquo;fain]）是一个下一代知识库，将规划、分类和创建结合在一起。隐私第一、开源、可定制且随时可用。</li>
-<li>URL: <a href="https://github.com/toeverything/AFFiNE">https://github.com/toeverything/AFFiNE</a></li>
-<li>作者: toeverything</li>
-</ul>
-<h4 id="排名-15xiaoyouchrghost-downloader-3">排名 15:/XiaoYouChR/Ghost-Downloader-3</h4>
-<ul>
-<li>简介: 你唯一需要的下载器。 下载器的集大成者。</li>
-<li>URL: <a href="https://github.com/XiaoYouChR/Ghost-Downloader-3">https://github.com/XiaoYouChR/Ghost-Downloader-3</a></li>
-<li>作者: XiaoYouChR</li>
-</ul>
-<h4 id="排名-16zhouxiaokaautoclip">排名 16:/zhouxiaoka/autoclip</h4>
-<ul>
-<li>简介: 自动剪辑｜一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels与 YouTube短片开源AI视频剪辑和内容再利用。</li>
-<li>URL: <a href="https://github.com/zhouxiaoka/autoclip">https://github.com/zhouxiaoka/autoclip</a></li>
-<li>作者: zhouxiaoka</li>
-</ul>
-<h2 id="v2ex-热门帖子">v2ex 热门帖子</h2>
-<ul>
-<li>1.<a href="https://www.v2ex.com/t/1259006#reply59">如何体面得拒绝蹭车行为</a></li>
-<li>2.<a href="https://www.v2ex.com/t/1259034#reply57">程序员转行拼豆店有搞头没？</a></li>
-<li>3.<a href="https://www.v2ex.com/t/1259003#reply55">充值了geminipro，登录Antigravity提示地区不可用。。</a></li>
-<li>4.<a href="https://www.v2ex.com/t/1258991#reply45">熊市中就开个银河免5定投纳指或者红利低波ETF吧，股票也有免5的，等3400点开一个来抄底。</a></li>
-<li>5.<a href="https://www.v2ex.com/t/1258995#reply41">我的Claude从未被封过，感觉还是和使用习惯有关系</a></li>
-<li>6.<a href="https://www.v2ex.com/t/1259038#reply40">恋爱六年，最近意外对别人动了真心，坦白后，现在无比痛苦</a></li>
-<li>7.<a href="https://www.v2ex.com/t/1258992#reply35">最近把华硕ax86u出了，换成了中兴墙面路由器，消费显著降低，体验升级。</a></li>
-<li>8.<a href="https://www.v2ex.com/t/1259022#reply27">三年后，还有多少程序员能靠写代码活着</a></li>
-<li>9.<a href="https://www.v2ex.com/t/1258998#reply20">买折叠车后续：全款拿下燕鸥A7，美图和体验分享</a></li>
-<li>10.<a href="https://www.v2ex.com/t/1259026#reply17">通勤单程7到8公里，山地自行车推荐</a></li>
-<li>11.<a href="https://www.v2ex.com/t/1258987#reply15">问问大家：专门做个AI精读小工具，有必要吗？</a></li>
-<li>12.<a href="https://www.v2ex.com/t/1259008#reply13">&ldquo;ai啷个牛逼，三年内阔以搞出充电五分钟，通话两百天的电池不&rdquo;</a></li>
-<li>13.<a href="https://www.v2ex.com/t/1258993#reply13">做了一个没有任务、没有终点的小游戏🌼</a></li>
-<li>14.<a href="https://www.v2ex.com/t/1258996#reply12">最近亏麻了呀，来点v友到群里面抱头痛哭</a></li>
-<li>15.<a href="https://www.v2ex.com/t/1259011#reply11">你们Agy的Neon的速度怎么样</a></li>
-<li>16.<a href="https://www.v2ex.com/t/1258989#reply11">AI时代，人们还会为软件服务按月付费吗？</a></li>
-<li>17.<a href="https://www.v2ex.com/t/1258997#reply10">自建DNS安全吗？</a></li>
-<li>18.<a href="https://www.v2ex.com/t/1259004#reply10">[求助帖]三年前nodejs全栈开发转行，现想转回AIagent开发还有戏吗？工作好找吗？</a></li>
-<li>19.<a href="https://www.v2ex.com/t/1259016#reply9">发现了一个撸猫网站</a></li>
-<li>20.<a href="https://www.v2ex.com/t/1259035#reply9">有点纠结了，有没有和我一样的GoogleAIUltra20X的土区订阅。</a></li>
-<li>21.<a href="https://www.v2ex.com/t/1259001#reply9">上班总忍不住打开交易软件看持仓盈亏</a></li>
-<li>22.<a href="https://www.v2ex.com/t/1259033#reply8">看到很多人订阅Gemini很心动，问下一年pro量大管饱吗？</a></li>
-<li>23.<a href="https://www.v2ex.com/t/1259041#reply8">朋友送了个拓竹P1S，打了一下午，感觉没啥玩的了</a></li>
-<li>24.<a href="https://www.v2ex.com/t/1259053#reply8">牙龈发炎又发烧，拔智齿是住院三颗一起拔好还是分两次</a></li>
-<li>25.<a href="https://www.v2ex.com/t/1259024#reply7">现在免费的软著申请要这么久了吗</a></li>
-<li>26.<a href="https://www.v2ex.com/t/1259028#reply7">浏览器中跑塞班，基于v86的诺基亚5800+塞班S60v5模拟器</a></li>
-<li>27.<a href="https://www.v2ex.com/t/1259002#reply7">到底应不应该使用AI进行Debug反馈</a></li>
-<li>28.<a href="https://www.v2ex.com/t/1259014#reply4">还记得以前的冒泡和Java游戏吗？</a></li>
-<li>29.<a href="https://www.v2ex.com/t/1259017#reply4">日常任务天数好像是累计不是连续</a></li>
-<li>30.<a href="https://www.v2ex.com/t/1259030#reply4">请教个日常使用外网的思路可行性</a></li>
-<li>31.<a href="https://www.v2ex.com/t/1259021#reply3">倒反天罡！角色反转！Worker755：AI当经理，你当子代理</a></li>
-<li>32.<a href="https://www.v2ex.com/t/1259025#reply3">GeminiPRO和ChatGPTPRO对比</a></li>
-<li>33.<a href="https://www.v2ex.com/t/1259051#reply3">关于固态硬盘寿命，何时更换比较好</a></li>
-<li>34.<a href="https://www.v2ex.com/t/1258999#reply3">超低倍率Ai中转聚合站全天绿色,gpt稳定不降智0.06.注册留言用户名赠送2刀体验额度</a></li>
-<li>35.<a href="https://www.v2ex.com/t/1259009#reply2">清洗了2亿条播客与讲座字幕，去掉赞助广告后做了个浏览器端6分钟引用剪辑器</a></li>
-<li>36.<a href="https://www.v2ex.com/t/1259054#reply2">以后的顶尖科研会不会越来越依靠算力，AI会不会发现新的科学规律？</a></li>
-<li>37.<a href="https://www.v2ex.com/t/1259061#reply2">Codex额度缩水了吗？</a></li>
-<li>38.<a href="https://www.v2ex.com/t/1258988#reply2">做了一个赛博求签H5适合周一摸鱼</a></li>
-<li>39.<a href="https://www.v2ex.com/t/1258994#reply2">AIDOU就是你的AI-Duo：一个能打电话、懂你的AI分身</a></li>
-</ul>
-<h3 id="热点新闻">热点新闻</h3>
-<h4 id="-英伟达丑闻核心人物被曝曾与中国安全部门人员保持联系">↩️ 英伟达丑闻核心人物被曝曾与中国安全部门人员保持联系</h4>
-<div class="rsshub-quote"><blockquote>                                    <p><a href="https://t.me/DNSPODT/15256"><b>LoopDNS资讯播报</b>:</a></p>                                                                        <p>FT 报道称，Megaspeed 的英伟达芯片在流入中国的过程中，曾借助太子集团在东南亚的商业网络进行关键的跨境转运。太子集团高管胡小伟至少参与了其中部分环节。  金融时报</p>                                </blockquote></div><p><b>英伟达丑闻核心人物被曝曾与中国安全部门人员保持联系</b><br><br>据路透社援引《纽约时报》报道，英伟达近期丑闻的核心人物、新加坡Megaspeed International公司前负责人艾丽斯·黄（Alice Huang），在2025年春至2026年秋与英伟达前首席执行官黄仁勋存在婚外情期间，曾与中国国家安全部官员保持联系逾一年。该丑闻于今年10月底曝光，导致黄仁勋在两周后辞职，并引发英伟达股价大幅下跌。<br><br>Megaspeed曾是英伟达的重要客户，自2024年起因涉嫌向中国走私英伟达先进人工智能芯片而受到美国当局调查。针对相关间谍指控，美国司法部长托德·布兰奇和国家情报总监杰伊·克莱顿近期均表示，政府目前尚未就艾丽斯·黄是否为间谍得出最终结论，针对其个人及公司的多项调查仍在进行中。此外，该事件也促使美国两党议员重新审视对华半导体出口管制政策及执行力度。截至目前，黄仁勋方面拒绝置评，英伟达、中国驻美大使馆及艾丽斯·黄均未回应置评请求。<br><br>来源：<a href="https://www.reuters.com/technology/alice-huang-touch-with-chinese-spy-agency-during-affair-with-nvidia-ceo-nyt-says-2026-11-23/" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">路透社</a></p>
-<h4 id="微软将在windows-server-2028中默认移除32位应用支持">微软将在Windows Server 2028中默认移除32位应用支持</h4>
-<p><b>微软将在Windows Server 2028中默认移除32位应用支持</b><br><br>微软在Ignite 2026大会上宣布，计划在2027年秋季发布的Windows Server 2028中，不再默认内置用于运行32位应用的WoW64兼容层。不过，对于仍有运行旧版业务软件需求的企业用户，微软保留了通过“按需功能（Feature on Demand）”手动重新安装该组件的途径。此外，新系统还将同步移除SMB1和VBScript等旧组件，并考虑取消对传统BIOS的支持。<br><br>微软团队表示，此举旨在应对当前日益严峻的网络安全挑战。随着人工智能工具大幅加速系统漏洞的发现，维护底层架构陈旧的遗留组件已难以保障安全，因此微软决定将系统的默认策略从“优先保证兼容性”转向“默认安全”，以减少32位恶意软件的攻击面。目前，面向个人消费者的Windows 11系统暂不受此调整影响，仍将继续默认提供对32位应用的完整兼容支持。<br><br>来源：<a href="https://www.windowscentral.com/microsoft/windows-11/microsoft-is-removing-32-bit-app-support-from-the-next-version-of-windows-server-wow64-subsystem-to-become-optional-component-to-reduce-malware-attack-surface" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">Windows Central</a></p>
-<h4 id="三大交易所下调融资保证金比例至80-配套降费措施同步推出">三大交易所下调融资保证金比例至80% 配套降费措施同步推出</h4>
-<p><b>三大交易所下调融资保证金比例至80% 配套降费措施同步推出</b><br><br>经中国证监会批准，上海、深圳和北京证券交易所11月22日宣布，自11月30日起将股票融资保证金比例下限由100%下调至80%，融资杠杆上限相应由1倍提升至1.25倍。监管人士测算，此举预计合计释放近4000亿元资金。这是今年继1月上调该比例后的又一次逆周期调节，旨在活跃融资交易、提升市场流动性，同时要求券商加强风险管理并严防过度投机。<br><br>此外，沪深交易所同日发布新一轮降费安排，涉及免收交易单元使用费、减免数据中心服务费及延长部分减免期限等，预计两市新增降费分别达13.68亿元和13.9亿元。<br><br>来源：<a href="https://news.ifeng.com/c/8yGiykBv7Bv" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">每经网</a></p>
-<h4 id="-再分配后我们的基尼系数依然太高原因是什么">🎬 再分配后，我们的基尼系数依然太高，原因是什么？</h4>
-<p><b>再分配后，我们的基尼系数依然太高，原因是什么？</b><br><br><b>▎</b><a href="https://www.bilibili.com/video/BV1ceyLz3Ek1/" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);"><b>Source</b></a></p> <blockquote><b>Video is too big</b></blockquote> 
-<h4 id="-ft-报道称megaspeed-的英伟达芯片在流入中国的过程中曾借助太子集团在东南亚的商业网络进行关键的跨境转运太子集团高管胡小伟至少参与了其中部分环节">↩️ FT 报道称，Megaspeed 的英伟达芯片在流入中国的过程中，曾借助太子集团在东南亚的商业网络进行关键的跨境转运。太子集团高管胡小伟至少参与了其中部分环节&hellip;</h4>
-<div class="rsshub-quote"><blockquote>                                    <p><a href="https://t.me/DNSPODT/15194"><b>LoopDNS资讯播报</b>:</a></p>                                                                        <p>隐匿的英伟达“白手套”：从世纪利通（利通电子）到Megaspeed  ▎Source</p>                                </blockquote></div><p>FT 报道称，Megaspeed 的英伟达芯片在流入中国的过程中，曾借助太子集团在东南亚的商业网络进行关键的跨境转运。太子集团高管胡小伟至少参与了其中部分环节。<br><br><a href="https://www.ft.com/content/f3ad8a81-3890-4a8a-8853-ff0a94b08ba9" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">金融时报</a></p>
-<h4 id="险资专家交流减仓接近尾声">险资专家交流：减仓接近尾声</h4>
-<p></p><blockquote expandable="">险资专家交流：减仓接近尾声<br><br>Q：为什么险资会集中清仓科技成长股，是不看好板块基本面吗？<br>A：并不是机构对科技板块基本面观点发生转向，核心是险资内部一套刚性止损纪律在发挥作用，这是一个偏机械的风控机制。保险公司做权益投资大多设置回撤红线，常规的控制区间在20%到30%之间，一旦回撤超过30%，基本就要执行强制清仓，没有太多商量余地；如果投资经理坚持认为持仓值得保留，必须提交专项报告，最后由管理层审批拍板。今年4、5月不少险企选择加仓科技成长股，紧接着7、8月市场出现剧烈调整，很多持仓直接打穿止损线，触发一连串被动卖出，这类资金在下跌过程里没法接盘，反而持续砍仓，也是科技板块调整阶段很容易被忽略的资金面因素。<br>Q：险资如果想重新布局科技股，是不是很快就能进场形成增量资金？<br>A：短期很难指望险资重新成为科技成长板块的增量资金来源，风控流程和投资约束摆在前面。就算后续市场企稳，想要再度买入这类资产，首先要出现足够明确的企稳信号，同时还要重新走完内部完整的投资审批流程，不是市场稍微反弹就能直接买回。险资这套止损机制是硬性要求，经历过这一轮击穿止损线强制卖出之后，机构对于科技成长风格的风险偏好明显压低，在没有充分论证、走完内部决策流程之前，不会轻易恢复配置，所以不能简单预设科技反弹的时候险资会回来托底。<br>Q：险资减仓的时候，会不会优先赎回委外公募，保留自营仓位？<br>A：市场流传过一种说法，险资集中减仓阶段，会优先赎回公募委外产品，保住自营持仓，这个说法并不成立。自营盘和委外资金之间不存在赎回优先级，两边标准完全一视同仁，判断要不要卖出或者赎回，核心看标的本身业绩表现，以及距离内部止损线的远近，谁先触及风控条件、业绩不及预期，就优先处理谁，不会因为是自营就天然保留，也不会因为是外部委外就提前一刀切赎回，风控规则对两类资金统一适用。</blockquote><p></p>
-<h4 id="彭博顺丰速运因涉嫌违规被暂停参与全军物资工程和服务的采购">彭博：顺丰速运因涉嫌违规被暂停参与全军物资、工程和服务的采购。</h4>
-<p>彭博：顺丰速运因涉嫌违规被暂停参与全军物资、工程和服务的采购。</p>
-<h2 id="热点新闻-1">热点新闻</h2>
-<h3 id="热点新闻-2">热点新闻</h3>
-<h4 id="印度尼西亚警方11月22日晚表示万丹省21日晚发生火灾的糖果厂整理出24个尸袋另有约30人失联-火仍未被完全扑灭搜救工作计划23日上午恢复由于厂房部分结">印度尼西亚警方11月22日晚表示，万丹省21日晚发生火灾的糖果厂整理出24个尸袋，另有约30人失联。 火仍未被完全扑灭，搜救工作计划23日上午恢复。由于厂房部分结&hellip;</h4>
-<p>印度尼西亚警方11月22日晚表示，万丹省21日晚发生火灾的糖果厂整理出24个尸袋，另有约30人失联。<br>火仍未被完全扑灭，搜救工作计划23日上午恢复。由于厂房部分结构仍存在坍塌风险，加之现场仍有余火，救援工作面临困难。<br>工厂方面称，事发时共有约300人在场。目前，火灾原因仍在调查中。<br>（<a href="https://www.reuters.com/world/asia-pacific/indonesia-rescuers-search-36-missing-after-factory-fire-kills-3-2026-11-22/" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">路透社</a>，<a href="https://www.news.cn/20261122/f94365f56c1342c9bc6cd24c09076052/c.html" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">新华社</a>）</p>
-<h4 id="-芬兰海岸警卫队11月22日称俄罗斯一艘被无人机击中的货船目前正在被救援船拖出芬兰海域芬兰军方认为此次袭击应该是乌克兰实施的-俄罗斯22日袭击基辅">↩️ 芬兰海岸警卫队11月22日称，俄罗斯一艘被无人机击中的货船目前正在被救援船拖出芬兰海域。芬兰军方认为，此次袭击应该是乌克兰实施的。 俄罗斯22日袭击基辅&hellip;</h4>
-<div class="rsshub-quote"><blockquote>                                    <p><a href="https://t.me/tnews365/35794"><b>竹新社</b>:</a></p>                                                                        <p>乌克兰已在4天内连续3次袭击克里米亚大桥。克里米亚大桥铁路段的列车通行暂停，当局预计交通能于19日16时左右恢复。 普京表示，克里米亚大桥是民用资产，他已禁止克里米亚大桥用于军事装备或弹药运输。普京誓言会作出回应并重建桥梁。 （美联社）</p>                                </blockquote></div><p>芬兰海岸警卫队11月22日称，俄罗斯一艘被无人机击中的货船目前正在被救援船拖出芬兰海域。芬兰军方认为，此次袭击应该是乌克兰实施的。<br>俄罗斯22日袭击基辅附近一座村庄的公寓楼，造成至少2人死亡、4人受伤。<br>靠近波兰和立陶宛的俄罗斯飞地加里宁格勒11月21日晚响起了罕见的防空警报，系俄罗斯全面入侵乌克兰以来的首次。<br>一艘停泊在利比亚班加西海军基地的俄罗斯船只22日凌晨遭无人机袭击。消息人士称，乌克兰国家安全局策划了此次远程打击。<br>（<a href="https://www.reuters.com/world/europe/russian-cargo-ship-still-fire-off-finland-after-attack-2026-11-22/" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">路透社</a>，<a href="https://apnews.com/article/russia-ukraine-war-kaliningrad-baltic-fleet-drones-14fecc1c55d601bb9f5b5fc8c9fb0b94" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">美联社</a>，<a href="https://www.news.cn/20261122/ec6bde81eb37446a98d88f57e1a3df84/c.html" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">新华社</a>）</p>
-<h4 id="韩国教育部长官崔教振11月22日辞职-为应对ai技术作弊2027学年度大学修学能力考试高考临近仅几天内多次紧急调整防作弊对策引发混乱崔教振还作出意为">韩国教育部长官崔教振11月22日辞职。 为应对AI技术作弊，2027学年度大学修学能力考试（高考）临近仅几天内多次紧急调整防作弊对策，引发混乱。崔教振还作出意为&hellip;</h4>
-<p>韩国教育部长官崔教振11月22日辞职。<br>为应对AI技术作弊，2027学年度大学修学能力考试（高考）临近仅几天内多次紧急调整防作弊对策，引发混乱。崔教振还作出意为“没有信心查出作弊行为”的言论，招致更大非议。<br>崔教振称，本次高考筹备过程给考生及国民带来不便，对此深感责任重大，因此决定辞职。总统李在明当天就受理了辞呈。<br>（<a href="https://cn.yna.co.kr/view/ACK20261122000400881" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">韩联社</a>）</p>
-<h4 id="-63届金马奖11月22日在台北流行音乐中心颁奖-香港电影善男信女获最佳剧情长片最佳原著剧本第四幕袁澧林获最佳女主角我们不是什么江烨生">↩️ 63届金马奖11月22日在台北流行音乐中心颁奖。 香港电影《善男信女》获最佳剧情长片、最佳原著剧本。《第四幕》袁澧林获最佳女主角。《我们不是什么》江烨生&hellip;</h4>
-<div class="rsshub-quote"><blockquote>                                    <p><a href="https://t.me/tnews365/34525"><b>竹新社</b>:</a></p>                                                                        <p>62届金马奖11月22日在台北流行音乐中心颁奖。 台湾电影《大濛》获最佳剧情长片、最佳原著剧本、最佳造型设计、最佳美术设计。《我家的事》获最佳改编剧本，曾敬驊获最佳男配角。 马来西亚电影《地母》获最佳摄影、最佳原创电影歌曲。范冰冰获最佳女主角，她通过电话发表感言。 中国大陆，胡鹿《叠罗汉》获最佳剧情短片。其没有出席颁奖礼，也没有提交书面感言。 香港，李骏硕《众生相》获最佳导演。《世外》获最佳动画片。雪美莲《隐迹之书：重写自我》获最佳纪录片、最佳剪辑。 其他奖项：最佳男主角《幸福之路》张震。最佳女配角《人生…</p>                                </blockquote></div><p>63届金马奖11月22日在台北流行音乐中心颁奖。<br>香港电影《善男信女》获最佳剧情长片、最佳原著剧本。《第四幕》袁澧林获最佳女主角。《我们不是什么》江烨生获最佳男配角。《三只小猪》获最佳剧情短片。《离开即景》获最佳纪录长片。<br>台湾《双囍》许承杰获最佳导演，刘冠廷获最佳男主角，陈俊宏获最佳剪辑。舒淇《女孩》获最佳新导演。《阳光女子合唱团》翁倩玉获最佳女配角。蔡明亮《夜行》获最佳纪录短片。<br>新加坡《沧海琴声》获最佳动画片、最佳改编剧本。马来西亚《黑潮》获最佳摄影、最佳电影歌曲，《沙央》Nandagopall MOHAN获最佳新演员。<br>中国大陆出身的<a href="https://puzhenzhang.com/about.html" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">张朴真</a>《深水区》获最佳动画短片，这是她的硕士毕业作，以BJD人偶制作定格动画。<br>（<a href="https://www.cna.com.tw/news/amov/202611225003.aspx" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">中央社</a>）</p>
-<h2 id="福利分享">福利分享</h2>
-]]></description><content:encoded><![CDATA[<h2 id="github-热门榜单">GitHub 热门榜单</h2>
-<h4 id="排名-1elementalsoulsclaude-bughunter">排名 1:/elementalsouls/Claude-BugHunter</h4>
-<ul>
-<li>简介: 用于bug搜寻和外部红队工作的Claude Code技能包——82项技能、15条斜线命令、681项披露的报告模式，涵盖24个核心漏洞类别，以及企业身份+基础设施攻击矩阵。</li>
-<li>URL: <a href="https://github.com/elementalsouls/Claude-BugHunter">https://github.com/elementalsouls/Claude-BugHunter</a></li>
-<li>作者: elementalsouls</li>
-</ul>
-<h4 id="排名-2obrasuperpowers">排名 2:/obra/superpowers</h4>
-<ul>
-<li>简介: 一个有效的代理技能框架和软件开发方法。</li>
-<li>URL: <a href="https://github.com/obra/superpowers">https://github.com/obra/superpowers</a></li>
-<li>作者: obra</li>
-</ul>
-<h4 id="排名-3hkudscli-anything">排名 3:/HKUDS/CLI-Anything</h4>
-<ul>
-<li>简介: “CLI Anything：使所有软件代理都成为本机”&ndash;CLI Hub：https://clianything.cc/</li>
-<li>URL: <a href="https://github.com/HKUDS/CLI-Anything">https://github.com/HKUDS/CLI-Anything</a></li>
-<li>作者: HKUDS</li>
-</ul>
-<h4 id="排名-4jingyaogongminimind">排名 4:/jingyaogong/minimind</h4>
-<ul>
-<li>简介: 🧠 两小时从 0 训出你的 64M 大模型。在2小时内从头开始训练自己的64M法学硕士。</li>
-<li>URL: <a href="https://github.com/jingyaogong/minimind">https://github.com/jingyaogong/minimind</a></li>
-<li>作者: jingyaogong</li>
-</ul>
-<h4 id="排名-5cursorplugins">排名 5:/cursor/plugins</h4>
-<ul>
-<li>简介: 游标插件规范和官方插件</li>
-<li>URL: <a href="https://github.com/cursor/plugins">https://github.com/cursor/plugins</a></li>
-<li>作者: cursor</li>
-</ul>
-<h4 id="排名-6firecrawlfirecrawl">排名 6:/firecrawl/firecrawl</h4>
-<ul>
-<li>简介: 知识基础设施，使您的代理更智能。通过一个API搜索、抓取和访问550+个数据提供商。</li>
-<li>URL: <a href="https://github.com/firecrawl/firecrawl">https://github.com/firecrawl/firecrawl</a></li>
-<li>作者: firecrawl</li>
-</ul>
-<h4 id="排名-7nginxnginx">排名 7:/nginx/nginx</h4>
-<ul>
-<li>简介: NGINX官方开源仓库。</li>
-<li>URL: <a href="https://github.com/nginx/nginx">https://github.com/nginx/nginx</a></li>
-<li>作者: nginx</li>
-</ul>
-<h4 id="排名-8openvinotoolkitopenvino">排名 8:/openvinotoolkit/openvino</h4>
-<ul>
-<li>简介: OpenVINO™是一个用于优化和部署AI推理的开源工具包</li>
-<li>URL: <a href="https://github.com/openvinotoolkit/openvino">https://github.com/openvinotoolkit/openvino</a></li>
-<li>作者: openvinotoolkit</li>
-</ul>
-<h4 id="排名-9cathrynlaverydiagram-design">排名 9:/cathrynlavery/diagram-design</h4>
-<ul>
-<li>简介: Claude Code、Codex、GitHub Copilot、Cursor、Factory Droid、Qoder和Pi的编辑图设计。45种图表类型。独立的HTML+SVG。没有阴影。没有美人鱼的粪便。</li>
-<li>URL: <a href="https://github.com/cathrynlavery/diagram-design">https://github.com/cathrynlavery/diagram-design</a></li>
-<li>作者: cathrynlavery</li>
-</ul>
-<h4 id="排名-10mvanhornlast30days-skill">排名 10:/mvanhorn/last30days-skill</h4>
-<ul>
-<li>简介: 人工智能代理技能，研究Reddit、X、YouTube、HN、Polymarket和网络上的任何主题，然后综合一个有根据的总结</li>
-<li>URL: <a href="https://github.com/mvanhorn/last30days-skill">https://github.com/mvanhorn/last30days-skill</a></li>
-<li>作者: mvanhorn</li>
-</ul>
-<h4 id="排名-11google-labs-codestitch-skills">排名 11:/google-labs-code/stitch-skills</h4>
-<ul>
-<li>简介: 一个旨在与Stitch MCP服务器配合使用的代理技能库。每种技能都遵循Agent Skills开放标准，与Antigravity、Gemini CLI、Claude Code、Cursor等编码代理兼容。</li>
-<li>URL: <a href="https://github.com/google-labs-code/stitch-skills">https://github.com/google-labs-code/stitch-skills</a></li>
-<li>作者: google-labs-code</li>
-</ul>
-<h4 id="排名-12mjmirzaapp-store-compliance">排名 12:/mjmirza/app-store-compliance</h4>
-<ul>
-<li>简介: 避免常见的App Store和Google Play拒绝。开放式剧本和预提交保护，有124个记录在案的拒绝模式和修复程序、隐私清单和数据安全检查、112个跟踪截止日期（欧盟人工智能法案、DSA、COPPA、年龄法），以及人工智能编码代理的技能。</li>
-<li>URL: <a href="https://github.com/mjmirza/app-store-compliance">https://github.com/mjmirza/app-store-compliance</a></li>
-<li>作者: mjmirza</li>
-</ul>
-<h4 id="排名-13tracer-cloudopensre">排名 13:/Tracer-Cloud/opensre</h4>
-<ul>
-<li>简介: CI/CD可靠性的开源代理。</li>
-<li>URL: <a href="https://github.com/Tracer-Cloud/opensre">https://github.com/Tracer-Cloud/opensre</a></li>
-<li>作者: Tracer-Cloud</li>
-</ul>
-<h4 id="排名-14toeverythingaffine">排名 14:/toeverything/AFFiNE</h4>
-<ul>
-<li>简介: 可能不止Notion和Miro。AFFiNE（发音为[ə&rsquo;fain]）是一个下一代知识库，将规划、分类和创建结合在一起。隐私第一、开源、可定制且随时可用。</li>
-<li>URL: <a href="https://github.com/toeverything/AFFiNE">https://github.com/toeverything/AFFiNE</a></li>
-<li>作者: toeverything</li>
-</ul>
-<h4 id="排名-15xiaoyouchrghost-downloader-3">排名 15:/XiaoYouChR/Ghost-Downloader-3</h4>
-<ul>
-<li>简介: 你唯一需要的下载器。 下载器的集大成者。</li>
-<li>URL: <a href="https://github.com/XiaoYouChR/Ghost-Downloader-3">https://github.com/XiaoYouChR/Ghost-Downloader-3</a></li>
-<li>作者: XiaoYouChR</li>
-</ul>
-<h4 id="排名-16zhouxiaokaautoclip">排名 16:/zhouxiaoka/autoclip</h4>
-<ul>
-<li>简介: 自动剪辑｜一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels与 YouTube短片开源AI视频剪辑和内容再利用。</li>
-<li>URL: <a href="https://github.com/zhouxiaoka/autoclip">https://github.com/zhouxiaoka/autoclip</a></li>
-<li>作者: zhouxiaoka</li>
-</ul>
-<h2 id="v2ex-热门帖子">v2ex 热门帖子</h2>
-<ul>
-<li>1.<a href="https://www.v2ex.com/t/1259006#reply59">如何体面得拒绝蹭车行为</a></li>
-<li>2.<a href="https://www.v2ex.com/t/1259034#reply57">程序员转行拼豆店有搞头没？</a></li>
-<li>3.<a href="https://www.v2ex.com/t/1259003#reply55">充值了geminipro，登录Antigravity提示地区不可用。。</a></li>
-<li>4.<a href="https://www.v2ex.com/t/1258991#reply45">熊市中就开个银河免5定投纳指或者红利低波ETF吧，股票也有免5的，等3400点开一个来抄底。</a></li>
-<li>5.<a href="https://www.v2ex.com/t/1258995#reply41">我的Claude从未被封过，感觉还是和使用习惯有关系</a></li>
-<li>6.<a href="https://www.v2ex.com/t/1259038#reply40">恋爱六年，最近意外对别人动了真心，坦白后，现在无比痛苦</a></li>
-<li>7.<a href="https://www.v2ex.com/t/1258992#reply35">最近把华硕ax86u出了，换成了中兴墙面路由器，消费显著降低，体验升级。</a></li>
-<li>8.<a href="https://www.v2ex.com/t/1259022#reply27">三年后，还有多少程序员能靠写代码活着</a></li>
-<li>9.<a href="https://www.v2ex.com/t/1258998#reply20">买折叠车后续：全款拿下燕鸥A7，美图和体验分享</a></li>
-<li>10.<a href="https://www.v2ex.com/t/1259026#reply17">通勤单程7到8公里，山地自行车推荐</a></li>
-<li>11.<a href="https://www.v2ex.com/t/1258987#reply15">问问大家：专门做个AI精读小工具，有必要吗？</a></li>
-<li>12.<a href="https://www.v2ex.com/t/1259008#reply13">&ldquo;ai啷个牛逼，三年内阔以搞出充电五分钟，通话两百天的电池不&rdquo;</a></li>
-<li>13.<a href="https://www.v2ex.com/t/1258993#reply13">做了一个没有任务、没有终点的小游戏🌼</a></li>
-<li>14.<a href="https://www.v2ex.com/t/1258996#reply12">最近亏麻了呀，来点v友到群里面抱头痛哭</a></li>
-<li>15.<a href="https://www.v2ex.com/t/1259011#reply11">你们Agy的Neon的速度怎么样</a></li>
-<li>16.<a href="https://www.v2ex.com/t/1258989#reply11">AI时代，人们还会为软件服务按月付费吗？</a></li>
-<li>17.<a href="https://www.v2ex.com/t/1258997#reply10">自建DNS安全吗？</a></li>
-<li>18.<a href="https://www.v2ex.com/t/1259004#reply10">[求助帖]三年前nodejs全栈开发转行，现想转回AIagent开发还有戏吗？工作好找吗？</a></li>
-<li>19.<a href="https://www.v2ex.com/t/1259016#reply9">发现了一个撸猫网站</a></li>
-<li>20.<a href="https://www.v2ex.com/t/1259035#reply9">有点纠结了，有没有和我一样的GoogleAIUltra20X的土区订阅。</a></li>
-<li>21.<a href="https://www.v2ex.com/t/1259001#reply9">上班总忍不住打开交易软件看持仓盈亏</a></li>
-<li>22.<a href="https://www.v2ex.com/t/1259033#reply8">看到很多人订阅Gemini很心动，问下一年pro量大管饱吗？</a></li>
-<li>23.<a href="https://www.v2ex.com/t/1259041#reply8">朋友送了个拓竹P1S，打了一下午，感觉没啥玩的了</a></li>
-<li>24.<a href="https://www.v2ex.com/t/1259053#reply8">牙龈发炎又发烧，拔智齿是住院三颗一起拔好还是分两次</a></li>
-<li>25.<a href="https://www.v2ex.com/t/1259024#reply7">现在免费的软著申请要这么久了吗</a></li>
-<li>26.<a href="https://www.v2ex.com/t/1259028#reply7">浏览器中跑塞班，基于v86的诺基亚5800+塞班S60v5模拟器</a></li>
-<li>27.<a href="https://www.v2ex.com/t/1259002#reply7">到底应不应该使用AI进行Debug反馈</a></li>
-<li>28.<a href="https://www.v2ex.com/t/1259014#reply4">还记得以前的冒泡和Java游戏吗？</a></li>
-<li>29.<a href="https://www.v2ex.com/t/1259017#reply4">日常任务天数好像是累计不是连续</a></li>
-<li>30.<a href="https://www.v2ex.com/t/1259030#reply4">请教个日常使用外网的思路可行性</a></li>
-<li>31.<a href="https://www.v2ex.com/t/1259021#reply3">倒反天罡！角色反转！Worker755：AI当经理，你当子代理</a></li>
-<li>32.<a href="https://www.v2ex.com/t/1259025#reply3">GeminiPRO和ChatGPTPRO对比</a></li>
-<li>33.<a href="https://www.v2ex.com/t/1259051#reply3">关于固态硬盘寿命，何时更换比较好</a></li>
-<li>34.<a href="https://www.v2ex.com/t/1258999#reply3">超低倍率Ai中转聚合站全天绿色,gpt稳定不降智0.06.注册留言用户名赠送2刀体验额度</a></li>
-<li>35.<a href="https://www.v2ex.com/t/1259009#reply2">清洗了2亿条播客与讲座字幕，去掉赞助广告后做了个浏览器端6分钟引用剪辑器</a></li>
-<li>36.<a href="https://www.v2ex.com/t/1259054#reply2">以后的顶尖科研会不会越来越依靠算力，AI会不会发现新的科学规律？</a></li>
-<li>37.<a href="https://www.v2ex.com/t/1259061#reply2">Codex额度缩水了吗？</a></li>
-<li>38.<a href="https://www.v2ex.com/t/1258988#reply2">做了一个赛博求签H5适合周一摸鱼</a></li>
-<li>39.<a href="https://www.v2ex.com/t/1258994#reply2">AIDOU就是你的AI-Duo：一个能打电话、懂你的AI分身</a></li>
-</ul>
-<h3 id="热点新闻">热点新闻</h3>
-<h4 id="-英伟达丑闻核心人物被曝曾与中国安全部门人员保持联系">↩️ 英伟达丑闻核心人物被曝曾与中国安全部门人员保持联系</h4>
-<div class="rsshub-quote"><blockquote>                                    <p><a href="https://t.me/DNSPODT/15256"><b>LoopDNS资讯播报</b>:</a></p>                                                                        <p>FT 报道称，Megaspeed 的英伟达芯片在流入中国的过程中，曾借助太子集团在东南亚的商业网络进行关键的跨境转运。太子集团高管胡小伟至少参与了其中部分环节。  金融时报</p>                                </blockquote></div><p><b>英伟达丑闻核心人物被曝曾与中国安全部门人员保持联系</b><br><br>据路透社援引《纽约时报》报道，英伟达近期丑闻的核心人物、新加坡Megaspeed International公司前负责人艾丽斯·黄（Alice Huang），在2025年春至2026年秋与英伟达前首席执行官黄仁勋存在婚外情期间，曾与中国国家安全部官员保持联系逾一年。该丑闻于今年10月底曝光，导致黄仁勋在两周后辞职，并引发英伟达股价大幅下跌。<br><br>Megaspeed曾是英伟达的重要客户，自2024年起因涉嫌向中国走私英伟达先进人工智能芯片而受到美国当局调查。针对相关间谍指控，美国司法部长托德·布兰奇和国家情报总监杰伊·克莱顿近期均表示，政府目前尚未就艾丽斯·黄是否为间谍得出最终结论，针对其个人及公司的多项调查仍在进行中。此外，该事件也促使美国两党议员重新审视对华半导体出口管制政策及执行力度。截至目前，黄仁勋方面拒绝置评，英伟达、中国驻美大使馆及艾丽斯·黄均未回应置评请求。<br><br>来源：<a href="https://www.reuters.com/technology/alice-huang-touch-with-chinese-spy-agency-during-affair-with-nvidia-ceo-nyt-says-2026-11-23/" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">路透社</a></p>
-<h4 id="微软将在windows-server-2028中默认移除32位应用支持">微软将在Windows Server 2028中默认移除32位应用支持</h4>
-<p><b>微软将在Windows Server 2028中默认移除32位应用支持</b><br><br>微软在Ignite 2026大会上宣布，计划在2027年秋季发布的Windows Server 2028中，不再默认内置用于运行32位应用的WoW64兼容层。不过，对于仍有运行旧版业务软件需求的企业用户，微软保留了通过“按需功能（Feature on Demand）”手动重新安装该组件的途径。此外，新系统还将同步移除SMB1和VBScript等旧组件，并考虑取消对传统BIOS的支持。<br><br>微软团队表示，此举旨在应对当前日益严峻的网络安全挑战。随着人工智能工具大幅加速系统漏洞的发现，维护底层架构陈旧的遗留组件已难以保障安全，因此微软决定将系统的默认策略从“优先保证兼容性”转向“默认安全”，以减少32位恶意软件的攻击面。目前，面向个人消费者的Windows 11系统暂不受此调整影响，仍将继续默认提供对32位应用的完整兼容支持。<br><br>来源：<a href="https://www.windowscentral.com/microsoft/windows-11/microsoft-is-removing-32-bit-app-support-from-the-next-version-of-windows-server-wow64-subsystem-to-become-optional-component-to-reduce-malware-attack-surface" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">Windows Central</a></p>
-<h4 id="三大交易所下调融资保证金比例至80-配套降费措施同步推出">三大交易所下调融资保证金比例至80% 配套降费措施同步推出</h4>
-<p><b>三大交易所下调融资保证金比例至80% 配套降费措施同步推出</b><br><br>经中国证监会批准，上海、深圳和北京证券交易所11月22日宣布，自11月30日起将股票融资保证金比例下限由100%下调至80%，融资杠杆上限相应由1倍提升至1.25倍。监管人士测算，此举预计合计释放近4000亿元资金。这是今年继1月上调该比例后的又一次逆周期调节，旨在活跃融资交易、提升市场流动性，同时要求券商加强风险管理并严防过度投机。<br><br>此外，沪深交易所同日发布新一轮降费安排，涉及免收交易单元使用费、减免数据中心服务费及延长部分减免期限等，预计两市新增降费分别达13.68亿元和13.9亿元。<br><br>来源：<a href="https://news.ifeng.com/c/8yGiykBv7Bv" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">每经网</a></p>
-<h4 id="-再分配后我们的基尼系数依然太高原因是什么">🎬 再分配后，我们的基尼系数依然太高，原因是什么？</h4>
-<p><b>再分配后，我们的基尼系数依然太高，原因是什么？</b><br><br><b>▎</b><a href="https://www.bilibili.com/video/BV1ceyLz3Ek1/" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);"><b>Source</b></a></p> <blockquote><b>Video is too big</b></blockquote> 
-<h4 id="-ft-报道称megaspeed-的英伟达芯片在流入中国的过程中曾借助太子集团在东南亚的商业网络进行关键的跨境转运太子集团高管胡小伟至少参与了其中部分环节">↩️ FT 报道称，Megaspeed 的英伟达芯片在流入中国的过程中，曾借助太子集团在东南亚的商业网络进行关键的跨境转运。太子集团高管胡小伟至少参与了其中部分环节&hellip;</h4>
-<div class="rsshub-quote"><blockquote>                                    <p><a href="https://t.me/DNSPODT/15194"><b>LoopDNS资讯播报</b>:</a></p>                                                                        <p>隐匿的英伟达“白手套”：从世纪利通（利通电子）到Megaspeed  ▎Source</p>                                </blockquote></div><p>FT 报道称，Megaspeed 的英伟达芯片在流入中国的过程中，曾借助太子集团在东南亚的商业网络进行关键的跨境转运。太子集团高管胡小伟至少参与了其中部分环节。<br><br><a href="https://www.ft.com/content/f3ad8a81-3890-4a8a-8853-ff0a94b08ba9" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">金融时报</a></p>
-<h4 id="险资专家交流减仓接近尾声">险资专家交流：减仓接近尾声</h4>
-<p></p><blockquote expandable="">险资专家交流：减仓接近尾声<br><br>Q：为什么险资会集中清仓科技成长股，是不看好板块基本面吗？<br>A：并不是机构对科技板块基本面观点发生转向，核心是险资内部一套刚性止损纪律在发挥作用，这是一个偏机械的风控机制。保险公司做权益投资大多设置回撤红线，常规的控制区间在20%到30%之间，一旦回撤超过30%，基本就要执行强制清仓，没有太多商量余地；如果投资经理坚持认为持仓值得保留，必须提交专项报告，最后由管理层审批拍板。今年4、5月不少险企选择加仓科技成长股，紧接着7、8月市场出现剧烈调整，很多持仓直接打穿止损线，触发一连串被动卖出，这类资金在下跌过程里没法接盘，反而持续砍仓，也是科技板块调整阶段很容易被忽略的资金面因素。<br>Q：险资如果想重新布局科技股，是不是很快就能进场形成增量资金？<br>A：短期很难指望险资重新成为科技成长板块的增量资金来源，风控流程和投资约束摆在前面。就算后续市场企稳，想要再度买入这类资产，首先要出现足够明确的企稳信号，同时还要重新走完内部完整的投资审批流程，不是市场稍微反弹就能直接买回。险资这套止损机制是硬性要求，经历过这一轮击穿止损线强制卖出之后，机构对于科技成长风格的风险偏好明显压低，在没有充分论证、走完内部决策流程之前，不会轻易恢复配置，所以不能简单预设科技反弹的时候险资会回来托底。<br>Q：险资减仓的时候，会不会优先赎回委外公募，保留自营仓位？<br>A：市场流传过一种说法，险资集中减仓阶段，会优先赎回公募委外产品，保住自营持仓，这个说法并不成立。自营盘和委外资金之间不存在赎回优先级，两边标准完全一视同仁，判断要不要卖出或者赎回，核心看标的本身业绩表现，以及距离内部止损线的远近，谁先触及风控条件、业绩不及预期，就优先处理谁，不会因为是自营就天然保留，也不会因为是外部委外就提前一刀切赎回，风控规则对两类资金统一适用。</blockquote><p></p>
-<h4 id="彭博顺丰速运因涉嫌违规被暂停参与全军物资工程和服务的采购">彭博：顺丰速运因涉嫌违规被暂停参与全军物资、工程和服务的采购。</h4>
-<p>彭博：顺丰速运因涉嫌违规被暂停参与全军物资、工程和服务的采购。</p>
-<h2 id="热点新闻-1">热点新闻</h2>
-<h3 id="热点新闻-2">热点新闻</h3>
 <h4 id="印度尼西亚警方11月22日晚表示万丹省21日晚发生火灾的糖果厂整理出24个尸袋另有约30人失联-火仍未被完全扑灭搜救工作计划23日上午恢复由于厂房部分结">印度尼西亚警方11月22日晚表示，万丹省21日晚发生火灾的糖果厂整理出24个尸袋，另有约30人失联。 火仍未被完全扑灭，搜救工作计划23日上午恢复。由于厂房部分结&hellip;</h4>
 <p>印度尼西亚警方11月22日晚表示，万丹省21日晚发生火灾的糖果厂整理出24个尸袋，另有约30人失联。<br>火仍未被完全扑灭，搜救工作计划23日上午恢复。由于厂房部分结构仍存在坍塌风险，加之现场仍有余火，救援工作面临困难。<br>工厂方面称，事发时共有约300人在场。目前，火灾原因仍在调查中。<br>（<a href="https://www.reuters.com/world/asia-pacific/indonesia-rescuers-search-36-missing-after-factory-fire-kills-3-2026-11-22/" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">路透社</a>，<a href="https://www.news.cn/20261122/f94365f56c1342c9bc6cd24c09076052/c.html" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">新华社</a>）</p>
 <h4 id="-芬兰海岸警卫队11月22日称俄罗斯一艘被无人机击中的货船目前正在被救援船拖出芬兰海域芬兰军方认为此次袭击应该是乌克兰实施的-俄罗斯22日袭击基辅">↩️ 芬兰海岸警卫队11月22日称，俄罗斯一艘被无人机击中的货船目前正在被救援船拖出芬兰海域。芬兰军方认为，此次袭击应该是乌克兰实施的。 俄罗斯22日袭击基辅&hellip;</h4>
