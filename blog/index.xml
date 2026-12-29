@@ -1,4 +1,42 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>博客 - 打工人日志</title><link>https://www.jobcher.com/blog/</link><description>打工人日志（Jobcher）——面向开发者与运维的技术博客，覆盖 Kubernetes、Docker、Linux、监控、AI 与开发者工具的实战教程与干货。</description><generator>Hugo</generator><language>zh-cn</language><copyright>Copyright © 2022-2026 All Rights Reserved.</copyright><managingEditor>nb@nbtyfood.com (jobcher)</managingEditor><webMaster>nb@nbtyfood.com (jobcher)</webMaster><lastBuildDate>Tue, 17 Nov 2026 00:00:00 +0800</lastBuildDate><atom:link href="https://www.jobcher.com/blog/index.xml" rel="self" type="application/rss+xml"/><item><title>DVC 入门：用途、原理和常用命令</title><link>https://www.jobcher.com/dvc/</link><pubDate>Tue, 17 Nov 2026 00:00:00 +0800</pubDate><author>nb@nbtyfood.com (jobcher)</author><guid isPermaLink="true">https://www.jobcher.com/dvc/</guid><description><![CDATA[<p>数据集和模型文件不适合进 Git。一份 CSV 几百 MB，模型再大一些，仓库克隆、diff、回滚都会变得很慢。DVC（Data Version Control）把这些大文件留在 Git 外面，只把一个很小的指针交进仓库，并用同一套思路描述训练流水线：代码、参数或数据变了，就只重跑受影响的步骤。</p>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>博客 - 打工人日志</title><link>https://www.jobcher.com/blog/</link><description>打工人日志（Jobcher）——面向开发者与运维的技术博客，覆盖 Kubernetes、Docker、Linux、监控、AI 与开发者工具的实战教程与干货。</description><generator>Hugo</generator><language>zh-cn</language><copyright>Copyright © 2022-2026 All Rights Reserved.</copyright><managingEditor>nb@nbtyfood.com (jobcher)</managingEditor><webMaster>nb@nbtyfood.com (jobcher)</webMaster><lastBuildDate>Tue, 29 Dec 2026 00:00:00 +0800</lastBuildDate><atom:link href="https://www.jobcher.com/blog/index.xml" rel="self" type="application/rss+xml"/><item><title>不算圆满的句号——2026年终</title><link>https://www.jobcher.com/20261229/</link><pubDate>Tue, 29 Dec 2026 00:00:00 +0800</pubDate><author>nb@nbtyfood.com (jobcher)</author><guid isPermaLink="true">https://www.jobcher.com/20261229/</guid><description><![CDATA[<p>又到了 2026 年的年末。日历翻到最后几页，纸边已经起了毛。我已经好几年没有写年终总结了。上一次认真给一年画句号，还是 2022 年的冬天。后来日子被拆成更碎的片：工作和奔波慢慢退到身后，学习占去更多夜晚；窗外的 AI 又跑得太快，快到人站在原地，会生出一种空。自己写的技术博客，对着机器顷刻吐出的篇章，难免自惭。可既然重新提起笔，就把这一年做过的事，慢慢说一遍。不为圆满，只为给 2026 留下一个句号——哪怕这个句号，收得并不整齐。</p>
+<h2 id="灯下的急行军">灯下的急行军</h2>
+<p>年初还在追 Claude Opus 4.6 的脚步，转眼智能体、OpenClaw 这些名字已经铺满屏幕。再到年末，代理式 AI（Agentic AI）与多智能体协同，几乎成了默认的叙事。资讯像潮水，一浪未平，一浪又起，看得人眼花缭乱。有时候我会自嘲：只要学得够慢，前沿就又往前走了一大步。</p>
+<p>潮水再急，人还是要找一块能站稳的石头。我的 DGX Spark（GB10）成了这一年灯下的那块石头。它静静卧在绿色切割垫上，机身不大，却够我把 Transformer 从零手搓一遍：注意力如何聚拢，位置如何被记住，一层层权重如何从随机的雾里慢慢显出形状。在这台机器上，我跑通了 RoPE 的修复，也做了预训练与 SFT 的实验。后来又把 llama.cpp 与 LiteLLM 搭起来，让开源大模型在本地真正开口说话。夜里风扇轻轻转着，屏幕上的 loss 一格一格往下走，像有人在远处数着更漏。</p>
+<p><img src="https://www.jobcher.com/images/dgx.jpg" alt="dgx" loading="lazy" decoding="async">
+</p>
+<p>再往后，是用 LLaMA Factory 做垂直领域的微调。界面上那些学习率、LoRA、截断长度，看起来冷静，背后却是一次次等待、一次次对照。模型路径写着 Qwen，参数排在框里，像一份尚未写完的功课。我把通用的底色，慢慢调向自己真正要用的方向——调得不快，却是自己动手留下的痕迹。</p>
+<p><img src="https://www.jobcher.com/images/weitiaolora.jpg" alt="LLaMA" loading="lazy" decoding="async">
+</p>
+<p>说到底，我只是勉强摸到了 AI 的皮毛。皮毛之下，还有更深的海。可皮毛也是真的：至少这一年，我没有只站在岸上看浪。手搓过结构，修过位置编码，跑过训练，也把模型真正部署起来。这些脚印很小，小到放进时代的洪流里几乎看不见；可它们是我自己的。</p>
+<h2 id="掌心的新角色">掌心的新角色</h2>
+<p>技术的急行军之外，生活给了我一个更重的名字。这一年，我迎来了人生的新角色。责任与感恩，成了日子的主旋律。从前习惯把时间交给屏幕和实验，如今才懂得，有些时刻必须把声音放轻，把夜里的灯调暗。</p>
+<p>感谢家人的托举，也感谢生命中另一半的付出。没有她把身体与时间都交出去，就没有新生命的到来。古人云：“死生亦大矣。”从前读这句话，多半想到离别与无常；今年才明白，生，同样巨大。巨大到一个人忽然学会等待，学会笨拙，学会在未完成的实验旁边，先去回应一声细小的需要。痛与喜缠在一起，像冬夜里同时亮着的两盏灯。</p>
+<p>给孩子 3D 打印的玩具，还停在打印机的热床上。橙色的零件带着细密的层纹：圆的像轮，长的像轴，中间那一块，像一辆尚未上路的小车。机器能生成文章，也能生成代码；可这辆小车，是我一层一层堆出来的，准备交给一双还握不稳东西的手。层纹并不光滑，却真实。就像这一年——不够圆满，却一层一层，真的走过了。</p>
+<p><img src="https://www.jobcher.com/images/toycar.jpg" alt="toycar" loading="lazy" decoding="async">
+</p>
+<h2 id="句号">句号</h2>
+<p>2026 并不圆满。学习赶不上浪潮，写作也常常停在半途。博客荒了几年，心里那点虚无也并未散尽。可这一年留下了两样东西：一台还在发热的机器，和一个刚刚开始的家。一边是灯下的急行军，一边是掌心的慢生长。前者教我谦卑，后者教我郑重。</p>
+<p>新的一年，愿浪潮慢一点，愿灯还亮着，愿掌心里的那一点温度，比任何模型都更长久。句号可以画得不圆，只要笔还在手里，路就还在脚下。</p>
+]]></description><content:encoded><![CDATA[<p>又到了 2026 年的年末。日历翻到最后几页，纸边已经起了毛。我已经好几年没有写年终总结了。上一次认真给一年画句号，还是 2022 年的冬天。后来日子被拆成更碎的片：工作和奔波慢慢退到身后，学习占去更多夜晚；窗外的 AI 又跑得太快，快到人站在原地，会生出一种空。自己写的技术博客，对着机器顷刻吐出的篇章，难免自惭。可既然重新提起笔，就把这一年做过的事，慢慢说一遍。不为圆满，只为给 2026 留下一个句号——哪怕这个句号，收得并不整齐。</p>
+<h2 id="灯下的急行军">灯下的急行军</h2>
+<p>年初还在追 Claude Opus 4.6 的脚步，转眼智能体、OpenClaw 这些名字已经铺满屏幕。再到年末，代理式 AI（Agentic AI）与多智能体协同，几乎成了默认的叙事。资讯像潮水，一浪未平，一浪又起，看得人眼花缭乱。有时候我会自嘲：只要学得够慢，前沿就又往前走了一大步。</p>
+<p>潮水再急，人还是要找一块能站稳的石头。我的 DGX Spark（GB10）成了这一年灯下的那块石头。它静静卧在绿色切割垫上，机身不大，却够我把 Transformer 从零手搓一遍：注意力如何聚拢，位置如何被记住，一层层权重如何从随机的雾里慢慢显出形状。在这台机器上，我跑通了 RoPE 的修复，也做了预训练与 SFT 的实验。后来又把 llama.cpp 与 LiteLLM 搭起来，让开源大模型在本地真正开口说话。夜里风扇轻轻转着，屏幕上的 loss 一格一格往下走，像有人在远处数着更漏。</p>
+<p><img src="https://www.jobcher.com/images/dgx.jpg" alt="dgx" loading="lazy" decoding="async">
+</p>
+<p>再往后，是用 LLaMA Factory 做垂直领域的微调。界面上那些学习率、LoRA、截断长度，看起来冷静，背后却是一次次等待、一次次对照。模型路径写着 Qwen，参数排在框里，像一份尚未写完的功课。我把通用的底色，慢慢调向自己真正要用的方向——调得不快，却是自己动手留下的痕迹。</p>
+<p><img src="https://www.jobcher.com/images/weitiaolora.jpg" alt="LLaMA" loading="lazy" decoding="async">
+</p>
+<p>说到底，我只是勉强摸到了 AI 的皮毛。皮毛之下，还有更深的海。可皮毛也是真的：至少这一年，我没有只站在岸上看浪。手搓过结构，修过位置编码，跑过训练，也把模型真正部署起来。这些脚印很小，小到放进时代的洪流里几乎看不见；可它们是我自己的。</p>
+<h2 id="掌心的新角色">掌心的新角色</h2>
+<p>技术的急行军之外，生活给了我一个更重的名字。这一年，我迎来了人生的新角色。责任与感恩，成了日子的主旋律。从前习惯把时间交给屏幕和实验，如今才懂得，有些时刻必须把声音放轻，把夜里的灯调暗。</p>
+<p>感谢家人的托举，也感谢生命中另一半的付出。没有她把身体与时间都交出去，就没有新生命的到来。古人云：“死生亦大矣。”从前读这句话，多半想到离别与无常；今年才明白，生，同样巨大。巨大到一个人忽然学会等待，学会笨拙，学会在未完成的实验旁边，先去回应一声细小的需要。痛与喜缠在一起，像冬夜里同时亮着的两盏灯。</p>
+<p>给孩子 3D 打印的玩具，还停在打印机的热床上。橙色的零件带着细密的层纹：圆的像轮，长的像轴，中间那一块，像一辆尚未上路的小车。机器能生成文章，也能生成代码；可这辆小车，是我一层一层堆出来的，准备交给一双还握不稳东西的手。层纹并不光滑，却真实。就像这一年——不够圆满，却一层一层，真的走过了。</p>
+<p><img src="https://www.jobcher.com/images/toycar.jpg" alt="toycar" loading="lazy" decoding="async">
+</p>
+<h2 id="句号">句号</h2>
+<p>2026 并不圆满。学习赶不上浪潮，写作也常常停在半途。博客荒了几年，心里那点虚无也并未散尽。可这一年留下了两样东西：一台还在发热的机器，和一个刚刚开始的家。一边是灯下的急行军，一边是掌心的慢生长。前者教我谦卑，后者教我郑重。</p>
+<p>新的一年，愿浪潮慢一点，愿灯还亮着，愿掌心里的那一点温度，比任何模型都更长久。句号可以画得不圆，只要笔还在手里，路就还在脚下。</p>
+]]></content:encoded></item><item><title>DVC 入门：用途、原理和常用命令</title><link>https://www.jobcher.com/dvc/</link><pubDate>Tue, 17 Nov 2026 00:00:00 +0800</pubDate><author>nb@nbtyfood.com (jobcher)</author><guid isPermaLink="true">https://www.jobcher.com/dvc/</guid><description><![CDATA[<p>数据集和模型文件不适合进 Git。一份 CSV 几百 MB，模型再大一些，仓库克隆、diff、回滚都会变得很慢。DVC（Data Version Control）把这些大文件留在 Git 外面，只把一个很小的指针交进仓库，并用同一套思路描述训练流水线：代码、参数或数据变了，就只重跑受影响的步骤。</p>
 <p>它不替换 Git。Git 继续管代码和指针，DVC 管数据、模型和流水线产物。</p>
 <h2 id="用来做什么">用来做什么</h2>
 <p>日常就这四件事：</p>
@@ -9478,124 +9516,4 @@ const workers_url = &lsquo;<a href="https://dockerhub.jobcher.com">https://docke
 </span></span></span><span class="line"><span class="ln">18</span><span class="cl"><span class="w">    </span><span class="nt">controlnet</span><span class="p">:</span><span class="w"> </span><span class="l">models/ControlNet</span><span class="w">
 </span></span></span></code></pre></div><p>重启服务</p>
 <div class="highlight"><pre tabindex="0" class="chroma"><code class="language-sh" data-lang="sh"><span class="line"><span class="ln">1</span><span class="cl">python main.py --listen --port <span class="m">6006</span> --cuda-device <span class="m">1</span>
-</span></span></code></pre></div>]]></content:encoded></item><item><title>ubuntu 安装 stable-diffusion-webui</title><link>https://www.jobcher.com/stable-diffusion-01/</link><pubDate>Wed, 10 Jan 2024 00:00:00 +0800</pubDate><author>nb@nbtyfood.com (jobcher)</author><guid isPermaLink="true">https://www.jobcher.com/stable-diffusion-01/</guid><description><![CDATA[<h2 id="背景">背景</h2>
-<p><code>Stable Diffusion</code> (稳定扩散) 是一个扩散模型，2022年8月由德国CompVis协同Stability AI和Runway发表论文，并推出相关程序。<br>
-<code>AUTOMATIC1111</code>开发了<code>图形化界面</code>：「Stable Diffusion WebUI」，这是能用AI技术生成图片的开源软件，只要给定一组描述文本，AI就会开始绘图(准确的说是「算图」或「生图」)；亦能模仿现有的图片，生成另一张图片。甚至给它一部分涂黑的图片，AI也能按照你的意愿将图片填上适当的内容。除此之外还支持自行训练模型加强生图效果。<br>
-本篇文章就是介绍如何安装 stable-diffusion-webui</p>
-<h2 id="安装conda">安装conda</h2>
-<p>在 Ubuntu 上安装 Anaconda 的步骤如下：</p>
-<ol>
-<li>
-<p>首先，你需要下载 Anaconda 的安装包。你可以从 Anaconda 的官方网站上下载最新版本的 Anaconda for Linux。选择适合你的系统的版本（Python 3.x）。</p>
-<p>访问下载链接：<a href="https://www.anaconda.com/products/distribution#download-section">https://www.anaconda.com/products/distribution#download-section</a></p>
-</li>
-<li>
-<p>下载完成后，你可以在终端中导航到下载的文件所在的目录。你可以使用 <code>cd</code> 命令来改变目录。例如，如果你的下载文件在 Downloads 文件夹中，你可以输入以下命令：</p>
-</li>
-</ol>
-<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="ln">1</span><span class="cl"><span class="nb">cd</span> ~/Downloads
-</span></span></code></pre></div><ol start="3">
-<li>然后，你需要运行 bash 命令来安装 Anaconda。假设你下载的 Anaconda 文件名为 &ldquo;Anaconda3-2020.02-Linux-x86_64.sh&rdquo;，你可以输入以下命令：</li>
-</ol>
-<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="ln">1</span><span class="cl">bash Anaconda3-2020.02-Linux-x86_64.sh
-</span></span></code></pre></div><p>请注意，你需要将上述命令中的 &ldquo;Anaconda3-2020.02-Linux-x86_64.sh&rdquo; 替换为你实际下载的文件名。<br>
-4. 接下来，你会看到 Anaconda 的许可协议。按 <code>Enter</code> 键滚动到底部，然后输入 &lsquo;yes&rsquo; 来接受许可协议。<br>
-5. 然后，你需要确认 Anaconda 的安装位置。你可以选择默认位置或输入新的位置。
-6. 安装完成后，你会看到一个提示，询问你是否希望 Anaconda3 添加到你的 PATH。你应该输入 &lsquo;yes&rsquo;。
-7. 最后，你需要激活安装。你可以通过关闭并重新打开终端或运行以下命令来完成此操作：</p>
-<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="ln">1</span><span class="cl"><span class="nb">source</span> ~/.bashrc
-</span></span></code></pre></div><ol start="8">
-<li>验证安装。在终端中输入以下命令：</li>
-</ol>
-<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="ln">1</span><span class="cl">conda list
-</span></span></code></pre></div><p>如果安装成功，这个命令会显示一个已安装的包的列表。</p>
-<h2 id="搭建环境">搭建环境</h2>
-<p>安装软件</p>
-<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-sh" data-lang="sh"><span class="line"><span class="ln">1</span><span class="cl">apt -y update -qq
-</span></span><span class="line"><span class="ln">2</span><span class="cl">apt -y install -qq aria2
-</span></span></code></pre></div><p>创建python环境</p>
-<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-sh" data-lang="sh"><span class="line"><span class="ln">1</span><span class="cl">conda create -n sd-web <span class="nv">python</span><span class="o">=</span>3.9
-</span></span></code></pre></div><p>下载github代码</p>
-<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-sh" data-lang="sh"><span class="line"><span class="ln">1</span><span class="cl">mkdir ~/sd-web
-</span></span><span class="line"><span class="ln">2</span><span class="cl"><span class="nb">cd</span> ~/sd-web/
-</span></span><span class="line"><span class="ln">3</span><span class="cl">git clone https://github.jobcher.com/gh/https://github.com/AUTOMATIC1111/stable-diffusion-webui.git
-</span></span></code></pre></div><p>下载模型</p>
-<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-sh" data-lang="sh"><span class="line"><span class="ln">1</span><span class="cl">aria2c --console-log-level<span class="o">=</span>error -c -x <span class="m">16</span> -s <span class="m">16</span> -k 1M https://huggingface.jobcher.com/https://huggingface.co/runwayml/stable-diffusion-v1-5/resolve/main/v1-5-pruned-emaonly.safetensors -d ~/sd-web/stable-diffusion-webui/extensions/sd-webui-controlnet/models -o v1-5-pruned-emaonly.safetensors
-</span></span></code></pre></div><p>安装依赖</p>
-<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-sh" data-lang="sh"><span class="line"><span class="ln">1</span><span class="cl"><span class="nb">cd</span> ~/cd-web/stable-diffusion-webui
-</span></span><span class="line"><span class="ln">2</span><span class="cl"><span class="c1"># 先安装requirements_versions.txt</span>
-</span></span><span class="line"><span class="ln">3</span><span class="cl">pip install -r requirements_versions.txt -i https://pypi.douban.com/simple --trusted-host<span class="o">=</span>pypi.douban.com --verbose basicsr --use-pep517
-</span></span><span class="line"><span class="ln">4</span><span class="cl">pip install -r requirements.txt -i https://pypi.douban.com/simple --trusted-host<span class="o">=</span>pypi.douban.com --verbose basicsr --use-pep517
-</span></span></code></pre></div><p>开放外部访问</p>
-<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-sh" data-lang="sh"><span class="line"><span class="ln">1</span><span class="cl"><span class="nb">export</span> <span class="nv">COMMANDLINE_ARGS</span><span class="o">=</span><span class="s2">&#34;--listen&#34;</span>
-</span></span></code></pre></div><p>运行软件</p>
-<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-sh" data-lang="sh"><span class="line"><span class="ln">1</span><span class="cl"><span class="nb">cd</span> ~/cd-web/stable-diffusion-webui
-</span></span><span class="line"><span class="ln">2</span><span class="cl">bash ./webui.sh
-</span></span></code></pre></div><p>出现一下画面说明已安装成功<br>
-<img src="https://www.jobcher.com/images/1704866846903.jpg" alt="success" loading="lazy" decoding="async">
-</p>
-<h2 id="正常使用软件">正常使用软件</h2>
-<p>进入你的地址例如 127.0.0.1:7860你会看到一下界面，开始正常训练模型吧 <br>
-<img src="https://www.jobcher.com/images/1704867402210.jpg" alt="demo" loading="lazy" decoding="async">
-</p>
-]]></description><content:encoded><![CDATA[<h2 id="背景">背景</h2>
-<p><code>Stable Diffusion</code> (稳定扩散) 是一个扩散模型，2022年8月由德国CompVis协同Stability AI和Runway发表论文，并推出相关程序。<br>
-<code>AUTOMATIC1111</code>开发了<code>图形化界面</code>：「Stable Diffusion WebUI」，这是能用AI技术生成图片的开源软件，只要给定一组描述文本，AI就会开始绘图(准确的说是「算图」或「生图」)；亦能模仿现有的图片，生成另一张图片。甚至给它一部分涂黑的图片，AI也能按照你的意愿将图片填上适当的内容。除此之外还支持自行训练模型加强生图效果。<br>
-本篇文章就是介绍如何安装 stable-diffusion-webui</p>
-<h2 id="安装conda">安装conda</h2>
-<p>在 Ubuntu 上安装 Anaconda 的步骤如下：</p>
-<ol>
-<li>
-<p>首先，你需要下载 Anaconda 的安装包。你可以从 Anaconda 的官方网站上下载最新版本的 Anaconda for Linux。选择适合你的系统的版本（Python 3.x）。</p>
-<p>访问下载链接：<a href="https://www.anaconda.com/products/distribution#download-section">https://www.anaconda.com/products/distribution#download-section</a></p>
-</li>
-<li>
-<p>下载完成后，你可以在终端中导航到下载的文件所在的目录。你可以使用 <code>cd</code> 命令来改变目录。例如，如果你的下载文件在 Downloads 文件夹中，你可以输入以下命令：</p>
-</li>
-</ol>
-<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="ln">1</span><span class="cl"><span class="nb">cd</span> ~/Downloads
-</span></span></code></pre></div><ol start="3">
-<li>然后，你需要运行 bash 命令来安装 Anaconda。假设你下载的 Anaconda 文件名为 &ldquo;Anaconda3-2020.02-Linux-x86_64.sh&rdquo;，你可以输入以下命令：</li>
-</ol>
-<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="ln">1</span><span class="cl">bash Anaconda3-2020.02-Linux-x86_64.sh
-</span></span></code></pre></div><p>请注意，你需要将上述命令中的 &ldquo;Anaconda3-2020.02-Linux-x86_64.sh&rdquo; 替换为你实际下载的文件名。<br>
-4. 接下来，你会看到 Anaconda 的许可协议。按 <code>Enter</code> 键滚动到底部，然后输入 &lsquo;yes&rsquo; 来接受许可协议。<br>
-5. 然后，你需要确认 Anaconda 的安装位置。你可以选择默认位置或输入新的位置。
-6. 安装完成后，你会看到一个提示，询问你是否希望 Anaconda3 添加到你的 PATH。你应该输入 &lsquo;yes&rsquo;。
-7. 最后，你需要激活安装。你可以通过关闭并重新打开终端或运行以下命令来完成此操作：</p>
-<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="ln">1</span><span class="cl"><span class="nb">source</span> ~/.bashrc
-</span></span></code></pre></div><ol start="8">
-<li>验证安装。在终端中输入以下命令：</li>
-</ol>
-<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="ln">1</span><span class="cl">conda list
-</span></span></code></pre></div><p>如果安装成功，这个命令会显示一个已安装的包的列表。</p>
-<h2 id="搭建环境">搭建环境</h2>
-<p>安装软件</p>
-<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-sh" data-lang="sh"><span class="line"><span class="ln">1</span><span class="cl">apt -y update -qq
-</span></span><span class="line"><span class="ln">2</span><span class="cl">apt -y install -qq aria2
-</span></span></code></pre></div><p>创建python环境</p>
-<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-sh" data-lang="sh"><span class="line"><span class="ln">1</span><span class="cl">conda create -n sd-web <span class="nv">python</span><span class="o">=</span>3.9
-</span></span></code></pre></div><p>下载github代码</p>
-<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-sh" data-lang="sh"><span class="line"><span class="ln">1</span><span class="cl">mkdir ~/sd-web
-</span></span><span class="line"><span class="ln">2</span><span class="cl"><span class="nb">cd</span> ~/sd-web/
-</span></span><span class="line"><span class="ln">3</span><span class="cl">git clone https://github.jobcher.com/gh/https://github.com/AUTOMATIC1111/stable-diffusion-webui.git
-</span></span></code></pre></div><p>下载模型</p>
-<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-sh" data-lang="sh"><span class="line"><span class="ln">1</span><span class="cl">aria2c --console-log-level<span class="o">=</span>error -c -x <span class="m">16</span> -s <span class="m">16</span> -k 1M https://huggingface.jobcher.com/https://huggingface.co/runwayml/stable-diffusion-v1-5/resolve/main/v1-5-pruned-emaonly.safetensors -d ~/sd-web/stable-diffusion-webui/extensions/sd-webui-controlnet/models -o v1-5-pruned-emaonly.safetensors
-</span></span></code></pre></div><p>安装依赖</p>
-<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-sh" data-lang="sh"><span class="line"><span class="ln">1</span><span class="cl"><span class="nb">cd</span> ~/cd-web/stable-diffusion-webui
-</span></span><span class="line"><span class="ln">2</span><span class="cl"><span class="c1"># 先安装requirements_versions.txt</span>
-</span></span><span class="line"><span class="ln">3</span><span class="cl">pip install -r requirements_versions.txt -i https://pypi.douban.com/simple --trusted-host<span class="o">=</span>pypi.douban.com --verbose basicsr --use-pep517
-</span></span><span class="line"><span class="ln">4</span><span class="cl">pip install -r requirements.txt -i https://pypi.douban.com/simple --trusted-host<span class="o">=</span>pypi.douban.com --verbose basicsr --use-pep517
-</span></span></code></pre></div><p>开放外部访问</p>
-<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-sh" data-lang="sh"><span class="line"><span class="ln">1</span><span class="cl"><span class="nb">export</span> <span class="nv">COMMANDLINE_ARGS</span><span class="o">=</span><span class="s2">&#34;--listen&#34;</span>
-</span></span></code></pre></div><p>运行软件</p>
-<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-sh" data-lang="sh"><span class="line"><span class="ln">1</span><span class="cl"><span class="nb">cd</span> ~/cd-web/stable-diffusion-webui
-</span></span><span class="line"><span class="ln">2</span><span class="cl">bash ./webui.sh
-</span></span></code></pre></div><p>出现一下画面说明已安装成功<br>
-<img src="https://www.jobcher.com/images/1704866846903.jpg" alt="success" loading="lazy" decoding="async">
-</p>
-<h2 id="正常使用软件">正常使用软件</h2>
-<p>进入你的地址例如 127.0.0.1:7860你会看到一下界面，开始正常训练模型吧 <br>
-<img src="https://www.jobcher.com/images/1704867402210.jpg" alt="demo" loading="lazy" decoding="async">
-</p>
-]]></content:encoded></item></channel></rss>
+</span></span></code></pre></div>]]></content:encoded></item></channel></rss>

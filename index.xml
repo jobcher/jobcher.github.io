@@ -294,6 +294,44 @@
 <h4 id="-上海cp33展会12月27日16时有观众持刀伤害摊主-警方通报说嫌疑人周某女16岁因索要动漫周边产品未果与展商工作人员侯某发生争执后用随身携带的">🖼 上海CP33展会12月27日16时有观众持刀伤害摊主。 警方通报说，嫌疑人周某（女，16岁）因索要动漫周边产品未果，与展商工作人员侯某发生争执，后用随身携带的&hellip;</h4>
 <p>上海CP33展会12月27日16时有观众持刀伤害摊主。<br>警方通报说，嫌疑人周某（女，16岁）因索要动漫周边产品未果，与展商工作人员侯某发生争执，后用随身携带的美工刻刀划伤侯某头面部表皮。经送医治疗，伤者无大碍。<br>（<a href="https://weibo.com/1454461772/RxVzulTkt" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">青浦警坛</a>）</p><img src="https://cdn5.telesco.pe/file/lG1WjPY7lWcQZbo8i02zYQv0pbEHybT42YSL471doWznvp4U6RY55sdau0bxYL0v2s2sXAzlLw0zJZ8JW4XhHbkMJ8iEIeG1OfQ5LpGgAzyX0ys6_bk12infJwFQdX9iy-c4Jwoerlh-9pWaSKz9XueNakmAXgmJqrv8FYIIneJ-DRwr-Le1qDUv2_6CN-cu8ROUmR5UB1BhH66tpDUZlJ8ezTCWsd07F0CRwNyXPmiJGGwAlmoa6r3WoOxtdFH52kPSojoYp3biMs1lU3FQL3PHIUdtgXK31RgxDbGB9efAaUOhtEU9cS9UrkwDuC2GTX6me05VZ-FUM6U6V6-I_Q.jpg" referrerpolicy="no-referrer">
 <h2 id="福利分享">福利分享</h2>
+]]></content:encoded></item><item><title>不算圆满的句号——2026年终</title><link>https://www.jobcher.com/20261229/</link><pubDate>Tue, 29 Dec 2026 00:00:00 +0800</pubDate><author>nb@nbtyfood.com (jobcher)</author><guid isPermaLink="true">https://www.jobcher.com/20261229/</guid><description><![CDATA[<p>又到了 2026 年的年末。日历翻到最后几页，纸边已经起了毛。我已经好几年没有写年终总结了。上一次认真给一年画句号，还是 2022 年的冬天。后来日子被拆成更碎的片：工作和奔波慢慢退到身后，学习占去更多夜晚；窗外的 AI 又跑得太快，快到人站在原地，会生出一种空。自己写的技术博客，对着机器顷刻吐出的篇章，难免自惭。可既然重新提起笔，就把这一年做过的事，慢慢说一遍。不为圆满，只为给 2026 留下一个句号——哪怕这个句号，收得并不整齐。</p>
+<h2 id="灯下的急行军">灯下的急行军</h2>
+<p>年初还在追 Claude Opus 4.6 的脚步，转眼智能体、OpenClaw 这些名字已经铺满屏幕。再到年末，代理式 AI（Agentic AI）与多智能体协同，几乎成了默认的叙事。资讯像潮水，一浪未平，一浪又起，看得人眼花缭乱。有时候我会自嘲：只要学得够慢，前沿就又往前走了一大步。</p>
+<p>潮水再急，人还是要找一块能站稳的石头。我的 DGX Spark（GB10）成了这一年灯下的那块石头。它静静卧在绿色切割垫上，机身不大，却够我把 Transformer 从零手搓一遍：注意力如何聚拢，位置如何被记住，一层层权重如何从随机的雾里慢慢显出形状。在这台机器上，我跑通了 RoPE 的修复，也做了预训练与 SFT 的实验。后来又把 llama.cpp 与 LiteLLM 搭起来，让开源大模型在本地真正开口说话。夜里风扇轻轻转着，屏幕上的 loss 一格一格往下走，像有人在远处数着更漏。</p>
+<p><img src="https://www.jobcher.com/images/dgx.jpg" alt="dgx" loading="lazy" decoding="async">
+</p>
+<p>再往后，是用 LLaMA Factory 做垂直领域的微调。界面上那些学习率、LoRA、截断长度，看起来冷静，背后却是一次次等待、一次次对照。模型路径写着 Qwen，参数排在框里，像一份尚未写完的功课。我把通用的底色，慢慢调向自己真正要用的方向——调得不快，却是自己动手留下的痕迹。</p>
+<p><img src="https://www.jobcher.com/images/weitiaolora.jpg" alt="LLaMA" loading="lazy" decoding="async">
+</p>
+<p>说到底，我只是勉强摸到了 AI 的皮毛。皮毛之下，还有更深的海。可皮毛也是真的：至少这一年，我没有只站在岸上看浪。手搓过结构，修过位置编码，跑过训练，也把模型真正部署起来。这些脚印很小，小到放进时代的洪流里几乎看不见；可它们是我自己的。</p>
+<h2 id="掌心的新角色">掌心的新角色</h2>
+<p>技术的急行军之外，生活给了我一个更重的名字。这一年，我迎来了人生的新角色。责任与感恩，成了日子的主旋律。从前习惯把时间交给屏幕和实验，如今才懂得，有些时刻必须把声音放轻，把夜里的灯调暗。</p>
+<p>感谢家人的托举，也感谢生命中另一半的付出。没有她把身体与时间都交出去，就没有新生命的到来。古人云：“死生亦大矣。”从前读这句话，多半想到离别与无常；今年才明白，生，同样巨大。巨大到一个人忽然学会等待，学会笨拙，学会在未完成的实验旁边，先去回应一声细小的需要。痛与喜缠在一起，像冬夜里同时亮着的两盏灯。</p>
+<p>给孩子 3D 打印的玩具，还停在打印机的热床上。橙色的零件带着细密的层纹：圆的像轮，长的像轴，中间那一块，像一辆尚未上路的小车。机器能生成文章，也能生成代码；可这辆小车，是我一层一层堆出来的，准备交给一双还握不稳东西的手。层纹并不光滑，却真实。就像这一年——不够圆满，却一层一层，真的走过了。</p>
+<p><img src="https://www.jobcher.com/images/toycar.jpg" alt="toycar" loading="lazy" decoding="async">
+</p>
+<h2 id="句号">句号</h2>
+<p>2026 并不圆满。学习赶不上浪潮，写作也常常停在半途。博客荒了几年，心里那点虚无也并未散尽。可这一年留下了两样东西：一台还在发热的机器，和一个刚刚开始的家。一边是灯下的急行军，一边是掌心的慢生长。前者教我谦卑，后者教我郑重。</p>
+<p>新的一年，愿浪潮慢一点，愿灯还亮着，愿掌心里的那一点温度，比任何模型都更长久。句号可以画得不圆，只要笔还在手里，路就还在脚下。</p>
+]]></description><content:encoded><![CDATA[<p>又到了 2026 年的年末。日历翻到最后几页，纸边已经起了毛。我已经好几年没有写年终总结了。上一次认真给一年画句号，还是 2022 年的冬天。后来日子被拆成更碎的片：工作和奔波慢慢退到身后，学习占去更多夜晚；窗外的 AI 又跑得太快，快到人站在原地，会生出一种空。自己写的技术博客，对着机器顷刻吐出的篇章，难免自惭。可既然重新提起笔，就把这一年做过的事，慢慢说一遍。不为圆满，只为给 2026 留下一个句号——哪怕这个句号，收得并不整齐。</p>
+<h2 id="灯下的急行军">灯下的急行军</h2>
+<p>年初还在追 Claude Opus 4.6 的脚步，转眼智能体、OpenClaw 这些名字已经铺满屏幕。再到年末，代理式 AI（Agentic AI）与多智能体协同，几乎成了默认的叙事。资讯像潮水，一浪未平，一浪又起，看得人眼花缭乱。有时候我会自嘲：只要学得够慢，前沿就又往前走了一大步。</p>
+<p>潮水再急，人还是要找一块能站稳的石头。我的 DGX Spark（GB10）成了这一年灯下的那块石头。它静静卧在绿色切割垫上，机身不大，却够我把 Transformer 从零手搓一遍：注意力如何聚拢，位置如何被记住，一层层权重如何从随机的雾里慢慢显出形状。在这台机器上，我跑通了 RoPE 的修复，也做了预训练与 SFT 的实验。后来又把 llama.cpp 与 LiteLLM 搭起来，让开源大模型在本地真正开口说话。夜里风扇轻轻转着，屏幕上的 loss 一格一格往下走，像有人在远处数着更漏。</p>
+<p><img src="https://www.jobcher.com/images/dgx.jpg" alt="dgx" loading="lazy" decoding="async">
+</p>
+<p>再往后，是用 LLaMA Factory 做垂直领域的微调。界面上那些学习率、LoRA、截断长度，看起来冷静，背后却是一次次等待、一次次对照。模型路径写着 Qwen，参数排在框里，像一份尚未写完的功课。我把通用的底色，慢慢调向自己真正要用的方向——调得不快，却是自己动手留下的痕迹。</p>
+<p><img src="https://www.jobcher.com/images/weitiaolora.jpg" alt="LLaMA" loading="lazy" decoding="async">
+</p>
+<p>说到底，我只是勉强摸到了 AI 的皮毛。皮毛之下，还有更深的海。可皮毛也是真的：至少这一年，我没有只站在岸上看浪。手搓过结构，修过位置编码，跑过训练，也把模型真正部署起来。这些脚印很小，小到放进时代的洪流里几乎看不见；可它们是我自己的。</p>
+<h2 id="掌心的新角色">掌心的新角色</h2>
+<p>技术的急行军之外，生活给了我一个更重的名字。这一年，我迎来了人生的新角色。责任与感恩，成了日子的主旋律。从前习惯把时间交给屏幕和实验，如今才懂得，有些时刻必须把声音放轻，把夜里的灯调暗。</p>
+<p>感谢家人的托举，也感谢生命中另一半的付出。没有她把身体与时间都交出去，就没有新生命的到来。古人云：“死生亦大矣。”从前读这句话，多半想到离别与无常；今年才明白，生，同样巨大。巨大到一个人忽然学会等待，学会笨拙，学会在未完成的实验旁边，先去回应一声细小的需要。痛与喜缠在一起，像冬夜里同时亮着的两盏灯。</p>
+<p>给孩子 3D 打印的玩具，还停在打印机的热床上。橙色的零件带着细密的层纹：圆的像轮，长的像轴，中间那一块，像一辆尚未上路的小车。机器能生成文章，也能生成代码；可这辆小车，是我一层一层堆出来的，准备交给一双还握不稳东西的手。层纹并不光滑，却真实。就像这一年——不够圆满，却一层一层，真的走过了。</p>
+<p><img src="https://www.jobcher.com/images/toycar.jpg" alt="toycar" loading="lazy" decoding="async">
+</p>
+<h2 id="句号">句号</h2>
+<p>2026 并不圆满。学习赶不上浪潮，写作也常常停在半途。博客荒了几年，心里那点虚无也并未散尽。可这一年留下了两样东西：一台还在发热的机器，和一个刚刚开始的家。一边是灯下的急行军，一边是掌心的慢生长。前者教我谦卑，后者教我郑重。</p>
+<p>新的一年，愿浪潮慢一点，愿灯还亮着，愿掌心里的那一点温度，比任何模型都更长久。句号可以画得不圆，只要笔还在手里，路就还在脚下。</p>
 ]]></content:encoded></item><item><title>2026-12-28 打工人日报</title><link>https://www.jobcher.com/new/daily/github_trending_2026-12-28/</link><pubDate>Mon, 28 Dec 2026 00:00:00 +0800</pubDate><author>nb@nbtyfood.com (jobcher)</author><guid isPermaLink="true">https://www.jobcher.com/new/daily/github_trending_2026-12-28/</guid><description><![CDATA[<h2 id="github-热门榜单">GitHub 热门榜单</h2>
 <h4 id="排名-1thysraelhorizon">排名 1:/Thysrael/Horizon</h4>
 <ul>
@@ -8627,205 +8665,5 @@
 <p>哈马斯政治局主席哈利勒·哈亚最小的儿子伊兹丁·哈亚在以军11月27日的袭击中幸存。伊兹丁·哈亚的妻子等亲属在袭击中受伤。<br>伊兹丁·哈亚是哈利勒·哈亚最后一个幸存的儿子。他的四个兄弟在2008年至2026年期间先后被以色列军队杀死。<br>哈马斯发表声明谴责此次袭击，并指责以色列违反此前达成的停火协议。声明称，以色列的系统性破坏政策旨在阻挠停火协议的落实。<br>（<a href="https://www.aljazeera.com/news/2026/11/27/israel-kills-four-in-gaza-as-hamas-chief-al-hayyas-son-survives-strike" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">半岛电视台</a>，<a href="https://www.news.cn/20261127/f25d8231c9504f9f976f8e80c79c83f2/c.html" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">新华社</a>）</p>
 <h4 id="知情人士称黑客已攻破美国空军的云计算平台cloud-one-cloud-one于2017年启动整合了微软亚马逊甲骨文和alphabet四家厂商的资源为众多应用提供支持">知情人士称，黑客已攻破美国空军的云计算平台Cloud One。 Cloud One于2017年启动，整合了微软、亚马逊、甲骨文和Alphabet四家厂商的资源，为众多应用提供支持，&hellip;</h4>
 <p>知情人士称，黑客已攻破美国空军的云计算平台Cloud One。<br>Cloud One于2017年启动，整合了微软、亚马逊、甲骨文和Alphabet四家厂商的资源，为众多应用提供支持，其中包括空军的云端指挥与控制系统。<br>黑客利用了软件漏洞进入控制层。理论上，黑客可以检查军机的作战状态或者转场。<br>此次入侵在过去一个月左右进行升级系统期间被发现。目前已禁止在Cloud One上更新应用，但此举也导致空军人员无法修复部分软件漏洞。部分用户的管理员权限被撤销。<br>近期，美国遭遇连续黑客攻击，对象包括联邦调查局、国防部、国土安全部等。<br>（<a href="https://www.reuters.com/world/hackers-breach-us-air-force-flagship-cloud-one-computing-platform-2026-11-27/" target="_blank" rel="noopener" onclick="return confirm('Open this link?\n\n'+this.href);">路透社</a>）</p>
-<h2 id="福利分享">福利分享</h2>
-]]></content:encoded></item><item><title>2026-11-29 打工人日报</title><link>https://www.jobcher.com/new/daily/github_trending_2026-11-29/</link><pubDate>Sun, 29 Nov 2026 00:00:00 +0800</pubDate><author>nb@nbtyfood.com (jobcher)</author><guid isPermaLink="true">https://www.jobcher.com/new/daily/github_trending_2026-11-29/</guid><description><![CDATA[<h2 id="github-热门榜单">GitHub 热门榜单</h2>
-<h4 id="排名-1elementalsoulsclaude-bughunter">排名 1:/elementalsouls/Claude-BugHunter</h4>
-<ul>
-<li>简介: 用于bug搜寻和外部红队工作的Claude Code技能包-85项技能、16条斜线命令、681项披露的报告模式，涵盖24个核心漏洞类别，以及企业身份+基础设施攻击矩阵。</li>
-<li>URL: <a href="https://github.com/elementalsouls/Claude-BugHunter">https://github.com/elementalsouls/Claude-BugHunter</a></li>
-<li>作者: elementalsouls</li>
-</ul>
-<h4 id="排名-2obrasuperpowers">排名 2:/obra/superpowers</h4>
-<ul>
-<li>简介: 一个有效的代理技能框架和软件开发方法。</li>
-<li>URL: <a href="https://github.com/obra/superpowers">https://github.com/obra/superpowers</a></li>
-<li>作者: obra</li>
-</ul>
-<h4 id="排名-3hkudscli-anything">排名 3:/HKUDS/CLI-Anything</h4>
-<ul>
-<li>简介: “CLI Anything：使所有软件代理都成为本机”&ndash;CLI Hub：https://clianything.cc/</li>
-<li>URL: <a href="https://github.com/HKUDS/CLI-Anything">https://github.com/HKUDS/CLI-Anything</a></li>
-<li>作者: HKUDS</li>
-</ul>
-<h4 id="排名-4jingyaogongminimind">排名 4:/jingyaogong/minimind</h4>
-<ul>
-<li>简介: 🧠 两小时从 0 训出你的 64M 大模型。在2小时内从头开始训练自己的64M法学硕士。</li>
-<li>URL: <a href="https://github.com/jingyaogong/minimind">https://github.com/jingyaogong/minimind</a></li>
-<li>作者: jingyaogong</li>
-</ul>
-<h4 id="排名-5cursorplugins">排名 5:/cursor/plugins</h4>
-<ul>
-<li>简介: 游标插件规范和官方插件</li>
-<li>URL: <a href="https://github.com/cursor/plugins">https://github.com/cursor/plugins</a></li>
-<li>作者: cursor</li>
-</ul>
-<h4 id="排名-6firecrawlfirecrawl">排名 6:/firecrawl/firecrawl</h4>
-<ul>
-<li>简介: 知识基础设施，使您的代理更智能。通过一个API搜索、抓取和访问550+个数据提供商。</li>
-<li>URL: <a href="https://github.com/firecrawl/firecrawl">https://github.com/firecrawl/firecrawl</a></li>
-<li>作者: firecrawl</li>
-</ul>
-<h4 id="排名-7nginxnginx">排名 7:/nginx/nginx</h4>
-<ul>
-<li>简介: NGINX官方开源仓库。</li>
-<li>URL: <a href="https://github.com/nginx/nginx">https://github.com/nginx/nginx</a></li>
-<li>作者: nginx</li>
-</ul>
-<h4 id="排名-8openvinotoolkitopenvino">排名 8:/openvinotoolkit/openvino</h4>
-<ul>
-<li>简介: OpenVINO™是一个用于优化和部署AI推理的开源工具包</li>
-<li>URL: <a href="https://github.com/openvinotoolkit/openvino">https://github.com/openvinotoolkit/openvino</a></li>
-<li>作者: openvinotoolkit</li>
-</ul>
-<h4 id="排名-9cathrynlaverydiagram-design">排名 9:/cathrynlavery/diagram-design</h4>
-<ul>
-<li>简介: Claude Code、Codex、GitHub Copilot、Cursor、Factory Droid、Qoder和Pi的编辑图设计。52种图表类型。独立的HTML+SVG。没有阴影。没有美人鱼的粪便。</li>
-<li>URL: <a href="https://github.com/cathrynlavery/diagram-design">https://github.com/cathrynlavery/diagram-design</a></li>
-<li>作者: cathrynlavery</li>
-</ul>
-<h4 id="排名-10mvanhornlast30days-skill">排名 10:/mvanhorn/last30days-skill</h4>
-<ul>
-<li>简介: 人工智能代理技能，研究Reddit、X、YouTube、HN、Polymarket和网络上的任何主题，然后综合一个有根据的总结</li>
-<li>URL: <a href="https://github.com/mvanhorn/last30days-skill">https://github.com/mvanhorn/last30days-skill</a></li>
-<li>作者: mvanhorn</li>
-</ul>
-<h4 id="排名-11google-labs-codestitch-skills">排名 11:/google-labs-code/stitch-skills</h4>
-<ul>
-<li>简介: 一个旨在与Stitch MCP服务器配合使用的代理技能库。每种技能都遵循Agent Skills开放标准，与Antigravity、Gemini CLI、Claude Code、Cursor等编码代理兼容。</li>
-<li>URL: <a href="https://github.com/google-labs-code/stitch-skills">https://github.com/google-labs-code/stitch-skills</a></li>
-<li>作者: google-labs-code</li>
-</ul>
-<h4 id="排名-12mjmirzaapp-store-compliance">排名 12:/mjmirza/app-store-compliance</h4>
-<ul>
-<li>简介: 避免常见的App Store和Google Play拒绝。开放式剧本和预提交保护，有128个记录在案的拒绝模式和修复程序、隐私清单和数据安全检查、117个跟踪截止日期（欧盟人工智能法案、DSA、COPPA、年龄法），以及人工智能编码代理的技能。</li>
-<li>URL: <a href="https://github.com/mjmirza/app-store-compliance">https://github.com/mjmirza/app-store-compliance</a></li>
-<li>作者: mjmirza</li>
-</ul>
-<h4 id="排名-13tracer-cloudopensre">排名 13:/Tracer-Cloud/opensre</h4>
-<ul>
-<li>简介: CI/CD可靠性的开源代理。</li>
-<li>URL: <a href="https://github.com/Tracer-Cloud/opensre">https://github.com/Tracer-Cloud/opensre</a></li>
-<li>作者: Tracer-Cloud</li>
-</ul>
-<h4 id="排名-14toeverythingaffine">排名 14:/toeverything/AFFiNE</h4>
-<ul>
-<li>简介: 可能不止Notion和Miro。AFFiNE（发音为[ə&rsquo;fain]）是一个下一代知识库，将规划、分类和创建结合在一起。隐私第一、开源、可定制且随时可用。</li>
-<li>URL: <a href="https://github.com/toeverything/AFFiNE">https://github.com/toeverything/AFFiNE</a></li>
-<li>作者: toeverything</li>
-</ul>
-<h4 id="排名-15xiaoyouchrghost-downloader-3">排名 15:/XiaoYouChR/Ghost-Downloader-3</h4>
-<ul>
-<li>简介: 你唯一需要的下载器。 下载器的集大成者。</li>
-<li>URL: <a href="https://github.com/XiaoYouChR/Ghost-Downloader-3">https://github.com/XiaoYouChR/Ghost-Downloader-3</a></li>
-<li>作者: XiaoYouChR</li>
-</ul>
-<h4 id="排名-16zhouxiaokaautoclip">排名 16:/zhouxiaoka/autoclip</h4>
-<ul>
-<li>简介: AutoClip｜开源OpusClip替代品——本地首个AI剪辑和MCP服务器，零订阅。 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels与 YouTube短片</li>
-<li>URL: <a href="https://github.com/zhouxiaoka/autoclip">https://github.com/zhouxiaoka/autoclip</a></li>
-<li>作者: zhouxiaoka</li>
-</ul>
-<h2 id="v2ex-热门帖子">v2ex 热门帖子</h2>
-<h2 id="热点新闻">热点新闻</h2>
-<h2 id="福利分享">福利分享</h2>
-]]></description><content:encoded><![CDATA[<h2 id="github-热门榜单">GitHub 热门榜单</h2>
-<h4 id="排名-1elementalsoulsclaude-bughunter">排名 1:/elementalsouls/Claude-BugHunter</h4>
-<ul>
-<li>简介: 用于bug搜寻和外部红队工作的Claude Code技能包-85项技能、16条斜线命令、681项披露的报告模式，涵盖24个核心漏洞类别，以及企业身份+基础设施攻击矩阵。</li>
-<li>URL: <a href="https://github.com/elementalsouls/Claude-BugHunter">https://github.com/elementalsouls/Claude-BugHunter</a></li>
-<li>作者: elementalsouls</li>
-</ul>
-<h4 id="排名-2obrasuperpowers">排名 2:/obra/superpowers</h4>
-<ul>
-<li>简介: 一个有效的代理技能框架和软件开发方法。</li>
-<li>URL: <a href="https://github.com/obra/superpowers">https://github.com/obra/superpowers</a></li>
-<li>作者: obra</li>
-</ul>
-<h4 id="排名-3hkudscli-anything">排名 3:/HKUDS/CLI-Anything</h4>
-<ul>
-<li>简介: “CLI Anything：使所有软件代理都成为本机”&ndash;CLI Hub：https://clianything.cc/</li>
-<li>URL: <a href="https://github.com/HKUDS/CLI-Anything">https://github.com/HKUDS/CLI-Anything</a></li>
-<li>作者: HKUDS</li>
-</ul>
-<h4 id="排名-4jingyaogongminimind">排名 4:/jingyaogong/minimind</h4>
-<ul>
-<li>简介: 🧠 两小时从 0 训出你的 64M 大模型。在2小时内从头开始训练自己的64M法学硕士。</li>
-<li>URL: <a href="https://github.com/jingyaogong/minimind">https://github.com/jingyaogong/minimind</a></li>
-<li>作者: jingyaogong</li>
-</ul>
-<h4 id="排名-5cursorplugins">排名 5:/cursor/plugins</h4>
-<ul>
-<li>简介: 游标插件规范和官方插件</li>
-<li>URL: <a href="https://github.com/cursor/plugins">https://github.com/cursor/plugins</a></li>
-<li>作者: cursor</li>
-</ul>
-<h4 id="排名-6firecrawlfirecrawl">排名 6:/firecrawl/firecrawl</h4>
-<ul>
-<li>简介: 知识基础设施，使您的代理更智能。通过一个API搜索、抓取和访问550+个数据提供商。</li>
-<li>URL: <a href="https://github.com/firecrawl/firecrawl">https://github.com/firecrawl/firecrawl</a></li>
-<li>作者: firecrawl</li>
-</ul>
-<h4 id="排名-7nginxnginx">排名 7:/nginx/nginx</h4>
-<ul>
-<li>简介: NGINX官方开源仓库。</li>
-<li>URL: <a href="https://github.com/nginx/nginx">https://github.com/nginx/nginx</a></li>
-<li>作者: nginx</li>
-</ul>
-<h4 id="排名-8openvinotoolkitopenvino">排名 8:/openvinotoolkit/openvino</h4>
-<ul>
-<li>简介: OpenVINO™是一个用于优化和部署AI推理的开源工具包</li>
-<li>URL: <a href="https://github.com/openvinotoolkit/openvino">https://github.com/openvinotoolkit/openvino</a></li>
-<li>作者: openvinotoolkit</li>
-</ul>
-<h4 id="排名-9cathrynlaverydiagram-design">排名 9:/cathrynlavery/diagram-design</h4>
-<ul>
-<li>简介: Claude Code、Codex、GitHub Copilot、Cursor、Factory Droid、Qoder和Pi的编辑图设计。52种图表类型。独立的HTML+SVG。没有阴影。没有美人鱼的粪便。</li>
-<li>URL: <a href="https://github.com/cathrynlavery/diagram-design">https://github.com/cathrynlavery/diagram-design</a></li>
-<li>作者: cathrynlavery</li>
-</ul>
-<h4 id="排名-10mvanhornlast30days-skill">排名 10:/mvanhorn/last30days-skill</h4>
-<ul>
-<li>简介: 人工智能代理技能，研究Reddit、X、YouTube、HN、Polymarket和网络上的任何主题，然后综合一个有根据的总结</li>
-<li>URL: <a href="https://github.com/mvanhorn/last30days-skill">https://github.com/mvanhorn/last30days-skill</a></li>
-<li>作者: mvanhorn</li>
-</ul>
-<h4 id="排名-11google-labs-codestitch-skills">排名 11:/google-labs-code/stitch-skills</h4>
-<ul>
-<li>简介: 一个旨在与Stitch MCP服务器配合使用的代理技能库。每种技能都遵循Agent Skills开放标准，与Antigravity、Gemini CLI、Claude Code、Cursor等编码代理兼容。</li>
-<li>URL: <a href="https://github.com/google-labs-code/stitch-skills">https://github.com/google-labs-code/stitch-skills</a></li>
-<li>作者: google-labs-code</li>
-</ul>
-<h4 id="排名-12mjmirzaapp-store-compliance">排名 12:/mjmirza/app-store-compliance</h4>
-<ul>
-<li>简介: 避免常见的App Store和Google Play拒绝。开放式剧本和预提交保护，有128个记录在案的拒绝模式和修复程序、隐私清单和数据安全检查、117个跟踪截止日期（欧盟人工智能法案、DSA、COPPA、年龄法），以及人工智能编码代理的技能。</li>
-<li>URL: <a href="https://github.com/mjmirza/app-store-compliance">https://github.com/mjmirza/app-store-compliance</a></li>
-<li>作者: mjmirza</li>
-</ul>
-<h4 id="排名-13tracer-cloudopensre">排名 13:/Tracer-Cloud/opensre</h4>
-<ul>
-<li>简介: CI/CD可靠性的开源代理。</li>
-<li>URL: <a href="https://github.com/Tracer-Cloud/opensre">https://github.com/Tracer-Cloud/opensre</a></li>
-<li>作者: Tracer-Cloud</li>
-</ul>
-<h4 id="排名-14toeverythingaffine">排名 14:/toeverything/AFFiNE</h4>
-<ul>
-<li>简介: 可能不止Notion和Miro。AFFiNE（发音为[ə&rsquo;fain]）是一个下一代知识库，将规划、分类和创建结合在一起。隐私第一、开源、可定制且随时可用。</li>
-<li>URL: <a href="https://github.com/toeverything/AFFiNE">https://github.com/toeverything/AFFiNE</a></li>
-<li>作者: toeverything</li>
-</ul>
-<h4 id="排名-15xiaoyouchrghost-downloader-3">排名 15:/XiaoYouChR/Ghost-Downloader-3</h4>
-<ul>
-<li>简介: 你唯一需要的下载器。 下载器的集大成者。</li>
-<li>URL: <a href="https://github.com/XiaoYouChR/Ghost-Downloader-3">https://github.com/XiaoYouChR/Ghost-Downloader-3</a></li>
-<li>作者: XiaoYouChR</li>
-</ul>
-<h4 id="排名-16zhouxiaokaautoclip">排名 16:/zhouxiaoka/autoclip</h4>
-<ul>
-<li>简介: AutoClip｜开源OpusClip替代品——本地首个AI剪辑和MCP服务器，零订阅。 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels与 YouTube短片</li>
-<li>URL: <a href="https://github.com/zhouxiaoka/autoclip">https://github.com/zhouxiaoka/autoclip</a></li>
-<li>作者: zhouxiaoka</li>
-</ul>
-<h2 id="v2ex-热门帖子">v2ex 热门帖子</h2>
-<h2 id="热点新闻">热点新闻</h2>
 <h2 id="福利分享">福利分享</h2>
 ]]></content:encoded></item></channel></rss>
